@@ -28,7 +28,9 @@ also included. Model weights are not included.
 | `code/analysis/macro_predictive_regressions.ipynb` | Compares sentiment measures and runs return-prediction analyses. |
 | `code/scripts/` | Shared implementations used by the notebooks: filing discovery and parsing, prompts and scoring, extraction, monthly aggregation, market-data preparation, econometrics, and utilities. |
 | `code/scripts/tests/` | Unit and workflow tests for scoring, extraction, aggregation, and regression helpers. |
-| `input_data/` | Example filing text and input datasets used for analysis, including market predictors, volatility, recession indicators, and comparison sentiment indices. |
+| `raw_data/` | McDonald stage-one filing text, copied unchanged. |
+| `input_data/` | Cleaned filing text plus the market datasets used in the analysis. |
+| `code/document processing/clean_filings.ipynb` | Filters `raw_data` and writes cleaned text to `input_data`. |
 | `sentiment_extraction_results/` | Report-level scores, word counts, and extraction metadata. |
 | `manager_sentiment_results/` | Monthly sentiment time series. |
 | `requirements.txt` | Python dependencies for extraction, aggregation, and analysis. |
@@ -56,8 +58,7 @@ The extraction notebook supports:
 
 - **Llama 3.1 8B** (`meta-llama/Meta-Llama-3.1-8B`), a gated model. You must
   accept its Hugging Face license and authenticate before downloading or
-  loading it.
-- **ModernBERT-large** (`answerdotai/ModernBERT-large`), a public model.
+  loading it. Growth sentiment and financial uncertainty both use this model.
 
 Download model weights outside the repository, then set `MODEL_ID` in the
 extraction notebook to either the Hugging Face model ID or the local model
@@ -119,13 +120,11 @@ The repository's data files fall into four stages of the workflow:
 
 ### Input text data
 
-`input_data/` includes 100 SEC filing texts (50 10-K Item 7 sections and 50
-10-Q filings) for testing the extraction workflow. They are publicly available
-from the [Notre Dame Securities Research Initiative (SRAF) cleaned SEC EDGAR
-10-X files](https://sraf.nd.edu/sec-edgar-data/cleaned-10x-files/). This small
-test sample is not the sample used in the paper; see the paper for the larger
-research sample and its selection criteria. A 10-K text file contains Item 7
-even though its filename does not include an `_item7` suffix.
+`raw_data/` holds 100 whole 10-K and 10-Q filings from 2021, copied as published
+in the [Notre Dame SRAF cleaned 10-X files](https://sraf.nd.edu/sec-edgar-data/cleaned-10x-files/)
+(quarter folders, full report rather than Item 7 only). `clean_filings.ipynb`
+writes the screened text to `input_data/{year}/{month}/{form}/`. This sample
+is for testing the pipeline, not the sample used in the paper.
 
 We thank Bill McDonald and the Notre Dame Securities Research Initiative for
 making these cleaned filing texts available to researchers.
@@ -136,8 +135,7 @@ making these cleaned filing texts available to researchers.
 
 - `sent_growth_fin_risk_10k_10q.parquet` — report-level scores for the larger
   scored table.
-- `sample_filings.parquet` — scored rows corresponding to the filing texts
-  included in `input_data/`.
+- `sample_filings.parquet` — scored rows from an earlier example extract.
 - `filing_word_counts.parquet` — filing word counts from the
   Loughran–McDonald summaries.
 - CSV files and their `.meta.json` sidecars — extraction outputs and run

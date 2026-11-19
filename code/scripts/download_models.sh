@@ -9,18 +9,13 @@
 #
 #   huggingface-cli login
 #
-# ModernBERT-large is public. Both checkpoints are what
-# code/document processing/run_extraction.ipynb expects:
-# meta-llama/Meta-Llama-3.1-8B as a causal LM, answerdotai/ModernBERT-large
-# as a masked LM.
+# code/document processing/run_extraction.ipynb expects
+# meta-llama/Meta-Llama-3.1-8B as a causal LM. The measures re-run from here
+# are growth and financial risk (financial uncertainty); both use this model.
 #
 # From the repository root:
 #
 #   huggingface-cli download meta-llama/Meta-Llama-3.1-8B \
 #       --local-dir models/Meta-Llama-3.1-8B
 #
-  # huggingface-cli download answerdotai/ModernBERT-large \
-  #     --local-dir models/ModernBERT-large
-#
-# Then set MODEL_ID in the notebook to the local directory, for example
-# models/Meta-Llama-3.1-8B or models/ModernBERT-large.
+# Then set MODEL_ID in the notebook to that directory or to the Hugging Face id.

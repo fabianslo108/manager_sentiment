@@ -1,5 +1,6 @@
 # Input data
 
-- 50 10-K Item 7 texts and 50 10-Q filings
-- Every filing is a row in `sentiment_extraction_results/sent_growth_fin_risk_10k_10q.parquet`
-- 10-K names have no `_item7` suffix; the text is still Item 7
+- Cleaned 2021 filings written by `code/document processing/clean_filings.ipynb`
+- Layout is `{year}/{month}/{10-K|10-Q}/`, whole report rather than Item 7
+- The matching unchanged texts are in `raw_data/2021/`
+- Market files used by the regressions stay in this folder: `PredictorData2024.xlsx`, `VIX_History.csv`, `nvix_and_categories_timeseries_mar2016.xlsx`, `SENTIMENT.xlsx`, `JLMZ_MS_Index2017.xlsx`

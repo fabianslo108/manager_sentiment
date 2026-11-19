@@ -8,10 +8,10 @@ applying it to both form types:
 
 Two model families are supported through one code path:
 
-``causal`` (e.g. Llama-3.1-8B)
-    the ending is appended and the *next-token* distribution is read;
-``mlm`` (e.g. ModernBERT-large)
-    the ending contains a ``[MASK]`` and that position's distribution is read.
+``causal`` (Llama-3.1-8B)
+    the ending is appended and the *next-token* distribution is read.
+    Each chunk is scored in its own forward pass. The report row is the mean;
+    every chunk is also written to a ``.chunks.csv`` sidecar.
 
 
 Run from a notebook via :func:`run_extraction`, or from the shell::
@@ -65,13 +65,13 @@ logger = get_logger(__name__)
 CAUSAL = "causal"
 MLM = "mlm"
 
-#: Reserve left for the prompt ending inside the model window, per backend.
-#: Mirrors the earlier 10-Q runs (1000 for Llama, 100 for ModernBERT).
+#: Reserve left for the prompt ending inside the model window.
 DEFAULT_PROMPT_RESERVE = {CAUSAL: 1000, MLM: 100}
 
-#: A causal forward pass can be asked for a single logit row, so it can take
-#: more chunks at once than an MLM pass, which materializes (B, L, V) logits.
-DEFAULT_CHUNKS_PER_FORWARD = {CAUSAL: 8, MLM: 2}
+#: One chunk per forward pass. A larger batch is faster and more likely to
+#: exhaust GPU memory; ``_forward_in_slices`` still halves the batch on OOM
+#: when a caller raises this.
+DEFAULT_CHUNKS_PER_FORWARD = {CAUSAL: 1, MLM: 1}
 
 META_OUTPUT_COLUMNS = (
     *DOC_KEY_COLUMNS,
@@ -91,6 +91,17 @@ SCORE_OUTPUT_COLUMNS = (
 )
 
 OUTPUT_COLUMNS = (*META_OUTPUT_COLUMNS, *SCORE_OUTPUT_COLUMNS)
+
+CHUNK_OUTPUT_COLUMNS = (
+    *DOC_KEY_COLUMNS,
+    "strategy",
+    "chunk_index",
+    "n_chunks",
+    "positive",
+    "negative",
+    "polarity",
+    "error",
+)
 
 
 class MaskReadoutError(RuntimeError):
@@ -125,7 +136,7 @@ class ExtractionConfig:
     min_chars: int = 200
 
     # --- batching ---------------------------------------------------------
-    docs_per_batch: int = 2
+    docs_per_batch: int = 1
     max_chunks_per_forward: int | None = None  # None -> DEFAULT_CHUNKS_PER_FORWARD
     num_workers: int = 0
 
@@ -333,9 +344,10 @@ class ScoringBackend:
 
     def _readout_logits(self, inputs: dict[str, torch.Tensor]) -> torch.Tensor:
         """Logits at the single position we score, shape (batch, vocab)."""
+        context = torch.inference_mode if hasattr(torch, "inference_mode") else torch.no_grad
         if self.kind == CAUSAL:
             kwargs = {self._logits_kwarg: 1} if self._logits_kwarg else {}
-            with torch.no_grad():
+            with context():
                 logits = self.model(**inputs, **kwargs).logits
             return logits[:, -1, :]
 
@@ -349,7 +361,7 @@ class ScoringBackend:
                 f"(rows {bad[:10]}, counts {counts[bad[:10]].tolist()}): the prompt ending was "
                 "truncated -- increase prompt_reserve_tokens or lower chunk_size_tokens"
             )
-        with torch.no_grad():
+        with context():
             logits = self.model(**inputs).logits
         # Integer gather, not boolean indexing: this cannot silently reorder or
         # drop rows even if the mask layout changes.
@@ -490,23 +502,37 @@ def _forward_in_slices(
     vmap: VerbalizerMap,
     top_p: float,
     chunks_per_forward: int,
-) -> list[dict[str, float]]:
-    """Score all prompts, shrinking the forward batch when CUDA runs out."""
-    scores: list[dict[str, float]] = []
+) -> list[dict[str, float] | None]:
+    """Score prompts one slice at a time.
+
+    A CUDA out-of-memory error halves the slice and retries. A slice of one
+    chunk that still does not fit is recorded as ``None`` so the rest of the
+    filing can be scored.
+    """
+    scores: list[dict[str, float] | None] = []
     start = 0
     size = max(chunks_per_forward, 1)
     while start < len(prompts):
         window = prompts[start : start + size]
         try:
-            scores.extend(backend.score_prompts(window, vmap, top_p))
+            scored = backend.score_prompts(window, vmap, top_p)
+            if len(scored) != len(window):
+                raise RuntimeError(
+                    f"scored {len(scored)} of {len(window)} chunk(s); refusing to align them"
+                )
+            scores.extend(scored)
         except torch.cuda.OutOfMemoryError:
             clean_mem()
-            if size == 1:
-                raise
+            if len(window) == 1:
+                logger.error("CUDA OOM on a single chunk; leaving that chunk unscored")
+                scores.append(None)
+                start += 1
+                continue
             size = max(size // 2, 1)
             logger.warning("CUDA OOM: retrying with %d chunk(s) per forward pass", size)
             continue
         start += len(window)
+        clean_mem()
     return scores
 
 
@@ -577,9 +603,11 @@ def run_extraction(cfg: ExtractionConfig) -> pd.DataFrame:
     meta_path.write_text(cfg.to_json())
 
     rows: list[dict] = []
+    chunk_rows: list[dict] = []
     failures: list[dict] = []
     since_save = 0
     started = time.time()
+    chunks_path = output_path.with_name(output_path.stem + ".chunks.csv")
 
     for batch in loader:
         usable = [item for item in batch if item.ok]
@@ -589,31 +617,43 @@ def run_extraction(cfg: ExtractionConfig) -> pd.DataFrame:
         if not usable:
             continue
 
-        try:
-            prompts: list[str] = []
-            spans: list[tuple[ReportItem, int, int]] = []
-            for item in usable:
+        for item in usable:
+            try:
                 chunks = splitter.split_text(item.text)
                 if not chunks:
                     failures.append({**item.meta, "reason": "no_chunks"})
                     continue
-                start = len(prompts)
-                prompts.extend(
+                prompts = [
                     strategy.build_prompt(chunk, backend.kind, backend.mask_token) for chunk in chunks
-                )
-                spans.append((item, start, len(prompts)))
+                ]
+                scores = _forward_in_slices(backend, prompts, vmap, cfg.top_p, chunks_per_forward)
+                if len(scores) != len(prompts):
+                    raise RuntimeError(
+                        f"scored {len(scores)} of {len(prompts)} chunk(s); refusing to align them"
+                    )
 
-            if not prompts:
-                continue
-
-            scores = _forward_in_slices(backend, prompts, vmap, cfg.top_p, chunks_per_forward)
-            if len(scores) != len(prompts):
-                raise RuntimeError(
-                    f"scored {len(scores)} of {len(prompts)} chunk(s); refusing to align them"
-                )
-
-            for item, start, stop in spans:
-                aggregated = aggregate_chunk_scores(scores[start:stop])
+                scored = []
+                for index, score in enumerate(scores):
+                    chunk_rows.append(
+                        {
+                            **{key: item.meta[key] for key in DOC_KEY_COLUMNS},
+                            "strategy": strategy.name,
+                            "chunk_index": index,
+                            "n_chunks": len(scores),
+                            "positive": None if score is None else score["positive"],
+                            "negative": None if score is None else score["negative"],
+                            "polarity": None if score is None else score["polarity"],
+                            "error": "cuda_oom" if score is None else "",
+                        }
+                    )
+                    if score is None:
+                        failures.append({**item.meta, "reason": f"cuda_oom: chunk {index}"})
+                    else:
+                        scored.append(score)
+                if not scored:
+                    failures.append({**item.meta, "reason": "cuda_oom: every chunk"})
+                    continue
+                aggregated = aggregate_chunk_scores(scored)
                 rows.append(
                     {
                         **item.meta,
@@ -627,21 +667,20 @@ def run_extraction(cfg: ExtractionConfig) -> pd.DataFrame:
                     }
                 )
                 since_save += 1
-
-        except MaskReadoutError:
-            raise  # a configuration error: fail loudly rather than lose filings
-        except torch.cuda.OutOfMemoryError as exc:
-            clean_mem()
-            for item in usable:
-                failures.append({**item.meta, "reason": f"cuda_oom: {exc}"})
-            logger.warning("CUDA OOM on %d filing(s); recorded and moving on", len(usable))
-        except Exception as exc:  # noqa: BLE001 - recorded, never swallowed
-            for item in usable:
+            except MaskReadoutError:
+                raise  # a configuration error: fail loudly rather than lose filings
+            except Exception as exc:  # noqa: BLE001 - recorded, never swallowed
+                clean_mem()
                 failures.append({**item.meta, "reason": f"{type(exc).__name__}: {exc}"})
-            logger.warning("batch failed (%s: %s); recorded and moving on", type(exc).__name__, exc)
+                logger.warning(
+                    "filing %s failed (%s: %s); recorded and moving on",
+                    item.meta.get("ACC_NUM"),
+                    type(exc).__name__,
+                    exc,
+                )
 
         if since_save >= cfg.save_every:
-            _flush(rows, failures, output_path, failures_path, done_keys)
+            _flush(rows, failures, output_path, failures_path, done_keys, chunk_rows, chunks_path)
             logger.info(
                 "checkpoint: %d filing(s) scored, %d failure(s), %.1f min elapsed",
                 len(rows),
@@ -652,7 +691,7 @@ def run_extraction(cfg: ExtractionConfig) -> pd.DataFrame:
 
         clean_mem()
 
-    result = _flush(rows, failures, output_path, failures_path, done_keys)
+    result = _flush(rows, failures, output_path, failures_path, done_keys, chunk_rows, chunks_path)
     logger.info(
         "done: %d filing(s) scored, %d failure(s) in %.1f min -> %s",
         len(rows),
@@ -669,6 +708,8 @@ def _flush(
     output_path: Path,
     failures_path: Path,
     done_keys: set[tuple],
+    chunk_rows: Sequence[dict] = (),
+    chunks_path: Path | None = None,
 ) -> pd.DataFrame:
     """Merge new rows into the output file and rewrite it atomically."""
     new = pd.DataFrame(list(rows))
@@ -687,6 +728,14 @@ def _flush(
 
     if failures:
         _write_atomic(pd.DataFrame(list(failures)), failures_path)
+
+    if chunks_path is not None and chunk_rows:
+        fresh = pd.DataFrame(list(chunk_rows)).reindex(columns=list(CHUNK_OUTPUT_COLUMNS))
+        if chunks_path.exists():
+            previous = pd.read_csv(chunks_path)
+            fresh = pd.concat([previous, fresh], ignore_index=True)
+        fresh = fresh.drop_duplicates([*DOC_KEY_COLUMNS, "chunk_index"], keep="last").reset_index(drop=True)
+        _write_atomic(fresh, chunks_path)
 
     return combined
 
@@ -710,7 +759,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--prompt-reserve-tokens", type=int, default=None)
     parser.add_argument("--chunk-overlap-tokens", type=int, default=240)
     parser.add_argument("--max-chars", type=int, default=None)
-    parser.add_argument("--docs-per-batch", type=int, default=2)
+    parser.add_argument("--docs-per-batch", type=int, default=1)
     parser.add_argument("--max-chunks-per-forward", type=int, default=None)
     parser.add_argument("--num-workers", type=int, default=0)
     parser.add_argument("--top-p", type=float, default=0.9)

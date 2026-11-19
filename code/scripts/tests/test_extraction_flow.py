@@ -190,6 +190,12 @@ def test_chunks_stay_attached_to_their_document(input_dir: Path, output_dir: Pat
     assert polarity["20140717"] < 0, "the pessimistic 10-K must score negative"
     assert polarity["20030414"] > 0, "the optimistic 10-Q must score positive"
 
+    cfg = make_config(input_dir, output_dir)
+    chunks = pd.read_csv(cfg.resolve_output_path().with_name(cfg.resolve_output_path().stem + ".chunks.csv"))
+    assert len(chunks) > len(result), "each chunk is logged, not only the filing average"
+    assert chunks.groupby("ACC_NUM")["chunk_index"].nunique().min() >= 1
+    assert (chunks.groupby("ACC_NUM")["polarity"].mean().notna()).all()
+
 
 def test_unscorable_filings_are_recorded(input_dir: Path, output_dir: Path) -> None:
     patch_module()
