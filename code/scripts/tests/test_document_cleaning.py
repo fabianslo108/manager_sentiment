@@ -70,17 +70,19 @@ def test_screens_drop_duplicates_repeats_utilities_and_short_10k() -> None:
             _row(CIK="300", SIC="4931", ACC_NUM="0000000300-21-000001", path="/tmp/util.txt"),
             _row(CIK="400", N_Words=100, ACC_NUM="0000000400-21-000001", path="/tmp/short.txt"),
             _row(CIK="500", FORM_TYPE="10-Q", FILING_DATE="20210501", ACC_NUM="0000000500-21-000001", path="/tmp/q.txt", N_Words=100),
+            _row(CIK="500", FORM_TYPE="10-Q", FILING_DATE="20210801", ACC_NUM="0000000500-21-000002", path="/tmp/q2.txt", N_Words=100),
         ]
     )
     kept, log = dc.screen_filings(filings, ranges, filings["N_Words"])
     reasons = dict(zip(log["path"], log["reason"]))
     assert reasons["/tmp/dup.txt"] == "duplicate_acc_num"
-    assert reasons["/tmp/second.txt"] == "not_first_filing_in_year"
+    assert reasons["/tmp/second.txt"] == "not_first_10k_in_year"
     assert reasons["/tmp/close.txt"] == "within_180_days_of_prior_10k"
     assert reasons["/tmp/util.txt"] == "financial_or_utility"
     assert reasons["/tmp/short.txt"] == "fewer_than_2000_words"
     assert reasons["/tmp/q.txt"] == "kept", "a short 10-Q is not subject to the 10-K word floor"
-    assert set(kept["path"]) == {"/tmp/a.txt", "/tmp/early.txt", "/tmp/q.txt"}
+    assert reasons["/tmp/q2.txt"] == "kept", "later 10-Qs in the same year are kept"
+    assert set(kept["path"]) == {"/tmp/a.txt", "/tmp/early.txt", "/tmp/q.txt", "/tmp/q2.txt"}
 
 
 def main() -> None:

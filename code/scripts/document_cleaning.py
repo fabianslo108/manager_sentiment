@@ -7,7 +7,7 @@ cleaned text, one filing per accession number, under
 Screens, applied in this order:
 
 * one row per accession number
-* first filing of that form for the firm in the calendar year
+* first 10-K for the firm in the calendar year (every 10-Q is kept)
 * at least 180 days between a firm's successive 10-K filings
 * 10-K cleaned word count at least 2,000
 * drop finance (Fama-French 11) and utilities (Fama-French 8)
@@ -161,9 +161,10 @@ def screen_filings(
     reason = reason.mask(duplicate.to_numpy(), "duplicate_acc_num")
 
     ordered = work.sort_values(["CIK", "FORM_TYPE", "FILING_DATE", "ACC_NUM"])
-    first = ordered.duplicated(["CIK", "FORM_TYPE", "year"], keep="first").to_numpy()
-    later = ordered.index[first]
-    reason.loc[later] = reason.loc[later].fillna("not_first_filing_in_year")
+    tenk_rows = ordered["FORM_TYPE"].eq("10-K")
+    later_10k = pd.Series(False, index=ordered.index)
+    later_10k.loc[tenk_rows] = ordered.loc[tenk_rows].duplicated(["CIK", "year"], keep="first").to_numpy()
+    reason.loc[later_10k] = reason.loc[later_10k].fillna("not_first_10k_in_year")
 
     tenk = ordered[(ordered["FORM_TYPE"] == "10-K") & reason.loc[ordered.index].isna()].copy()
     previous: dict[str, pd.Timestamp] = {}
