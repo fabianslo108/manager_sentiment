@@ -230,6 +230,8 @@ def save_catalog(catalog: pd.DataFrame, manifest: dict, batch_dir: str | Path = 
     kept.to_parquet(kept_path, index=False)
     batch_summary(catalog).to_csv(batch_dir / "batch_summary.csv", index=False)
     (batch_dir / "batch_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    for old in batch_dir.glob("batch_[0-9][0-9][0-9].csv"):
+        old.unlink()
     for batch_id, group in kept.groupby("batch_id"):
         index = group[["CIK", "FILING_DATE", "ACC_NUM", "FORM_TYPE"]]
         index.to_csv(batch_dir / f"batch_{int(batch_id):03d}.csv", index=False)
