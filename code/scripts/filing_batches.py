@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import json
 import math
+import multiprocessing as mp
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -235,11 +237,22 @@ def save_catalog(catalog: pd.DataFrame, manifest: dict, batch_dir: str | Path = 
     return catalog_path
 
 
+#: One process per filing read. Eight workers stay well inside a 30-40 GB RAM budget.
+CATALOG_WORKERS = 8
+
+
+def _read_filing_stats(path: str) -> tuple[str | None, int]:
+    """SIC and cleaned word count for one raw filing."""
+    text = Path(path).read_text(errors="replace")
+    return parse_sic(text), count_words(clean_filing_text(text))
+
+
 def build_catalog_from_directory(
     data_root: str | Path,
     start_year: int = START_YEAR,
     end_year: int = END_YEAR,
     sic_path: str | Path | None = None,
+    workers: int = CATALOG_WORKERS,
 ) -> pd.DataFrame:
     """Inventory year/quarter folders and screen them.
 
@@ -254,14 +267,29 @@ def build_catalog_from_directory(
     if filings.empty:
         raise RuntimeError(f"no filings for {start_year}-{end_year} under {data_root}")
 
+    if workers < 1:
+        raise ValueError("workers must be at least 1")
     sic_values = []
     word_counts = []
-    for i, path in enumerate(filings["path"], start=1):
-        text = Path(path).read_text(errors="replace")
-        sic_values.append(parse_sic(text))
-        word_counts.append(count_words(clean_filing_text(text)))
-        if i % 5000 == 0:
-            logger.info("read %d of %d filing(s) under %s", i, len(filings), data_root)
+    paths = filings["path"].tolist()
+    logger.info("reading %d filing(s) with %d worker(s)", len(paths), workers)
+    if workers == 1:
+        stats = map(_read_filing_stats, paths)
+        pool = None
+    else:
+        # fork keeps the worker importable when the catalog is built from a notebook.
+        method = "fork" if "fork" in mp.get_all_start_methods() else "spawn"
+        pool = ProcessPoolExecutor(max_workers=workers, mp_context=mp.get_context(method))
+        stats = pool.map(_read_filing_stats, paths, chunksize=32)
+    try:
+        for i, (sic, n_words) in enumerate(stats, start=1):
+            sic_values.append(sic)
+            word_counts.append(n_words)
+            if i % 5000 == 0:
+                logger.info("read %d of %d filing(s) under %s", i, len(filings), data_root)
+    finally:
+        if pool is not None:
+            pool.shutdown()
     filings["SIC"] = sic_values
     filings["N_Words"] = word_counts
     filings["N_Unique_Words"] = pd.NA
@@ -285,8 +313,9 @@ def build_and_save_from_directory(
     seed: int = SEED,
     seconds_per_chunk: float = SECONDS_PER_CHUNK,
     max_batch_hours: float = MAX_BATCH_HOURS,
+    workers: int = CATALOG_WORKERS,
 ) -> pd.DataFrame:
-    catalog = build_catalog_from_directory(data_root, start_year, end_year)
+    catalog = build_catalog_from_directory(data_root, start_year, end_year, workers=workers)
     catalog, manifest = assign_batches(catalog, seed, seconds_per_chunk, max_batch_hours)
     found = sorted(catalog["year"].unique())
     manifest["data_root"] = str(data_root)

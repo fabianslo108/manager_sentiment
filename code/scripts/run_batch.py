@@ -155,6 +155,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--work-dir", type=Path, default=WORK_DIR)
     parser.add_argument("--output-dir", type=Path, default=SENTIMENT_RESULTS_DIR)
     parser.add_argument("--rebuild-catalog", action="store_true")
+    parser.add_argument("--catalog-workers", type=int, default=8)
     args = parser.parse_args(argv)
 
     if not args.data_root.is_dir():
@@ -167,7 +168,7 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.rebuild_catalog or not _catalog_ready(args.batch_dir, args.data_root):
         logger.info("building the filing catalog from %s", args.data_root)
-        build_and_save_from_directory(args.data_root, args.batch_dir)
+        build_and_save_from_directory(args.data_root, args.batch_dir, workers=args.catalog_workers)
 
     last_batch = args.batch_id + args.n_batches - 1
     for batch_id in range(args.batch_id, last_batch + 1):
