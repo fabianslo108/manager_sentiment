@@ -129,7 +129,7 @@ class ExtractionConfig:
     limit: int | None = None
 
     # --- text handling ----------------------------------------------------
-    chunk_size_tokens: int | None = None  # None -> window - prompt_reserve_tokens
+    chunk_size_tokens: int | None = 4096  # None -> window - prompt_reserve_tokens
     prompt_reserve_tokens: int | None = None  # None -> DEFAULT_PROMPT_RESERVE
     chunk_overlap_tokens: int = 240
     max_chars: int | None = None  # document-level character cap
@@ -146,7 +146,7 @@ class ExtractionConfig:
     # --- runtime ----------------------------------------------------------
     device: str | None = None
     dtype: str = "bfloat16"
-    data_parallel: bool = True
+    data_parallel: bool = False
     seed: int = 42
 
     # --- output -----------------------------------------------------------
@@ -486,12 +486,25 @@ def _write_atomic(frame: pd.DataFrame, path: Path) -> None:
 
 
 def build_report_table(cfg: ExtractionConfig) -> pd.DataFrame:
-    """Resolve the sample, either from an index table or by directory scan."""
+    """Resolve the sample, either from an index table or by directory scan.
+
+    An index with ``FORM_TYPE`` and no ``form_type`` keeps both forms and finds
+    the texts under ``input_dir``, including year and month subfolders.
+    """
     if cfg.index_path is not None:
-        if cfg.form_type is None:
-            raise ValueError("form_type is required when an index_path is given")
         sep = "\t" if "".join(cfg.index_path.suffixes).startswith(".ts") else ","
         index = pd.read_csv(cfg.index_path, sep=sep, dtype=str)
+        if cfg.form_type is None:
+            if "FORM_TYPE" not in index.columns:
+                raise ValueError("form_type is required when the index has no FORM_TYPE column")
+            reports = discover_reports(cfg.input_dir, None, cfg.section)
+            keys = index[list(DOC_KEY_COLUMNS)].astype(str).agg(tuple, axis=1)
+            found = reports[list(DOC_KEY_COLUMNS)].astype(str).agg(tuple, axis=1)
+            matched = reports[found.isin(set(keys))].reset_index(drop=True)
+            missing = len(set(keys)) - len(matched)
+            if missing:
+                logger.warning("%d indexed filing(s) have no text file under %s", missing, cfg.input_dir)
+            return matched
         return reports_from_index(index, cfg.input_dir, cfg.form_type, cfg.section)
     return discover_reports(cfg.input_dir, cfg.form_type, cfg.section)
 
@@ -755,7 +768,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--section", default=SECTION_DEFAULT)
     parser.add_argument("--index-path", type=Path, default=None)
     parser.add_argument("--limit", type=int, default=None)
-    parser.add_argument("--chunk-size-tokens", type=int, default=None)
+    parser.add_argument("--chunk-size-tokens", type=int, default=4096)
     parser.add_argument("--prompt-reserve-tokens", type=int, default=None)
     parser.add_argument("--chunk-overlap-tokens", type=int, default=240)
     parser.add_argument("--max-chars", type=int, default=None)
@@ -765,7 +778,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--top-p", type=float, default=0.9)
     parser.add_argument("--device", default=None)
     parser.add_argument("--dtype", default="bfloat16")
-    parser.add_argument("--no-data-parallel", dest="data_parallel", action="store_false")
+    parser.add_argument("--data-parallel", dest="data_parallel", action="store_true")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--output-dir", type=Path, default=SENTIMENT_RESULTS_DIR)
     parser.add_argument("--output-name", default=None)

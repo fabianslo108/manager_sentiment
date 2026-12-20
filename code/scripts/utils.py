@@ -24,6 +24,11 @@ INPUT_DATA_DIR = REPO_ROOT / "input_data"
 SENTIMENT_RESULTS_DIR = REPO_ROOT / "sentiment_extraction_results"
 MANAGER_SENTIMENT_DIR = REPO_ROOT / "manager_sentiment_results"
 
+#: Server copies used for the full 2003-2025 run. Local sample runs keep using
+#: the repository folders and the Hugging Face model id.
+SERVER_DATA_DIR = Path("/ssd/nvasilyeva/data/10x")
+SERVER_MODEL_DIR = Path("/ssd/nvasilyeva/models/Llama-3.1-8B")
+
 #: Natural key of a filing. Used instead of a positional row index so that
 #: sentiment scores stay attached to the right report no matter how the input
 #: table was built or ordered.
