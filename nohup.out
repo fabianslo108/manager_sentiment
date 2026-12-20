@@ -1,0 +1,151 @@
+13:15:04 | INFO    | __main__ | building the filing catalog from /ssd/nvasilyeva/data/10x
+13:15:14 | INFO    | filing_batches | reading 678629 filing(s) with 8 worker(s)
+13:15:27 | INFO    | filing_batches | read 5000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:15:36 | INFO    | filing_batches | read 10000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:15:41 | INFO    | filing_batches | read 15000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:15:47 | INFO    | filing_batches | read 20000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:15:54 | INFO    | filing_batches | read 25000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:00 | INFO    | filing_batches | read 30000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:14 | INFO    | filing_batches | read 35000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:22 | INFO    | filing_batches | read 40000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:27 | INFO    | filing_batches | read 45000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:35 | INFO    | filing_batches | read 50000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:42 | INFO    | filing_batches | read 55000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:16:49 | INFO    | filing_batches | read 60000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:04 | INFO    | filing_batches | read 65000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:12 | INFO    | filing_batches | read 70000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:18 | INFO    | filing_batches | read 75000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:25 | INFO    | filing_batches | read 80000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:33 | INFO    | filing_batches | read 85000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:41 | INFO    | filing_batches | read 90000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:17:57 | INFO    | filing_batches | read 95000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:05 | INFO    | filing_batches | read 100000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:13 | INFO    | filing_batches | read 105000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:20 | INFO    | filing_batches | read 110000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:29 | INFO    | filing_batches | read 115000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:39 | INFO    | filing_batches | read 120000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:18:55 | INFO    | filing_batches | read 125000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:19:05 | INFO    | filing_batches | read 130000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:19:14 | INFO    | filing_batches | read 135000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:19:22 | INFO    | filing_batches | read 140000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:19:31 | INFO    | filing_batches | read 145000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:19:46 | INFO    | filing_batches | read 150000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:00 | INFO    | filing_batches | read 155000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:07 | INFO    | filing_batches | read 160000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:14 | INFO    | filing_batches | read 165000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:22 | INFO    | filing_batches | read 170000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:30 | INFO    | filing_batches | read 175000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:37 | INFO    | filing_batches | read 180000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:20:46 | INFO    | filing_batches | read 185000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:04 | INFO    | filing_batches | read 190000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:14 | INFO    | filing_batches | read 195000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:21 | INFO    | filing_batches | read 200000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:29 | INFO    | filing_batches | read 205000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:36 | INFO    | filing_batches | read 210000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:46 | INFO    | filing_batches | read 215000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:21:53 | INFO    | filing_batches | read 220000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:09 | INFO    | filing_batches | read 225000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:23 | INFO    | filing_batches | read 230000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:30 | INFO    | filing_batches | read 235000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:37 | INFO    | filing_batches | read 240000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:45 | INFO    | filing_batches | read 245000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:22:53 | INFO    | filing_batches | read 250000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:01 | INFO    | filing_batches | read 255000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:16 | INFO    | filing_batches | read 260000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:31 | INFO    | filing_batches | read 265000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:39 | INFO    | filing_batches | read 270000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:46 | INFO    | filing_batches | read 275000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:23:54 | INFO    | filing_batches | read 280000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:03 | INFO    | filing_batches | read 285000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:11 | INFO    | filing_batches | read 290000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:28 | INFO    | filing_batches | read 295000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:42 | INFO    | filing_batches | read 300000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:49 | INFO    | filing_batches | read 305000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:24:58 | INFO    | filing_batches | read 310000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:25:06 | INFO    | filing_batches | read 315000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:25:15 | INFO    | filing_batches | read 320000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:25:23 | INFO    | filing_batches | read 325000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:25:44 | INFO    | filing_batches | read 330000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:25:54 | INFO    | filing_batches | read 335000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:26:02 | INFO    | filing_batches | read 340000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:26:11 | INFO    | filing_batches | read 345000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:26:21 | INFO    | filing_batches | read 350000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:26:29 | INFO    | filing_batches | read 355000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:26:50 | INFO    | filing_batches | read 360000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:01 | INFO    | filing_batches | read 365000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:09 | INFO    | filing_batches | read 370000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:18 | INFO    | filing_batches | read 375000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:27 | INFO    | filing_batches | read 380000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:37 | INFO    | filing_batches | read 385000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:27:56 | INFO    | filing_batches | read 390000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:28:09 | INFO    | filing_batches | read 395000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:28:18 | INFO    | filing_batches | read 400000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:28:28 | INFO    | filing_batches | read 405000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:28:37 | INFO    | filing_batches | read 410000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:28:47 | INFO    | filing_batches | read 415000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:07 | INFO    | filing_batches | read 420000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:20 | INFO    | filing_batches | read 425000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:28 | INFO    | filing_batches | read 430000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:39 | INFO    | filing_batches | read 435000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:49 | INFO    | filing_batches | read 440000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:29:59 | INFO    | filing_batches | read 445000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:30:22 | INFO    | filing_batches | read 450000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:30:32 | INFO    | filing_batches | read 455000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:30:42 | INFO    | filing_batches | read 460000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:30:51 | INFO    | filing_batches | read 465000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:31:02 | INFO    | filing_batches | read 470000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:31:23 | INFO    | filing_batches | read 475000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:31:37 | INFO    | filing_batches | read 480000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:31:46 | INFO    | filing_batches | read 485000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:31:56 | INFO    | filing_batches | read 490000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:32:08 | INFO    | filing_batches | read 495000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:32:25 | INFO    | filing_batches | read 500000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:32:43 | INFO    | filing_batches | read 505000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:32:52 | INFO    | filing_batches | read 510000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:33:02 | INFO    | filing_batches | read 515000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:33:12 | INFO    | filing_batches | read 520000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:33:26 | INFO    | filing_batches | read 525000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:33:44 | INFO    | filing_batches | read 530000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:33:54 | INFO    | filing_batches | read 535000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:34:04 | INFO    | filing_batches | read 540000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:34:15 | INFO    | filing_batches | read 545000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:34:30 | INFO    | filing_batches | read 550000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:34:48 | INFO    | filing_batches | read 555000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:34:57 | INFO    | filing_batches | read 560000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:35:07 | INFO    | filing_batches | read 565000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:35:16 | INFO    | filing_batches | read 570000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:35:25 | INFO    | filing_batches | read 575000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:35:47 | INFO    | filing_batches | read 580000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:00 | INFO    | filing_batches | read 585000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:08 | INFO    | filing_batches | read 590000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:17 | INFO    | filing_batches | read 595000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:27 | INFO    | filing_batches | read 600000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:37 | INFO    | filing_batches | read 605000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:36:59 | INFO    | filing_batches | read 610000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:37:09 | INFO    | filing_batches | read 615000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:37:18 | INFO    | filing_batches | read 620000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:37:27 | INFO    | filing_batches | read 625000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:37:36 | INFO    | filing_batches | read 630000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:37:58 | INFO    | filing_batches | read 635000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:38:10 | INFO    | filing_batches | read 640000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:38:19 | INFO    | filing_batches | read 645000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:38:28 | INFO    | filing_batches | read 650000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:38:38 | INFO    | filing_batches | read 655000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:39:00 | INFO    | filing_batches | read 660000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:39:11 | INFO    | filing_batches | read 665000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:39:20 | INFO    | filing_batches | read 670000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:39:30 | INFO    | filing_batches | read 675000 of 678629 filing(s) under /ssd/nvasilyeva/data/10x
+13:40:03 | INFO    | filing_batches | 253 batch(es); longest estimated at 15.9 hour(s) at 4.0 s/chunk
+13:40:05 | INFO    | filing_batches | wrote catalog and 253 batch index file(s) to /home/nvasilyeva/manager_sentiment/filing_batches
+13:40:33 | INFO    | __main__ | batch 0: cleaned 1840 filing(s), dropped 0
+13:40:33 | INFO    | __main__ | scoring batch 0
+13:40:38 | INFO    | reports | discovered 1840 filing(s) under /home/nvasilyeva/manager_sentiment/batch_work/batch_000/input
+13:40:38 | INFO    | __main__ | scoring 1840 filing(s) with strategy 'growth'
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 78/291 [00:00<00:00, 779.52it/s]Loading weights:  54%|█████▎    | 156/291 [00:00<00:00, 505.02it/s]Loading weights:  73%|███████▎  | 212/291 [00:00<00:00, 501.12it/s]Loading weights:  91%|█████████ | 265/291 [00:00<00:00, 461.11it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 498.53it/s]
+13:40:57 | INFO    | __main__ | loaded /ssd/nvasilyeva/models/Llama-3.1-8B as causal backend on cuda (window=131072, vocab=128256)
+13:40:57 | INFO    | __main__ | prompt ending: Future growth prospects appear to be
+13:40:58 | INFO    | __main__ | verbalizer: 81 positive / 58 negative vocabulary ids; 1 positive word(s) unreachable as a single token; 4 negative word(s) unreachable as a single token
+13:40:58 | WARNING | __main__ | positive words with no single-token form: reassured
+13:40:58 | WARNING | __main__ | negative words with no single-token form: apprehensive, dissatisfied, pessimistic, unsatisfied
+13:40:58 | INFO    | __main__ | chunking at 4096 token(s) (window 131072 - reserve 1000), overlap 240
+13:53:26 | INFO    | __main__ | checkpoint: 200 filing(s) scored, 0 failure(s), 12.5 min elapsed
