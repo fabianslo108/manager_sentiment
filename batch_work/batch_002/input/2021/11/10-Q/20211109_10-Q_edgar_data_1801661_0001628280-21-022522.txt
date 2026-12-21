@@ -1,0 +1,790 @@
+0001628280-21-022522.txt : 20211109
+
+10-Q
+ 1
+ sklz-20210930.htm
+ 10-Q
+
+sklz-20210930 
+ 
+ TABLE OF CONTENTS 
+
+UNITED STATES 
+ SECURITIES AND EXCHANGE COMMISSION 
+ Washington, D.C. 20549 
+ FORM 
+ (Mark One) 
+ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ For the quarterly period ended 
+ 
+ OR 
+ 
+ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ 
+ For the transition period from ______to______ 
+ 
+ Commission file number: 
+
+(Exact name of registrant as specified in its charter) 
+
+(State or other jurisdiction of incorporation or organization) 
+ (I.R.S. Employer Identification No.) 
+ 
+ , 
+
+(Address of Principal Executive Offices) 
+ (Zip Code) 
+ 
+ ) 
+ Registrant's telephone number, including area code 
+ Securities registered pursuant to Section 12(b) of the Act: 
+ Title of each class Trading Symbol(s) Name of each exchange on which registered 
+ 
+ Indicate by check mark whether the registrant: (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports); and (2) has been subject to such filing requirements for the past 90 days. No 
+ 
+ Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T 232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). 
+ No 
+ 
+ Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of large accelerated filer, accelerated filer, smaller reporting company and emerging growth company in Rule 12b-2 of the Exchange Act. 
+ Large accelerated filer 
+ Accelerated filer 
+
+Smaller reporting company 
+ 
+ Emerging growth company 
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. 
+ 
+ Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act). Yes No 
+
+As of November 1, 2021, the registrant had outstanding shares of Class A common stock and shares of Class B common stock. 
+
+TABLE OF CONTENTS 
+
+ SKILLZ INC. 
+ TABLE OF CONTENTS Page Note Regarding Forward Looking Statements PART I - FINANCIAL INFORMATION 
+ Item 1. Financial Statements (Unaudited) 
+ 1 
+ Item 2. Management s Discussion and Analysis of Financial Condition and Results of Operations 
+ 28 
+ Item 3. Quantitative and Qualitative Disclosures About Market Risk 
+ 40 
+ Item 4. Controls and Procedures 
+ 41 
+ PART II - OTHER INFORMATION 
+ Item 1. Legal Proceedings 
+ 42 
+ Item 1A. Risk Factors 
+ 42 
+ Item 2. Unregistered Sales of Equity Securities and Use of Proceeds 
+ 42 
+ Item 3. Defaults Upon Senior Securities 
+ 42 
+ Item 4. Mine Safety Disclosures 
+ 42 
+ Item 5. Other Information 
+ 42 
+ Item 6. Exhibits 
+ 43 
+ Signatures 
+ 44 
+
+NOTE REGARDING FORWARD-LOOKING STATEMENTS 
+ This Quarterly Report on Form 10-Q contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, or the Securities Act, and Section 21E of the Securities Exchange Act of 1934, as amended, or the Exchange Act, about Skillz Inc. we, us, our, or the Company and our industry that involve substantial risks and uncertainties. All statements other than statements of historical facts contained in this report, including statements regarding guidance, our future results of operations or financial condition, business strategy and plans, user growth and engagement, product initiatives, and objectives of management for future operations, are forward-looking statements. In some cases, you can identify forward-looking statements because they contain words such as anticipate, believe, contemplate, continue, could, estimate, expect, going to, intend, may, plan, potential, predict, project, should, target, will, or would or the negative of these words or other similar terms or expressions. We caution you that the foregoing may not include all of the forward-looking statements made in this report. 
+ You should not rely on forward-looking statements as predictions of future events. We have based the forward-looking statements contained in this Quarterly Report on Form 10-Q primarily on our current expectations and projections about future events and trends that we believe may affect our business, financial condition, results of operations, and prospects. These forward-looking statements are subject to risks, uncertainties, and other factors described in Item 1A, Risk Factors in our Annual Report on Form 10-K for the year ended December 31, 2020, as amended, as supplemented by our other Securities and Exchange Commission filings, including among other things: 
+ Our rapid growth may not be sustainable and depends on our ability to attract and retain end-users. 
+ Our business could be harmed if we fail to manage our growth effectively. 
+ We have a history of losses and we may be unable to achieve profitability. 
+ We rely on our third-party developer partners to continue to offer a competitive experience in existing and new games on our platform. 
+
+TABLE OF CONTENTS 
+
+ A limited number of games account for a substantial portion of our revenue. 
+ We rely on third-party service providers including cloud computing services, payment processors, and infrastructure service providers, and if we cannot manage our relationships with such providers or lose access to such services, our business, financial condition, results of operations and prospects could be adversely affected. 
+ Failure to maintain our brand and reputation could harm our business, financial condition and results of operations. 
+ The broader entertainment industry is highly competitive and our existing and potential users may be attracted to competing forms of entertainment. 
+ Our business is subject to a variety of U.S. and foreign laws, which are subject to change and could adversely affect our business. 
+ Failure to obtain, maintain, protect or enforce our intellectual property rights could harm our business, results of operations and financial condition. 
+ Economic downturns and political and market conditions beyond our control could adversely affect our business, financial condition and results of operations. 
+ The occurrence of a data breach or other failure of our cybersecurity. 
+ Failure to properly contain COVID-19 or another global pandemic in a timely manner could materially affect how we and our business partners are operating. 
+ Exercise of our outstanding warrants would result in dilution to our stockholders. 
+ The valuation of our warrants could increase the volatility in our net loss. 
+ These statements are based on our historical performance and on our current plans, estimates and projections in light of information currently available to us, and therefore you should not place undue reliance on them. The inclusion of this forward-looking information should not be regarded as a representation by us or any other person that the future plans, estimates or expectations contemplated by us will be achieved. Forward-looking statements made in this Quarterly Report on Form 10-Q speak only as of the date on which such statements are made, and we undertake no obligation to update them in light of new information or future events, except as required by law. 
+ You should carefully consider the above factors, as well as the factors discussed in other risks described in Item 1A, Risk Factors in our Annual Report on Form 10-K/A for the year ended December 31, 2020, as supplemented by our other Securities and Exchange Commission filings. The factors identified above should not be construed as an exhaustive list of factors that could affect our future results and should be read in conjunction with the other cautionary statements that are included in this Quarterly Report. Furthermore, new risks and uncertainties arise from time to time, and it is impossible for us to predict those events or how they may affect us. If any of these trends, risks or uncertainties actually occurs or continues, our business, revenue and financial results could be harmed, the trading price of our Class A common stock could decline and you could lose all or part of your investment. 
+
+TABLE OF CONTENTS 
+
+ PART I 
+ 
+ ITEM 1. FINANCIAL STATEMENTS 
+ 
+ SKILLZ INC. 
+ CONDENSED CONSOLIDATED BALANCE SHEETS 
+ (Unaudited, in thousands, except for number of shares and par value per share amounts) 
+ September 30, December 31, 2021 2020 Assets Current assets: Cash and cash equivalents Accounts receivable, net Prepaid expenses and other current assets Total current assets Property and equipment, net Investments in non-marketable equity securities Intangible assets, net Goodwill Other long-term assets Total assets Liabilities and stockholders equity Current liabilities: Accounts payable Accrued professional fees Other current liabilities Total current liabilities Long-term common stock warrant liabilities Other long-term liabilities Total liabilities Commitments and contingencies (Note 7) 
+ Stockholders equity: Preferred stock par value; million shares authorized issued and outstanding as of September 30, 2021 and December 31, 2020 
+ Common stock par value; million shares authorized; Class A common stock million shares authorized; million and million shares issued and outstanding as of September 30, 2021 and December 31, 2020, respectively; Class B common stock million shares authorized; million and million shares issued and outstanding as of September 30, 2021 and December 31, 2020, respectively 
+ Additional paid-in capital Accumulated deficit ) ) Total stockholders equity Total liabilities and stockholders equity 
+ See accompanying Notes to the Condensed Consolidated Financial Statements. 
+ 1 
+
+TABLE OF CONTENTS 
+
+ SKILLZ INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (1) 
+ (Unaudited, in thousands, except for number of shares and per share amounts) 
+ Three Months Ended September 30, Nine Months Ended September 30, 2021 2020 2021 2020 Revenue Costs and expenses: Cost of revenue Research and development Sales and marketing General and administrative Total costs and expenses Loss from operations ) ) ) ) Interest expense, net ) ) ) ) Change in fair value of common stock warrant liabilities Other income (expense), net ) ) ) Income (loss) before income taxes ) ) ) (Benefit) provision for income taxes ) ) Net income (loss) ) ) ) Net income (loss) per share attributable to common stockholders basic 
+ ) ) ) Weighted average common shares outstanding basic Net loss attributable to common stockholders diluted 
+ ) ) ) ) Net loss per share attributable to common stockholders diluted 
+ ) ) ) ) Weighted average common shares outstanding diluted 
+ (1) 
+ 
+ See accompanying Notes to the Condensed Consolidated Financial Statements. 
+ 2 
+
+TABLE OF CONTENTS 
+
+SKILLZ INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF STOCKHOLDERS EQUITY (1) 
+ (Unaudited, in thousands, except for number of shares) 
+ Preferred stock Common stock Additional paid-in capital Accumulated deficit Total stockholders equity Shares Amount Shares Amount Balance at December 31, 2019 ) Issuance of common stock upon exercise of stock options Stock-based compensation Net loss ) ) Balance at March 31, 2020 ) Issuance of redeemable convertible Series E preferred stock Issuance of common stock upon exercise of stock options Issuance of common stock upon exercise of stock options with promissory note Repurchase of common stock ) ) ) Stock-based compensation Net loss ) ) Balance at June 30, 2020 ) Issuance of redeemable convertible Series E preferred stock Issuance of common stock upon exercise of stock options Issuance of common stock upon exercise of stock options with promissory note Repurchase of common stock ) ) ) Repurchase of preferred stock ) ) ) Stock-based compensation Net loss ) ) Balance at September 30, 2020 ) Balance at December 31, 2020 ) Issuance of common stock upon exercise of stock options Issuance of common stock upon exercise of warrants and other, net Net cash contributions from follow-on offering Stock-based compensation Net loss ) ) Balance at March 31, 2021 ) Issuance of common stock upon exercise of stock options Issuance of common stock upon exercise of warrants and other, net Stock-based compensation Net loss ) ) Balance at June 30, 2021 ) Issuance of common stock upon exercise of stock options Issuance of common stock upon exercise of warrants and other, net Issuance of common stock for business combination Stock-based compensation Net income Balance at September 30, 2021 ) 
+ (1) 
+ 
+ See accompanying Notes to the Condensed Consolidated Financial Statements. 
+ 
+ 3 
+
+TABLE OF CONTENTS 
+
+ SKILLZ INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS 
+ (Unaudited, in thousands) Nine Months Ended September 30, 2021 2020 Operating Activities Net loss ) ) Adjustment to reconcile net loss to net cash used in operating activities: Depreciation and amortization Stock-based compensation Accretion of unamortized discount and amortization of issuance costs Fair value adjustment of financial instruments Impairment charge Deferred income taxes ) Change in fair value of common stock warrant liabilities ) Changes in operating assets and liabilities: Accounts receivable, net Prepaid expenses and other assets ) ) Deferred offering costs ) Accounts payable ) Accrued professional fees ) Loss contingency accrual Other liabilities Net cash used in operating activities ) ) Investing Activities Purchases of property and equipment, including internal-use software ) ) Investment in non-marketable equity securities ) Business combination, net of cash acquired ) Net cash used in investing activities ) ) Financing Activities Payments of capital lease obligations ) Payments for debt issuance costs ) Payments under debt agreements ) Proceeds from issuance of common stock in follow-on offering, net of underwriting commissions, and offering costs 
+ Payments made towards offering costs ) ) Proceeds from issuance of redeemable convertible preferred stock, net of 
+ issuance costs 
+ Proceeds from exercise of stock options and issuance of common stock Proceeds from exercise of common stock warrants, net of redemptions Payments made to repurchase common stock and preferred stock ) Net cash provided by financing activities Net change in cash, cash equivalents and restricted cash Cash, cash equivalents and restricted cash beginning of year Cash, cash equivalents and restricted cash end of year Supplemental cash flow data: Cash paid during the period for: Interest Noncash investing and financing activities: Issuance of common stock for business combination Remeasurement of redeemable convertible preferred stock Settlement of the Redeemable convertible Series E preferred stock forward contract liability Deferred offering costs in accounts payable and accrued liabilities Warrant liability reclassified to additional paid-in capital See accompanying Notes to the Condensed Consolidated Financial Statements. 
+ 4 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+1. 
+ per share were listed on the NYSE under the symbol SKLZ.WS. 
+ Skillz Platform Inc. was originally formed as Professional Gaming, LLC on March 28, 2012, changed its name to Lookout Gaming, LLC on May 18, 2012, and to Skillz LLC on January 31, 2013, before converting to a Delaware corporation with the name Skillz Inc. on April 29, 2013. 
+ 5 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ established in the Business Combination. 
+ 
+ Unaudited Interim Financial Statements 
+ The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with U.S. GAAP for interim financial information and in accordance with the rules and regulations of the SEC. Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete financial statements. The unaudited condensed consolidated financial statements reflect all normal and recurring adjustments that are, in the opinion of the Company s management, necessary for the fair presentation of the results of operations for the interim periods. Operating results for the three and nine months ended September 30, 2021 are not necessarily indicative of the results that may be expected for the year ending December 31, 2021. These unaudited interim condensed consolidated financial statements should be read in conjunction with the consolidated financial statements and related notes included in the Company s Annual Report on Form 10-K/A for the fiscal year ended December 31, 2020, as filed with the SEC on May 13, 2021. 
+
+2. 
+ 
+ 6 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ and of the Company s revenue in the three months ended September 30, 2021 and and of the Company s revenue in the three months ended September 30, 2020. Games provided by two developer partners accounted for and of the Company s revenue in the nine months ended September 30, 2021 and and of the Company s revenue in the nine months ended September 30, 2020. In the three and nine months ended September 30, 2021 and 2020, the Company generated less than and of its revenue from users outside of North America, respectively. 
+ End-User Incentive Programs 
+ To drive traffic to the platform, the Company provides promotions and incentives to end-users in various forms. Evaluating whether a promotion or incentive is a payment to a customer may require significant judgment. Promotions and incentives which are consideration payable to a customer are recognized as a reduction of revenue at the later of when revenue is recognized or when the Company pays or promises to pay the incentive. Promotions and incentives recorded as sales and marketing expense are recognized when the related cost is incurred by the Company. In either case, the promotions and incentives are recognized when they are used by end-users to enter into a paid Competition. 
+ 
+ Marketing promotions and discounts accounted for as a reduction of revenue. These promotions are typically pricing actions in the form of discounts that reduce the end-user entry fees and are offered on behalf of the game developers. Although not required based on the Company s agreement with its developers, the Company considers that the game developers have a valid expectation that certain incentives will be offered to end-users. The determination of a valid expectation is based on the evaluation of all information reasonably available to the game developers regarding the Company s customary business practices, published policies and specific statements. 
+ 
+ An example of an incentive for which the game developer has a valid expectation is Ticketz, which are a virtual currency earned for every Competition played based on the amount of the entry fee Ticketz ). Ticketz can be 
+ 7 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ million and million, respectively, related to these end-user incentives. For the nine months ended September 30, 2021 and 2020, the Company recognized a reduction of revenue of million and million, respectively, related to these end-user incentives. 
+ Marketing promotions accounted for as sales and marketing expense. When the Company concludes that the game developers do not have a valid expectation that the incentive will be offered, the Company records the related cost as sales and marketing expense. The Company s assessment is based on an evaluation of all information reasonably available to the game developers regarding the Company s customary business practices, published policies and specific statements. These promotions are offered to end-users to draw, re-engage, or generally increase end-users use of the Company s platform. 
+ An example of this type of incentive is limited-time Bonus Cash offers, which are targeted to specific end-users, typically those who deposit more frequently or have not made a deposit recently, via email or in-app promotions. The Company targets groups of end-users differently, offering specific promotions it thinks will best stimulate engagement. Similar to Bonus Cash earned from a redemption of Ticketz or an initial deposit, limited-time Bonus Cash can only be used by end-users to enter into future paid entry fee competitions and cannot be withdrawn by end-users. The Company also hosts engagement marketing leagues run over a period of days or weeks, which award league prizes in the form of cash or luxury goods to end-users with the most medals at the end of the league. End-users accumulate medals by winning Skillz enabled paid entry fee Competitions. Skillz determines whether or not to run a league, what prizes should be awarded, over what time period the league should run, and to which end-users the prizes should be paid, all at its discretion. The league parameters vary from one league to the next and are not reasonably known to the game developers. League prizes in the form of cash can be withdrawn or used by end-users to enter into future paid entry fee Competitions. 
+ For the three months ended September 30, 2021 and 2020, the Company recognized sales and marketing expense of million and million, respectively, related to these end-user incentives. For the nine months ended September 30, 2021 and 2020, the Company recognized sales and marketing expense of million and million, respectively, related to these end-user incentives. Including all other engagement marketing programs, total engagement marketing included in sales and marketing expense was million and million for the three months ended September 30, 2021 and 2020, respectively. For the nine months ended September 30, 2021 and 2020 total engagement marketing was million and million, respectively. 
+ Restricted cash is comprised of million which is pledged in the form of a letter of credit for the Company s new headquarters in San Francisco. 
+ 8 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ Restricted cash included in other long-term assets Cash, cash equivalents and restricted cash 
+ 
+ At September 30, 2021, the Company s reserve recorded for uncollectible accounts receivable was not significant to the condensed consolidated financial statements. 
+
+9 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+operating segment: Skillz Platform, Inc. The Company identifies its reporting unit by assessing whether there are components of its operating segment which constitute businesses for which discrete financial information is available and reviewed regularly by segment managers. The Company tests goodwill for impairment at least annually during the fourth fiscal quarter, or more frequently if indicators of impairment exist during the fiscal year. Events or circumstances which could trigger an impairment review include a significant adverse change in legal factors or in the business climate, loss of key customers, an adverse action or assessment by a regulator, unanticipated competition, a loss of key personnel, significant changes in the manner of the Company s use of the acquired assets or the strategy for the Company s overall business, significant negative industry or economic trends or significant underperformance relative to expected historical or projected future results of operations. 
+ 
+ When testing goodwill for impairment, the Company first performs a qualitative assessment. If the Company determines it is not more likely than not a reporting unit s fair value is less than its carrying amount, then no further analysis is necessary. If the Company determines it is more likely than not that a reporting unit s fair value is less than its carrying amount, then the Company compares the estimated fair value of the reporting unit with its carrying amount, including goodwill. If the estimated fair value of the reporting unit exceeds its carrying amount, goodwill is not considered to be impaired. If, however, the fair value of the reporting unit is less than its carrying amount, then such balance would be recorded as an impairment loss. Any impairment loss is limited to the carrying amount of goodwill allocated to the reporting unit. 
+ 
+ using the straight-line method of amortization. The Company reviews long-lived assets for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset or asset group may not be recoverable. Recoverability of an asset or asset group to be held and used is measured by a comparison of the carrying amount of an asset or asset group to the estimated undiscounted future cash flows expected to be generated by the asset or asset group. If the carrying amount of the 
+ 10 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+Advertising expenses were million and million during the three months ended September 30, 2021 and 2020, respectively, and million and million during the nine months ended September 30, 2021 and 2020, respectively. 
+ million in the year-to-date period ended September 30, 2020. The changes to the redemption values of the redeemable convertible preferred stock were previously accounted for as adjustments to net loss available to common stockholders for each of the respective periods ended. For further details regarding the accounting for the Business Combination, see Note 3. 
+ million units, consisting of share of Class A common stock of FEAC and one-fourth of one warrant, at a price of per unit. Each whole warrant entitles the holder to purchase share of Class A common stock at an exercise price of per share (the Public Warrants ). Simultaneously with the closing of FEAC s initial public offering, FEAC completed the private sale of warrants to FEAC s sponsor at a purchase price of per warrant (the Private Warrants ). In connection with the Business Combination, FEAC s sponsor agreed to forfeit Private Warrants. Each Private Warrant allows the sponsor to 
+ 11 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ share of Class A common stock at per share. Subsequent to the Business Combination, Public Warrants and Private Warrants remained outstanding as of September 30, 2021. 
+ The Private Warrants and the shares of common stock issuable upon the exercise of the Private Warrants are not transferable, assignable or salable until after the completion of a Business Combination, subject to certain limited exceptions. Additionally, the Private Warrants are exercisable for cash or on a cashless basis, and are non-redeemable so long as they are held by the initial purchasers or their permitted transferees. If the Private Warrants are held by someone other than the initial purchasers or their permitted transferees, the Private Warrants will be redeemable by the Company and exercisable by such holders on the same basis as the Public Warrants. 
+ The Company evaluated the Public and Private Common Stock Warrants under ASC 815-40, Derivatives and Hedging Contracts in Entity s Own Equity , ASC 815-40 ), and concluded that they do not meet the criteria to be classified in stockholders equity. Specifically, the exercise of the Public and Private Common Stock Warrants may be settled in cash upon the occurrence of a tender offer or exchange that involves 50 or more of the Company s Class A stockholders. As there are two classes of common stock, not all of the stockholders need to participate in such tender offer or exchange to trigger the potential cash settlement and the Company does not control the occurrence of such an event, the Company concluded that the Public Warrants and Private Warrants do not meet the conditions to be classified in equity. Since the Public and Private Common Stock Warrants meet the definition of a derivative under ASC 815, the Company recorded these warrants as liabilities on the balance sheet at fair value, with subsequent changes in their respective fair values recognized in the consolidated statement of operations at each reporting date. Because the Public Warrants were publicly traded and thus had an observable market price in an active market, they were valued based on their trading price as of each reporting date. 
+ The Private Warrants were valued using the Black-Scholes-Merton Option BSM pricing model that is based on the individual characteristics of the warrants on the valuation date, which include the Company s stock price and assumptions for expected volatility, expected life and risk-free interest rate, as well as the present value of the minimum cash payment component of the instrument for the warrants, when applicable. Changes in the assumptions used could have a material impact on the resulting fair value of each warrant. The primary inputs affecting the value of the warrant liability are the Company s stock price and volatility in the Company's stock price, as well as assumptions about the probability and timing of certain events, such as a change in control or future equity offerings. Increases in the fair value of the underlying stock or increases in the volatility of the stock price generally result in a corresponding increase in the fair value of the warrant liability; conversely, decreases in the fair value of the underlying stock or decreases in the volatility of the stock price generally result in a corresponding decrease in the fair value of the warrant liability. 
+ 
+ Derivative Financial Instruments 
+ 
+ 12 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ . 
+ 
+ For awards with market conditions, the Company determines the grant date fair value utilizing a Monte Carlo valuation model, which incorporates various assumptions including expected stock price volatility, expected term, risk-free interest rates, expected date of a qualifying event, expected capital raise percentage and market capitalization milestones. Given the limited market trading history subsequent to the Business Combination and no public market for the Company s shares prior to the Business Combination, the Company estimates the volatility of common stock on the date of grant based on the weighted 
+ 13 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+As of September 30, 2021 and December 31, 2020 and for the three and nine months ended September 30, 2021 and 2020, the Company did not have material revenue earned or assets located outside of the United States. 
+ 
+ 14 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+3. 
+ shares (the "Exchange Ratio") of common stock. Unless otherwise stated, the Exchange Ratio was applied to the number of shares and share prices of Old Skillz throughout these consolidated financial statements. 
+ 15 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ shares of Old Skillz Stock Election Shares received merger consideration in the form of shares of the Company s Class A common stock and shares of the Company s Class B common stock, and holders of shares of Old Skillz Cash Election Shares received cash consideration of . 
+ Pursuant to the Merger Agreement, Eagle Equity Partners II, LLC (the Sponsor delivered of its shares of FEAC Class B common stock into escrow that were subject to forfeiture if certain earnout conditions described more fully in the Merger Agreement were not satisfied. The earnout conditions have been fully satisfied and, in March 2021, the Earnout Shares (as defined below) were released from escrow in accordance with the terms of the Merger Agreement. When the earnout conditions were fully satisfied, of such shares were released to the Sponsor in the form of shares of the Company s Class A common stock (the Sponsor Earnout Shares ), and the other shares were released to the Old Skillz stockholders (the Skillz Earnout Shares , and collectively with the Sponsor Earnout Shares, the Earnout Shares ), who received shares of the Company s common stock as a result of the FEAC Business Combination in the form of shares of Class A common stock of the Company (other than the Founder and a trust for the benefit of his family members, who received shares of Class B common stock of the Company). The Earnout Shares are accounted for as equity classified equity instruments, were included as merger consideration as part of the Reverse Recapitalization, and recorded in additional paid-in capital. 
+ In connection with the FEAC Business Combination, certain institutional investors (the Investors purchased from the Company an aggregate of shares of Class A common stock (the Private Placement ), for a purchase price of per share and an aggregate purchase price of million (the Private Placement Shares ), pursuant to separate subscription agreements (each, a Subscription Agreement entered into effective as of September 1, 2020. 
+ The FEAC Business Combination is accounted for as a reverse recapitalization in accordance with U.S. GAAP. Under this method of accounting, FEAC was treated as the acquired company and Old Skillz is treated as the acquirer for financial reporting purposes. Accordingly, for accounting purposes, the FEAC Business Combination was treated as the equivalent of Old Skillz issuing stock for the net assets of FEAC, accompanied by a recapitalization. The net assets of FEAC were stated at historical cost, with no goodwill or other intangible assets recorded. 
+ Upon the closing of the FEAC Business Combination, the Company's certificate of incorporation was amended and restated to, among other things, increase the total number of authorized shares of all classes of capital stock to shares, par value per share, of which, shares are designated as Class A common stock, shares are designated as Class B common stock, and shares are designated as preferred stock. 
+ Acquisition of Aarki, Inc. 
+ On July 16, 2021, the Company completed the acquisition of Aarki, Inc. Aarki and acquired of the outstanding equity and voting interest of Aarki under the terms of the Agreement and Plan of Merger. The Company transferred million in consideration comprised of million in cash and the remaining million comprised of million shares of Skillz Class A common stock to the existing Aarki stockholders. The addition of Aarki s technology-driven marketing platform will result in significant efficiencies in user-acquisition costs, which can be reinvested to acquire more users to accelerate growth and provide a broader product offering, including media buying capabilities to better serve game developers. The financial results of Aarki have been included in the Company s consolidated financial statements since the date of the acquisition. 
+ The Company has included the financial results of Aarki in the consolidated financial statements from the date of acquisition. During the three and nine months ended September 30, 2021, Aarki contributed revenue of million and a net loss of million. 
+ 16 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ Common stock issued (1) 
+ Total purchase price _______________ 
+ (1) The fair value of the Skillz Class A Common Stock issued in the merger is based on shares issued on the July 16, 2021 acquisition date at the closing price of the Company s common stock on such date of per share. 
+ Accounts receivable, net Prepaid expenses and other current assets Property, plant and equipment, net Intangible assets, net Other long-term assets Accounts payable ) Accrued professional fees ) Other current liabilities ) Deferred tax liabilities ) Other long-term liabilities ) Identifiable net assets acquired Goodwill Total purchase price 
+ Customer relationships Trademark and trade name Total identifiable intangible assets acquired 
+ Assumptions in the Allocation of Purchase Price 
+ The Company prepared the purchase price allocation for Aarki and considered or relied upon reports of a third party valuation expert to calculate the fair value of identifiable intangible assets. Estimates of fair value require management to make significant estimates and assumptions. The goodwill recognized is attributable primarily to the acquired workforce, expected cost-saving synergies and other benefits that the Company believes will result from use of the Aarki technology-driven marketing platform with the operations of Skillz. The goodwill recorded in connection with the Aarki acquisition is not expected to be deductible for tax purposes. 
+ Certain liabilities included in the purchase price allocation are based on management s best estimates of the amounts to be paid or settled and based on information available at the time the purchase price allocations were prepared. Updates to the 
+ 17 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ million and million for the three and nine months ended September 30, 2021, respectively, in connection with the business combination for legal, accounting and other professional services fees. These costs are included in the general and administrative expenses on the consolidated statement of operations. Direct and incremental transaction costs related to equity offerings that would not otherwise have been incurred are treated as a reduction of the cash proceeds and are deducted from the Company s additional paid-in capital. Accordingly, million was incurred related to equity issuance costs for the three and nine months ended September 30, 2021 in connection with the issuance of Skillz Class A shares to the Aarki stockholders. 
+ Pro-Forma Financial Information 
+ The financial information in the table below summarizes the combined results of operations of the Company and Aarki, on a pro forma basis, as though the companies had been combined as of the beginning of the periods presented. The pro forma financial information is presented for informational purposes only and is not indicative of the results of operations that would have been achieved if the acquisition had taken place on January 1, 2020 or of results that may occur in the future. 
+ Net loss ) ) ) 
+ 18 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ 4. 
+ 
+ Prepaid expenses Other current assets Prepaid expenses and other current assets 
+ Property and Equipment, Net 
+ Computer equipment and servers Furniture and fixtures Leasehold improvements Construction in progress Total property and equipment Accumulated depreciation and amortization ) ) Property and equipment, net 
+ Depreciation and amortization expense related to property and equipment was million and million during the three months ended September 30, 2021 and 2020, respectively, and million and million during the nine months ended September 30, 2021 and 2020, respectively. 
+ Intangible Assets, Net 
+ ) Customer relationships ) Trademark and trade name ) Intangible assets, net ) 
+ 19 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ Additions Amortization ) Ending balance at September 30, 2021 
+ Sales and marketing General and administrative Total amortization expense 
+ 2022 2023 2024 2025 Thereafter Total 
+ 
+ Goodwill acquired Balance as of September 30, 2021 
+ 20 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ Accrued compensation Accrued publisher fees End-user liability, net Accrued developer revenue share Short-term lease obligations Other accrued expenses Other current liabilities 
+
+5. 
+ million and million, respectively, and were comprised of cash on hand and money market funds classified within Level 1 of the fair value hierarchy. 
+ 
+ Total fair value Fair Value Measurements as of December 31, 2020 Liabilities included in: Level 1 Level 2 Level 3 Total Public Common Stock Warrants Private Common Stock Warrants Total fair value 
+ The Public Warrants were classified within Level 1 as they are publicly traded and had an observable market price in an active market. The Private Warrants were classified within Level 3 as they were valued based on a BSM pricing model, which involved the use of certain unobservable inputs, such as expected volatility estimated based on the average historical stock price volatility of comparable companies. As of December 31, 2020, the fair value of the Private Warrants liability was million. During the three and nine months ended September 30, 2021, the fair value of the Private Warrants liability decreased by million and million, respectively. As of September 30, 2021, the fair value of the Private Warrants liability was million. 
+ 21 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ 6. 
+ 
+ million as of September 30, 2021 and is classified within Investments in non-marketable equity securities in our consolidated balance sheets. The Company did not have any investments without readily determinable fair value as of December 31, 2020. The Company did not record any adjustments to the carrying value of its non-marketable equity securities accounted for under the measurement alternative, and did not recognize any gains or losses related to the sale of non-marketable equity securities in the three and nine months ended September 30, 2021. 
+ 
+ 7. 
+ million in compensatory damages. Accordingly, the Company has recorded a loss contingency accrual and corresponding general and administrative expense for this amount. The Company believes that the jury verdict is the result of significant trial error and seeks to overturn the verdict in post-trial motions before the court and, if necessary, appeal the matter. 
+ 
+ 8. 
+ Public Warrants and Private Warrants outstanding. During the nine months ended September 30, 2021, and of Public Warrants and Private Warrants, respectively, were exercised for total proceeds of million. 
+ As part of FEAC s initial public offering, Public Warrants were sold. The Public Warrants entitle the holder thereof to purchase share of Class A common stock at a price of per share, subject to adjustments. The Public Warrants were only exercisable for a whole number of shares of Class A common stock. No fractional shares were issued upon exercise of the warrants. The Public Warrants had an expiration date of 5:00 p.m. New York City time on December 16, 2025, or earlier upon redemption or liquidation. The Public Warrants were listed on the NYSE under the symbol SKLZ.WS. 
+ The Company was permitted to call the Public Warrants for redemption starting anytime, in whole and not in part, at a price of per warrant, so long as the Company provides not less than days prior written notice of redemption to each warrant holder, and if, and only if, the reported last sale price of Class A common stock equaled or exceeded per share for any trading days within a -trading day period ending on the third trading day prior to the date the Company sent the notice of redemption to the warrant holders, provided there was an effective registration statement covering the shares of Class A common stock issuable upon exercise of the warrants at such time. 
+ On July 16, 2021, the Company announced the redemption of all Public Warrants that remained outstanding on August 16, 2021. On August 16, 2021, Public Warrants remained unexercised at 5pm New York City time, and such warrants expired and were no longer exercisable, and the holders of those Public Warrants are entitled to receive only the redemption price of per warrant. 
+ 22 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ Private Placement Warrants with FEAC s sponsor. In connection with the Business Combination, FEAC s sponsor agreed to forfeit private placement warrants. Each outstanding Private Placement Warrant is exercisable for share of Class A common stock at a price of per share, subject to adjustment. 
+ days after the completion of a business combination, subject to certain limited exceptions. Additionally, the Private Warrants will be non-redeemable so long as they are held by the initial purchasers or such purchasers permitted transferees. If the Private Warrants are held by someone other than their initial purchasers or their permitted transferees, the Private Warrants will be redeemable by the Company and exercisable by such holders on the same basis as the Public Warrants. 
+ 
+ 9. 
+ vote per share and holders of Class B common stock are entitled to votes per share. Shares of Class B common stock are convertible into an equivalent number of shares of Class A common stock and generally convert into shares of Class A common stock upon transfer. Any dividends paid to the holders of Class A common stock and Class B common stock will be paid on a pro rata basis. On a liquidation event, any distribution to common stockholders is made on a pro rata basis to the holders of the Class A common stock and Class B common stock. 
+ As of September 30, 2021, the Company has authorized a total of million shares, consisting of million shares of Class A common stock, par value per share Class A common stock ), million shares of Class B common stock, par value per share Class B common stock ), and million shares of preferred stock, par value per share preferred stock ). 
+ shares of Class A common stock, for an aggregate purchase price of million, before issuance costs of million. In connection with the public offering, certain stockholders of the Company sold an aggregate of shares, including the full exercise of the underwriters option to purchase an additional additional shares. The purchase price per share, net of the underwriter discount, was . The Company incurred transaction costs of million in connection with this sale of shares by certain stockholders, which was recorded as expense during the quarter. 
+ 
+ 10. 
+ Sales and marketing General and administrative Total stock-based compensation expense 
+ 23 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ years from the date of grant. Restricted stock units RSUs are also granted under the 2020 Plan. These awards typically have a cliff vesting period of year and continue to vest quarterly thereafter. The 2020 Plan also permits the Company to grant stock-based awards with performance or market conditions. In connection with the closing of the Business Combination, the Company entered into certain option agreements that include vesting conditions contingent upon the attainment of volume weighted average price targets related to the Company s Class A common stock on the NYSE. 
+ The 2020 Plan permits the Company to deliver up to shares of common stock pursuant to awards issued under the 2020 Plan, consisting of shares which may be of Class A and/or Class B common stock, shares of Class A common stock and shares of Class B common stock. The total number of shares of Class A common stock and Class B common stock that will be reserved and that may be issued under the 2020 Plan will automatically increase on the first trading day of each calendar year, beginning with calendar year 2021, by a number of shares equal to five percent of the total number of shares of Class A common stock and Class B common stock, respectively, outstanding on the last day of the prior calendar year. 
+ Stock Options and Restricted Stock Units 
+ Options and restricted stock units granted ) Options exercised and restricted stock units released ) ) Options and restricted stock units canceled ) ) Balance at September 30, 2021 Exercisable at December 31, 2020 Exercisable at September 30, 2021 Unvested at December 31, 2020 Unvested at September 30, 2021 
+ 24 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ million and million shares of restricted common stock, respectively, previously issued upon the early exercise of grants by certain executives. 
+ The number of RSUs granted does not include million performance based RSUs which the Company issued in 2021 and 2020, as the performance-based RSUs are not deemed granted for accounting purposes. The number of RSUs granted excludes million of performance stock units granted during September 2021 to the Chief Executive Officer. Refer to the 2021 CEO Performance Award disclosure below for further details. 
+ As of September 30, 2021, unrecognized stock-based compensation expense related to unvested stock options, restricted common stock, RSUs, performance-based RSUs and performance stock units was million. The weighted-average period over which such compensation expense will be recognized is years. 
+ 
+ On May 4, 2021, the Company entered into a transition and release agreement providing for Mr. Henry s retirement from his position as Chief Financial Officer CFO of the Company, effective June 20, 2021. As part of the transition and release agreement, certain stock options of the CFO were modified to vest through August 10, 2021, the separation date, based on Mr. Henry s continuous service to the Company in an executive advisor role from June 21, 2021 through the separation date. This modification resulted in million of incremental stock-based compensation expense recorded in the condensed consolidated statement of operations through the third quarter of 2021. The Company recognized million and million of this expense for the three and nine months ended September 30, 2021, respectively. 
+ The aggregate intrinsic value of options exercised was million and million during the three months ended September 30, 2021 and 2020, respectively, and million and million during the nine months ended September 30, 2021 and 2020, respectively. 
+ - 
+ - 
+ Risk-free interest rate - 
+ - 
+ Expected term (in years) - 
+ - 
+ Expected dividend yield Weighted average estimated fair value of stock options granted during the period 
+ (1) For the three and nine months ended September 30, 2021, the above assumptions were used to estimate the fair value of certain stock options previously granted to the CFO, that were modified as part of the transition and release agreement. 
+ 
+ 2021 CEO Performance Award 
+ In September 2021, the Company granted the Company s Chief Executive Officer CEO ), an award of up to million performance stock units (the CEO Performance Award under the Company s 2020 Plan, pursuant to which the CEO may earn one share of the Company s Class A Common Stock for each performance stock unit that vests based on the achievement of certain Market Capitalization Milestones (as defined in the award agreement for the CEO Performance Award, the Award Agreement ). 
+ The performance stock units are divided into four tranches, with each tranche corresponding to a Market Capitalization Milestone ranging from to times the Company s market capitalization baseline. Each tranche will vest if and when the Company s market capitalization equals or exceeds the corresponding Market Capitalization Milestone at any point during the performance period following the grant date (the Performance Period ). For purposes of determining achievement of the Market Capitalization Milestones, the Company s market capitalization is calculated based on the trailing -trading day 
+ 25 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ -trading day VWAP of the Company s Class A common stock on the grant date and the average number of outstanding shares during such period. 
+ The CEO s service as Chief Executive Officer (or Chairman and Chief Product Officer) of the Company other than (i) by the Company for Cause (as defined in the Award Agreement) or (ii) by the CEO without Good Reason (as defined in the Award Agreement), any unvested tranche will remain outstanding until the earlier of nine months following such termination of service and the end of the Performance Period and will vest if and when the Market Capitalization Milestones are achieved. Any unvested performance stock units will be forfeited automatically upon any other termination of the CEO s service as Chief Executive Officer (or Chairman and Chief Product Officer) of the Company. 
+ If a Change in Control occurs during the Performance Period, any unvested tranche shall vest as of the effective time of such Change in Control to the extent that the Market Capitalization Milestones are achieved, using the higher of (1) the Company s -trading day VWAP prior to the effective time of the Change in Control and (2) the price per share received by the Company s stockholders in the Change in Control. 
+ The million grant date fair value of the CEO Performance Award was estimated using a model based on multiple stock price paths developed through the use of a Monte Carlo simulation that incorporates into the valuation the possibility that the market condition targets may not be satisfied. During the three and nine months ended September 30, 2021, the Company recognized million in compensation expense related to this grant. As of September 30, 2021, the unrecognized stock-based compensation cost related to non-vested CEO Performance Award was million. The Company expects this cost to be recognized over a remaining weighted-average period of approximately years. 
+ 
+ Employee Stock Purchase Plan 
+ In June 2021, the Company commenced its first offering period under the Skillz, Inc. Employee Stock Purchase Plan (the employee Stock Purchase Plan), which assists employees in acquiring a stock ownership interest in the Company and encourages them to remain in the employment of the Company. The Employee Stock Purchase Plan is intended to qualify under Section 423 of the Internal Revenue Code. The employee Stock Purchase Plan permits eligible employees to purchase common stock at a discount through payroll deductions during specified offering periods. No employee may purchase more than 25,000 worth of stock in any calendar year. The price of shares purchased under the Employee Stock Purchase Plan is equal to of the fair market value of the common stock on the first or last day of the offering period, whichever is lower. The total Employee Stock Purchase plan expense for the three and nine months ended September 30, 2021 was million and million, respectively. 
+ 
+ 11. million and thousand for the three months ended September 30, 2021 and 2020, respectively. This represents an effective tax rate for the respective periods of ) and ) . The Company s income tax (benefit) provision was ) million and thousand for the nine months ended September 30, 2021 and 2020, respectively. This represents an effective tax rate for the respective periods of and ) . The Company has historically been in an overall loss position and is only subject to state and foreign taxes. The Company maintains a full valuation allowance for all of its deferred tax assets. The purchase accounting for the Aarki acquisition gave rise to a deferred tax liability during the three and nine months ended September 30, 2021; this resulted in a partial release of prior valuation allowance and a discrete benefit of million was recorded. The effective tax rate differs from the federal statutory rate due to the discrete benefit from the partial release of the valuation allowance, as well as due to foreign taxes and state taxes . 
+ 
+ 12. 
+ 
+ 26 
+
+TABLE OF CONTENTS 
+ SKILLZ INC. 
+ NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (Unaudited, amounts in tables are in thousands, unless otherwise noted) 
+
+ 13. 
+
+) ) ) Denominator: Weighted average common shares outstanding basic 
+ Net income (loss) per share attributable to common stockholders basic ) ) ) Numerator: Net income (loss) basic ) ) ) Decrease in fair value of public and private common stock warrant liabilities ) ) Net loss diluted ) ) ) ) Denominator: Weighted average common shares outstanding basic Incremental common shares from assumed exercise of public and private common stock warrants Weighted average common shares outstanding diluted Net loss per share attributable to common stockholders diluted ) ) ) ) 
+ Common stock options Performance stock units Restricted stock units Total 
+ 27 
+
+TABLE OF CONTENTS 
+
+ ITEM 2. MANAGEMENT S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+ Forward-Looking Statements 
+ The following Management s Discussion and Analysis of Financial Condition and Results of Operations MD A is intended to help the reader understand the results of operations and financial condition of Skillz Inc. MD A is provided as a supplement to, and should be read in conjunction with, our Annual Report on Form 10-K/A for the year ended December 31, 2020, and our financial statements and the accompanying Notes to Financial Statements (Part I, Item 1 of this Form 10-Q). 
+ 
+ Overview 
+ We operate a marketplace that connects the world through competition, serving both developers and users. Our platform enables fair, fun and competitive gaming experiences and the trust we foster with users is the foundation upon which our community is built. We believe our marketplace benefits from a powerful network effect: compelling content attracts users to our platform, while the increasing size of our audience attracts more developers to create new interactive experiences on our platform. 
+ Skillz was founded in 2012 by Andrew Paradise and Casey Chafkin with the vision to make eSports accessible to everyone possible. As of the three months ended September 30, 2021, the platform had 3.0 million monthly active users MAUs and hosts an average of over 6 million daily tournaments, including 2 million paid entry daily tournaments, offering over 150 million in prizes each month. As of September 30, 2021, we had over 10,000 registered game developers on our platform that have launched a game integration. 
+ Our culture is built upon a set of values established by our founders, aligning the company and its employees in a common vision. Our seven values are: Honor; Mission; Collaboration; Productivity; Willingness; Frugality; and Balance. Our approach has focused on trust and fairness for users enabling game developers to focus on what they do best: build great content. 
+ Our technology capabilities are industry-leading and provide the tools necessary for developers to compete with the largest and most sophisticated mobile game developers in the world. Our easy-to-integrate software development kit SDK and developer console allow our developers to monitor, integrate and update their games seamlessly over the air. We ingest and analyze over 300 data points from each game play session, enhancing our data-driven algorithms and LiveOps systems. Moreover, we have developed a robust platform enabling fun, fair and meaningful competitive gameplay. 
+ For the three months ended September 30, 2021 and 2020, the games Solitaire Cube, 21 Blitz and Blackout Bingo accounted for 71 and 77 , respectively, of our revenue. For the three months ended September 30, 2021, the developers Tether and Big Run accounted for 43 and 37 , respectively, of our revenue. For the three months ended September 30, 2020, Tether and Big Run accounted for 56 and 31 , respectively, of our revenue. For the nine months ended September 30, 2021 and 2020, Solitaire Cube, 21 Blitz and Blackout Bingo account for 73 and 79 , respectively, of our revenue. For the nine months ended September 30, 2021, Tether and Big Run accounted for 43 and 39 , respectively, of our revenue. For the nine months ended September 30, 2020, Tether and Big Run accounted for 63 and 25 , respectively, of our revenue. Our top titles rotate over time as more games generate success on the Skillz platform. In the nine months ended September 30, 2021 and 2020, the number of games that generated over 1 million of annualized GMV has grown by 10 to 45 from 35. GMV represents entry fees that may be paid using cash deposits, prior cash winnings that have not been withdrawn, and end-user incentives. 
+ For the three months ended September 30, 2021 and 2020, we served 3.0 million and 2.7 million MAUs, respectively, and had monthly average revenue per user ARPU of 11.40 and 7.44, respectively. For the nine months ended September 30, 2021 and 2020, we served 2.7 million and 2.6 million MAUs, respectively, and had monthly ARPU of 11.40 and 6.93, respectively. We monitor the conversion of users to paying users based on the ratio of Paying MAU to MAU. For each of the third quarters of 2021 and 2020, our Paying MAU to MAU ratio was 17 and 13 , respectively and our Paying MAU was 0.51 million and 0.35 million, respectively and our monthly ARPPU was 66.82 and 57.84, respectively. For the nine months ended 2021 and 2020, our Paying MAU to MAU ratio was 18 and 12 , respectively, our Paying MAU was 0.48 million and 0.30 million, respectively, and our ARPPU was 63.65 and 59.72, respectively. We see a substantial opportunity for our developers to expand beyond casual content into other genres of interactive entertainment, from first-person shooters to racing games. In the three and nine months ended September 30, 2021 and 2020, we generated less than 12 and 10 of our revenue from users outside of North America, respectively, leaving us with several large untapped international markets. We see a significant opportunity to build partnerships with brands to sponsor tournaments on our platform to both inc rease our brand awareness and achieve improvements in profitability through advertiser sponsored prizes. 
+ 
+ 28 
+
+TABLE OF CONTENTS 
+
+ On July 16, 2021, the Company completed the acquisition of Aarki, Inc. Aarki and acquired 100 of the outstanding equity and voting interest of Aarki under the terms of the Agreement and Plan of Merger. The Company paid 162.3 million in consideration comprised of 95.3 million in cash and the remaining 67.1 million comprised of 4.4 million shares of Skillz Class A common stock to the existing Aarki stockholders. The addition of Aarki s technology-driven marketing platform will result in significant efficiencies in user-acquisition costs, which can be reinvested to acquire more users to accelerate growth and provide a broader product offering, including media buying capabilities to better serve game developers. The financial results of Aarki have been included in the Company s consolidated financial statements since the date of the acquisition. Refer to Note 3, Business Combinations, of the notes to the consolidated financial statements for further discussion. 
+ 
+ Our Financial Model 
+ Skillz s financial model aligns the interests of gamers and developers, driving value for our stockholders. By monetizing thro ugh competition, our system eliminates friction that exists in traditional monetization models between the developer and the gamer. The more gamers enjoy our platform, the longer they play, creating more value for Skillz and our developers. By generating higher player to payor conversion, retention and engagement, we are able to monetize users at higher than what our developers would generate through advertisements or in-game purchases. 
+ Our platform allows users to participate in fair competition, while rewarding developers who create games that keep players engaged. We generate revenue by receiving a percentage of player entry fees in paid contests, after deducting end-user prize money (i.e., winnings from the Competitions), end-user incentives accounted for as reduction of revenue and the profit share paid to developers (the Take Rate ). GMV represents entry fees that may be paid using cash deposits, prior cash winnings that have not been withdrawn, and end-user incentives. 
+ Cash deposits represented approximately 10 of total entry fees for the three and nine months ended September 30, 2021, and 11 of total entry fees for the three and nine months ended September 30, 2020. Prior cash winnings that have not been withdrawn represented approximately 80 and 81 of total entry fees for the three and nine months ended September 30, 2021, respectively, and 82 of total entry fees for the three and nine months ended September 30, 2020. End-user incentives represented approximately 10 and 9 of total entry fees for the three and nine months ended September 30, 2021, respectively and 7 of total entry fees for the three and nine months ended September 30, 2020. Our model has allowed us to grow users, developers and revenue steadily while driving meaningful operating leverage. 
+ The following are key elements of our financial model: 
+ The scale, growth and engagement of the users As we continue to acquire users, our ability to match comparable players, on both skill level and tournament template, in a fair and timely manner improves. Better matching leads to stronger engagement and the ability to create larger tournaments with more profitable take rates. This creates a stickier, more engaging, and continuously improving experience for our players, which in turn attracts more players to our platform, creating a positively reinforcing cycle leading to ever-improving gaming experiences. On our platform, 1 we estimated the average game play per paying user was 64 and 63 minutes per day during the three months ended September 30, 2021 and 2020, respectively, and 64 and 60 minutes per day during the nine months ended September 30, 2021 and 2020, respectively. 
+ The scale, growth and partnership of our developers We have created a platform that drives economic success for our developers. Our end-to-end platform allows developers to focus on creating games by automating and optimizing integral parts of their businesses from user acquisition and monetization to game optimization. Our built-in payments, analytics, customer support, and live operations platform enables our developers to consistently learn, grow, earn and share in our success. 
+ Product-first philosophy and data science capabilities We have built a culture that puts product first, driving our impact with users and developers and then scaling marketing investment. In the three and nine months ended September 30, 2021, 43 and 41 , respectively, of our salary costs was spent on product development. Our easy-to-integrate SDK contains over 220 features in a 16-MB package which allows for over-the-air upgrades. Our intuitive Developer Console dashboard enables our developers to rapidly integrate and monitor the performance of their games. Our LiveOps system enables us to manage and optimize the user experience across the thousands of games on our platform. 
+ 
+ We collect over 300 data points during each gameplay session to feed our big data assets which augment all elements of our platform. Our key data science technologies drive our player rating and matching, anti-cheat and anti-fraud, and user experience personalization engine. 
+ 
+ 1 Based on the average number of tournament entries per day multiplied by 4 minutes per tournament. Skillz tracks the number of games that end users play but does not monitor end user playing time on its platform, and this estimate is based on the time allowed to complete a tournament in the top three games for paying users featured on our platform. Accordingly, the actual time paying users spend per day on the platform may be less than such estimate. 
+ 29 
+
+TABLE OF CONTENTS 
+
+ Our unit economics Our proprietary and highly scalable software platform produces revenue at a low direct cost, contributing to our gross margins. Once acquired, each user cohort contributes predictably to revenue over its life. A cohort is all the users acquired in the period presented. A user is considered part of a cohort based on the first time they make a deposit and enter a paid tournament. Once a user is considered part of a cohort, they are always counted in that cohort. 
+ For example, our 2016 cohort contributed 6.0 million in revenue in the first year, 5.3 million in the second year, 5.3 million in the third year, 6.5 million in the fourth year, and 7.2 million in the fifth year. Our 2017 cohort contributed 10.6 million in revenue in the first year, 10.1 million in the second year. 9.2 million in the third year and 9.5 million in the fourth year. Our 2018 cohort contributed 34.1 million in revenue in the first year, 35.2 million in the second year, and 31.5 million in the third year. Our 2019 cohort contributed 69.1 million in revenue in the first year and 64.3 million in the second year. Our 2020 cohort contributed 118.6 million in revenue in the first year. 
+
+Key Components of Results of Operations 
+ Revenue 
+ Sk illz provides a service to the game developers aimed at improving the monetization of their game content. The monetization service provided by Skillz allows developers to offer multi-player competition to their end-users which increases end-user retention and engagement. 
+ By utilizing the Skillz monetization services, game developers can enhance the player experience by enabling them to compete in head-to-head matches, live tournaments, leagues, and charity tournaments and increase player retention through referral bonus programs, loyalty perks, on-system achievements and Bonus Cash. Skillz provides developers with a SDK that they can download and integrate with their existing games. The SDK serves as a data interface between Skillz and the game developers that enables Skillz to provide monetization services to the developer. Specifically, thes e monetization services include end-user registration services, player matching, fraud and fair play monitoring, and billing and settlement services. The SDK and Skillz monetization services provide the following key benefits to the developers: 
+ Streamlined game and tournament management allowing players to register with the developer to compete in games for prizes while earning Skillz loyalty perks; 
+ Fair play in each tournament via the Skillz suite of fairness tools, including skill-based player matching and fraud monitoring; 
+ Improved end-user retention by rewarding the most loyal players with Ticketz which can be redeemed in the Skillz virtual store and are earned in every match and can be redeemed for prizes or credits to be used towards future paid entry fee tournaments; 
+ Marketing campaigns through main-stream online advertising networks and social media platforms to drive end-user traffic to developers games within the Skillz ecosystem; 
+ Systematic calls to end-user action via push notifications to users with game results, promotional offers, and time-sensitive actions; and 
+ Process end-user payments, billings and settlements on behalf of the developer to enable players to connect their preferred payment method to deposit and enter into the game developers multi-player competitions for cash prizes. 
+ Generally, end-users are required to deposit funds into their Skillz account in order to be eligible to participate in games for prizes. As part of its monetization services, Skillz is responsible for processing all end-user payments, billings and settlements on behalf of the game developer, such that the game developer does not have to collect directly from or make payments directly to the end-users. When the end-users enter into cash games, the end-users pay an entry fee using cash deposits, prior cash winnings in the end-users accounts that have not been withdrawn, and end-user incentives (specifically Bonus Cash). Skillz recognizes revenue related to each game regardless of how entry fees are paid. Skillz is responsible for distributing the prize money to the winner on behalf of the game developer. Skillz typically withholds 16 to 20 of the total entry fees when distributing the prize money as a commission. That commission is shared between Skillz and the game developers; however, the game developers share is calculated solely based upon entry fees paid by net cash deposits received from end-users, adjusted for certain costs incurred by Skillz to provide monetization services. 
+ 30 
+
+TABLE OF CONTENTS 
+
+ Costs and Expenses 
+ Cost of Revenue 
+ Our cost of revenue consists of variable costs. These include mainly (i) payment processing fees, (ii) customer support costs, (iii) direct software costs, (iv) amortization of internal use software, (v) amortization of intangible assets which include developed technology, and (v) server costs. 
+ We incur payment processing costs on user deposits. We also incur costs directly related to servicing end-user support tickets on behalf of the game developer that are logged by users directly within the Skillz SDK. These support costs include an allocation of the facilities expense, such as rent, maintenance and utilities costs according to headcount, needed to service these tickets. We use a third party as our cloud computing service; we incur server and software costs as a direct result of running our SDK in our developers games. 
+ Research and Development 
+ Research and development expenses consist of software development costs, comprised mainly of product and platform development, server and software costs that support research and development activities, and to a lesser extent, allocation of rent, maintenance and utilities costs according to headcount. Personnel related expenses consist of salaries, benefits, and stock-based compensation. We expect research and development expenses will fluctuate both in terms of absolute dollars and as a percentage of revenue in the future. 
+ Sales and Marketing 
+ Sales and marketing expenses consist primarily of direct advertising costs and end-user incentives that are not recorded as a reduction of revenue and amortization of intangible assets which include customer relationships. Sales and marketing also includes allocations of rent, maintenance and utilities costs according to headcount. Personnel related expenses consist of salaries, benefits, and stock-based compensation. We expect sales and marketing expenses will fluctuate both in terms of absolute dollars and as a percentage of revenue in the future. 
+ General and Administrative 
+ General and administrative expenses consist of personnel-related expenses for our corporate, executive, finance, and other administrative functions, expenses for outside professional services, and allocation of rent, maintenance and utilities costs according to headcount. Personnel related expenses consist of salaries, benefits and stock-based compensation. General and administrative expenses also includes expenses related to a loss contingency accrual. 
+ We expect our general and administrative expenses to increase for the foreseeable future as we scale headcount with the growth of our business, and as a result of operating as a public company, including compliance with the rules and regulations of the SEC, legal, audit, additional insurance expenses, investor relations activities, and other administrative and professional services. 
+ 31 
+
+TABLE OF CONTENTS 
+
+ Results of Operations 
+ The following table sets forth a summary of our results of operations for the periods indicated. 
+ Three Months Ended September 30, Nine Months Ended September 30, 2021 2020 2021 2020 Revenue 102,072 59,955 275,240 162,392 Costs and expenses: Cost of revenue 7,647 3,102 16,289 8,806 Research and development 13,162 4,369 30,584 13,253 Sales and marketing 114,531 73,187 310,377 172,381 General and administrative 48,376 7,861 101,092 24,336 Total costs and expenses 183,716 88,519 458,342 218,776 Loss from operations (81,644) (28,564) (183,102) (56,384) Interest expense, net (87) (24) (136) (1,297) Change in fair value of common stock warrant liabilities 113,601 81,898 Other income (expense), net (22) (14,216) 108 (20,749) Income (loss) before income taxes 31,848 (42,804) (101,232) (78,430) (Benefit) provision for income taxes (18,933) 47 (18,826) 100 Net income (loss) 50,781 (42,851) (82,406) (78,530) Net income (loss) per common share Net income (loss) per share attributable to common stockholders basic and diluted 0.13 (0.14) (0.22) (0.27) Weighted average common shares outstanding basic and diluted 395,053,445 298,713,456 379,450,553 288,958,713 Net loss attributable to common stockholders diluted (62,820) (42,851) (164,304) (78,530) Net loss per share attributable to common stockholders diluted (0.16) (0.14) (0.43) (0.27) Weighted average common shares outstanding diluted 396,030,131 298,713,456 385,451,806 288,958,713 
+ 
+ Revenue 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Revenue 102,072 59,955 70 275,240 162,392 69 
+ Three Months Ended 
+ 
+ Revenue increased by 42.1 million, or 70 , to 102.1 million in the three months ended September 30, 2021 from 60.0 million in the three months ended September 30, 2020. The increase was attributable primarily to an increase in Paying MAUs, driven by sales and marketing investment to increase engagement amongst paying users. ARPU increased 53 over the same period. 
+ 32 
+
+TABLE OF CONTENTS 
+
+Nine Months Ended 
+ 
+ Revenue increased by 112.8 million, or 69 , to 275.2 million in the nine months ended September 30, 2021 from 162.4 million in the nine months ended September 30, 2020. The increase was attributable primarily to an increase in paying MAUs, driven by sales and marketing investment to increase engagement amongst paying users. ARPU increased 65 over the same period. 
+ 
+ Cost of Revenue 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Cost of revenue 7,647 3,102 147 16,289 8,806 85 
+ Three Months Ended 
+ 
+ Cost of revenue increased by 4.5 million, or 147 , to 7.6 million in the three months ended September 30, 2021 from 3.1 million in the three months ended September 30, 2020. The increase in cost of revenue was primarily driven by the amortization of acquired developed technology intangible assets. Cost of revenue as a percentage of revenue increased to 7 in the three months ended September 30, 2021 compared to 5 in the three months ended September 30, 2020. 
+ Nine Months Ended 
+ 
+ Cost of revenue increased by 7.5 million, or 85 , to 16.3 million in the nine months ended September 30, 2021 from 8.8 million in the nine months ended September 30, 2020. The increase in cost of revenue was primarily driven by the amortization of acquired developed technology intangible assets. Cost of revenue as a percentage of revenue increased to 6 in the nine months ended September 30, 2021 compared to 5 in the nine months ended September 30, 2020. 
+ Research and Development 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Research and development 13,162 4,369 201 30,584 13,253 131 
+ Three Months Ended 
+ Research and development costs increased by 8.8 million, or 201 , to 13.2 million in the three months ended September 30, 2021 from 4.4 million in the three months ended September 30, 2020. The increase was primarily driven by a 5.4 million increase in research and development headcount costs, of which 1.3 million was related to stock-based compensation, a 2.6 million increase in contractor costs, a 0.7 million increase in software and computer equipment costs and a 0.1 million increase in facilities costs. Research and development expenses accounted for 13 of revenue in the three months ended September 30, 2021 compared to 7 in the three months ended September 30, 2020. 
+ Nine Months Ended 
+ 
+ Research and development costs increased by 17.3 million, or 131 , to 30.6 million in the nine months ended September 30, 2021 from 13.3 million in the nine months ended September 30, 2020. The increase was primarily driven by a 11.2 million increase in research and development headcount costs, of which 3.7 million was related to stock-based compensation, a 4.0 million increase in contractor costs, a 1.9 million increase in server and software costs and a 0.2 million increase in facilities costs. Research and development expenses accounted for 11 of revenue in the nine months ended September 30, 2021 compared to 8 in the nine months ended September 30, 2020. 
+ 33 
+
+TABLE OF CONTENTS 
+
+ Sales and Marketing 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Sales and marketing 114,531 73,187 56 310,377 172,381 80 
+ Three Months Ended 
+ Sales and marketing costs increased by 41.3 million, or 56 , to 114.5 million in the three months ended September 30, 2021 from 73.2 million in the three months ended September 30, 2020. The increase was attributable primarily to a 27 increase in spend to acquire new paying users and an 88 increase in engagement marketing spend. User acquisition marketing costs were 55.2 million and 43.6 million in three months ended September 30, 2021 and 2020, respectively. Engagement marketing costs were 50.0 million and 26.6 million in the three months ended September 30, 2021 and 2020, respectively. Engagement marketing as a percentage of revenue increased to 49 in the three months ended September 30, 2021 from 44 in the three months ended September 30, 2020, respectively. This increase reflects investments in marketing programs that resulted in an increase in our engagement marketing cost per user in the three months ended September 30, 2021 compared to the three months ended September 30, 2020. 
+ Nine Months Ended 
+ 
+ Sales and marketing costs increased by 138.0 million, or 80 , to 310.4 million in the nine months ended September 30, 2021 from 172.4 million in the nine months ended September 30, 2020. The increase was attributable primarily to a 63 increase in spend to acquire new paying users and a 95 increase in engagement marketing spend. User acquisition marketing costs were 156.6 million and 96.2 million in the nine months ended September 30, 2021 and 2020, respectively. This increase reflects higher digital advertising costs that resulted in an increase in our acquisition cost per user in the nine months ended September 30, 2021 compared to the nine months ended September 30, 2020. Engagement marketing costs were 130.9 million and 67.2 million in the nine months ended September 30, 2021 and 2020, respectively. Engagement marketing as a percentage of revenue increased to 48 in the nine months ended September 30, 2021 from 41 in the nine months ended September 30, 2020. This increase reflects investments in marketing programs that resulted in an increase in our engagement marketing cost per user in the nine months ended September 30, 2021 compared to the nine months ended September 30, 2020. 
+ General and Administrative 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 General and administrative 48,376 7,861 515 101,092 24,336 315 
+ Three Months Ended 
+ 
+ General and administrative costs increased by 40.5 million, or 515 , to 48.4 million in the three months ended September 30, 2021 from 7.9 million in the three months ended September 30, 2020. The increase was primarily driven by a 14.3 million increase in headcount costs, of which 9.7 million is related to stock-based compensation expense, a 5.9 million increase in professional fees driven by the Company s acquisition of Aarki, an 11.6 million increase in expense related a loss contingency accrual, and a 8.8 million increase in insurance-related and other public company costs. General and administrative expenses accounted for 47 of revenue in the three months ended September 30, 2021 compared to 13 in the three months ended September 30, 2020. 
+ 34 
+
+TABLE OF CONTENTS 
+
+ Nine Months Ended 
+ 
+ General and administrative costs increased by 76.8 million, or 315 , to 101.1 million in the nine months ended September 30, 2021 from 24.3 million in the nine months ended September 30, 2020. The increase was primarily driven by a 35.3 million increase in headcount costs, of which 24.8 million is related to stock-based compensation expense, a 7.3 million increase in professional fees related to the Company s follow-on offering, a 5.9 million increase in professional fees driven by the Company s acquisition of Aarki, a 12.1 million increase in public company-related insurance costs and legal costs, a 8.5 million increase in other public company costs and a 11.6 million increase in expense related to a loss contingency accrual, partially offset by a 3.9 million decrease in facilities expenses. General and administrative expenses accounted for 37 of revenue in the nine months ended September 30, 2021 compared to 15 in the nine months ended September 30, 2020. 
+ Interest expense, net 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Interest expense, net (87) (24) 263 (136) (1,297) (90) 
+ Three Months Ended 
+ 
+ Interest expense, net increased by 63.0 thousand, or 263 , to 87 thousand in the three months ended September 30, 2021 from 24 thousand in the three months ended September 30, 2020. The increase was primarily driven by interest expense incurred for Aarki equipment leases. 
+ Nine Months Ended 
+ 
+ Interest expense, net decreased by 1.2 million, or 90 , to 136 thousand in the nine months ended September 30, 2021 from 1.3 million in the nine months ended September 30, 2020. The decrease was primarily driven by the repayment of the Skillz Platform outstanding debt balance in June 2021. 
+ Change in fair value common stock of warrant liabilities 
+ 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Change in fair value of common stock warrant liabilities 113,601 NM 81,898 NM 
+ The change in fair value of warrant liabilities was due to the decrease in the estimated fair value of the Private Common Stock Warrants and the redemption of Public Common Stock Warrants. Refer to Note 8, Common Stock Warrants, of the notes to the consolidated financial statements for further discussion. 
+ Other income (expense), net 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 Other income (expense), net (22) (14,216) (100) 108 (20,749) (101) 
+ 35 
+
+TABLE OF CONTENTS 
+
+ Three Months Ended 
+ 
+ Other income (expense), net decreased by 14.2 million, or 100 , to 22 thousand in the three months ended September 30, 2021 from 14.2 million in the three months ended September 30, 2020. The decrease was primarily driven by expense related the fair value adjustment to the Redeemable convertible Series E preferred stock forward contract liability in three months ended September 30, 2020. 
+ Nine Months Ended 
+ 
+ Other income (expense), net decreased by 20.9 million, or 101 , to income of 0.1 million in the nine months ended September 30, 2021 from expense of 20.7 million in the nine months ended September 30, 2020. The decrease was primarily driven by expense related to the fair value adjustment to the Redeemable convertible Series E preferred stock forward contract liability in nine months ended September 30, 2020. 
+ (Benefit) provision for income taxes 
+ Three Months Ended September 30, Change Nine Months Ended September 30, Change (In thousands, except percentages) 2021 2020 2021 2020 (Benefit) provision for income taxes (18,933) 47 NM (18,826) 100 NM 
+ Three Months Ended 
+ 
+ Provision for income taxes decreased by 19.0 million to benefit of 18.9 million in the three months ended September 30, 2021 from expense of 47 thousand in the three months ended September 30, 2020. The decrease was primarily driven by a discrete benefit related to the partial release of valuation allowance due to the acquisition of Aarki and accrued state tax liabilities. 
+ Nine Months Ended 
+ 
+ Provision for income taxes decreased by 18.9 million to benefit of 18.8 million in the nine months ended September 30, 2021 from expense of 100 thousand in the nine months ended September 30, 2020. The decrease was primarily driven by a discrete benefit related to the partial release of valuation allowance due to the acquisition of Aarki and accrued state tax liabilities. 
+
+Non-GAAP Financial Measures 
+ In addition to our results determined in accordance with GAAP, we believe the following non-GAAP measure is useful in evaluating our operational performance. We use the following non-GAAP financial information to evaluate our ongoing operations and for internal planning and forecasting purposes. We believe that non-GAAP financial information, when taken collectively with GAAP financial information, may be helpful to investors in assessing our operating performance. These results should be considered in addition to, not as a substitute for, results reported in accordance with GAAP. 
+ Adjusted EBITDA 
+ Adjusted EBITDA is defined as net income (loss), excluding interest income (expense); change in fair value of common stock warrant liabilities; other income (expense), net; income tax provision; depreciation and amortization; stock-based compensation expense and related payroll tax expense; and certain other non-cash or non-recurring items impacting net income (loss) from time to time, including, but not limited to fair value adjustments for certain financial liabilities (including derivatives) associated with debt and equity transactions, impairment charges, acquisition related expenses for transaction costs and loss contingency accruals, as they are not indicative of business operations. Adjusted EBITDA is intended as a supplemental measure of our performance that is neither required by, nor presented in accordance with, GAAP. We believe that the use of Adjusted EBITDA provides an additional tool for investors to use in evaluating ongoing operating results and trends and in comparing the Company s financial measures with those of comparable companies, which may present similar non-GAAP financial measures to investors. However, you should be aware that when evaluating Adjusted EBITDA we may incur future expenses similar to those excluded when calculating this measure. In addition, our presentation of this measure should 
+ 36 
+
+TABLE OF CONTENTS 
+
+ not be construed as an inference that our future results will be unaffected by unusual or non-recurring items. Our computation of Adjusted EBITDA may not be comparable to other similarly titled measures computed by other companies, because all companies may not calculate Adjusted EBITDA in the same fashion. 
+ Because of these limitations, Adjusted EBITDA should not be considered in isolation or as a substitute for performance measures calculated in accordance with GAAP. We compensate for these limitations by relying primarily on our GAAP results and using Adjusted EBITDA on a supplemental basis. You should review the reconciliation of net loss to Adjusted EBITDA below and not rely on any single financial measure to evaluate our business. 
+ The following table reconciles net loss to Adjusted EBITDA for the periods indicated (in thousands): 
+ Three Months Ended September 30, Nine Months Ended September 30, 2021 2020 2021 2020 Net income (loss) 50,781 (42,851) (82,406) (78,530) Interest expense, net 87 24 136 1,297 Stock-based compensation 15,812 3,662 42,531 9,565 Change in fair value of common stock warrant liabilities (113,601) (81,898) (Benefit) provision for income taxes (18,933) 47 (18,826) 100 Depreciation and amortization 4,991 457 6,093 1,092 Impairment charge (2) 
+ 3,395 Other (income) expense, net (3) 
+ 22 14,216 (108) 20,749 Acquisition related expenses (4) 
+ 6,039 6,999 Loss contingency accrual (5) 
+ 11,557 11,557 One-time nonrecurring expenses (1) 
+ 1,504 11,930 Adjusted EBITDA (41,741) (24,445) (103,992) (42,332) 
+ (1) For the three and nine months ended September 30, 2021, amounts represent one-time nonrecurring expenses related to the follow-on offering and executive severance expense. 
+ (2) For the nine months ended September 30, 2020, amount represents an impairment charge of a lease deposit and prepayment in connection with a lease agreement related to our facilities in San Francisco. 
+ (3) For the nine months ended September 30, 2020, other non-operating costs (income) include net remeasurement losses of 20.8 million related to fair value adjustments of financial instruments held by the Company, primarily attributable to the redeemable convertible Series E preferred stock option contract liability. 
+ (4) For the three and nine months ended September 30, 2021, amounts represent acquisition related expenses for our Aarki acquisition. 
+ (5) For the three and nine months ended September 30, 2021, amount represents a loss contingency accrual related to a litigation matter relating to a former employee as discussed in Note 7, Commitments and Contingencies. 
+ 
+ Liquidity and Capital Resources 
+ Since inception, we have financed our operations primarily from the sales of capital stock. As of September 30, 2021, our principal sources of liquidity were our cash and cash equivalents in the amount of 540.3 million, which are primarily invested in money market funds. 
+ As of September 30, 2021, the Company had zero Public Warrants and 4,535,728 Private Warrants outstanding. During the nine months ended September 30, 2021, 11,361,683 and 480,938 Public Warrants and Private Warrants, respectively, were exercised for total proceeds of 130.6 million. 
+ As of the date of this statement, our existing cash resources are sufficient to continue operating activities for at least one year past the issuance date of the condensed consolidated financial statements. 
+ 37 
+
+TABLE OF CONTENTS 
+
+ The following table provides a summary of cash flow data (in thousands): Nine Months Ended September 30, 2021 2020 Net cash used in operating activities (103,326) (29,744) Net cash used in investing activities (140,803) (3,009) Net cash provided by financing activities 521,709 63,986 
+ Cash Flows from Operating Activities 
+ Our cash flows from operating activities are significantly affected by the growth of our business primarily related to research and development, sales and marketing, and general and administrative activities. Our operating cash flows are also affected by our working capital needs to support growth in personnel-related expenditures and fluctuations in accounts payable and other current assets and liabilities. 
+ Net cash used in operating activities was 103.3 million for the nine months ended September 30, 2021. The most significant component of our cash used during this period was a net loss of 82.4 million, which included non-cash income of 81.9 million for the change in fair value related to Public and Private Common Stock Warrants, a 18.8 million deferred income tax benefit, non-cash expenses of 42.5 million related to stock-based compensation, 6.1 million related to depreciation and amortization, accretion of unamortized discounts and amortization of issuance costs, and net cash inflows of 31.2 million from changes in operating assets and liabilities. The net cash inflows from changes of operating assets and liabilities were primarily the result of an increase in other liabilities of 33.3 million, primarily related to an increase in accrued sales and marketing costs. 
+ Net cash used in operating activities was 29.7 million for the nine months ended September 30, 2020. The most significant component of our cash used during this period was a net loss of 78.5 million, which included non-cash expenses of 20.8 million for the change in fair value related to Series E preferred stock forward contract liability, 9.6 million related to stock-based compensation, 3.4 million related to impairment charges, 1.6 million related to depreciation, amortization, and net cash inflows of 13.4 million from changes in operating assets and liabilities. The net cash outflows from changes in operating assets and liabilities were primarily the result of an increase in other liabilities of 27.7 million, primarily related to an increase in accrued sales and marketing costs. 
+ Cash Flows from Investing Activities 
+ 
+ Net cash used in investing activities was 140.8 million for the nine months ended September 30, 2021. The net cash used in investing activities included the 84.0 million acquisition of Aarki, net of cash acquired, 54.7 million investments in non-marketable equity securities, and 2.1 million in purchases of property and equipment, including internal-use software. 
+ 
+ Net cash used in investing activities was 3.0 million for the nine months ended September 30, 2020. The net cash used in investing activities related to purchases of property and equipment, including internal-use software. 
+ Cash Flows from Financing Activities 
+ Net cash provided by financing activities was 521.7 million for nine months ended September 30, 2021, which was primarily due to 402.1 million in net proceeds from the issuance of common stock in connection with the Company s follow-on offering and 130.6 million of proceeds from the exercise of common stock warrants, partially offset by 13.2 million in payments made towards offering costs. 
+ Net cash provided by financing activities was 64.0 million for the nine months ended September 30, 2020, which was primarily due to net proceeds from the issuance of redeemable convertible Series E preferred stock of 76.6 million and net proceeds from the exercise of stock options of 0.7 million, offset by 10.2 million of debt repayments and payments towards issuance costs under our debt facilities, and 2.5 million of repurchases of common and preferred stock. 
+ 38 
+
+TABLE OF CONTENTS 
+
+ Contractual Obligations and Commitments 
+ The following table summarizes our contractual obligations and other commitments as of September 30, 2021, and the years in which these obligations are due: Total Less than 
+ 1 Year 
+ 1 3 Years 3 5 Years More than 
+ 5 Years 
+ Operating lease obligations 22,238 625 4,867 4,952 11,794 Capital lease obligations 4,862 2,964 1,898 Total lease obligations 27,100 3,589 6,765 4,952 11,794 
+ 
+ Off-Balance Sheet Arrangements 
+ We did not have during the periods presented, and we do not currently have, any off-balance sheet financing arrangements or any relationships with unconsolidated entities or financial partnerships, including entities sometimes referred to as structured finance or special purpose entities, that were established for the purpose of facilitating off-balance sheet arrangements or other contractually narrow or limited purposes. 
+ 
+ Critical Accounting Policies and Estimates 
+ See critical accounting policies and estimates in our Form 10-K/A filed May 13, 2021 as there have been no material changes except for the following: 
+ 
+ Business Combinations 
+ The results of businesses acquired in a business combination are included in our consolidated financial statements from the date of the acquisition. We use the acquisition method of accounting and allocate the purchase price, including the fair value of any non-cash consideration, to the identifiable assets and liabilities of the relevant acquired business at their acquisition date fair values. Any excess consideration over the fair value of assets acquired and liabilities assumed is recognized as goodwill. While we use our best estimates and assumptions to accurately value assets acquired and liabilities assumed at the acquisition date as well as contingent consideration, where applicable, our estimates are inherently uncertain and subject to refinement. As a result, during the measurement period, which may be up to one year from the acquisition date, we record adjustments to the assets acquired and liabilities assumed with the corresponding offset to goodwill. Upon the conclusion of the measurement period or final determination of the values of assets acquired or liabilities assumed, whichever comes first, any subsequent adjustments are recorded to the consolidated statements of operations. 
+ Determining the fair value of assets acquired and liabilities assumed requires us to perform valuations with significant judgment and estimates, including the selection of valuation methodologies, estimates of future revenue, costs and cash flows, discount rates and selection of comparable companies. We engage the assistance of valuation specialists in concluding on fair value measurements in connection with determining fair values of assets acquired and liabilities assumed in a business combination. 
+ Transaction costs associated with business combinations are expensed as incurred, and are included in general and administrative expense in the consolidated statements of operations. 
+ 
+ Goodwill 
+ 
+ Goodwill represents the excess of the purchase price over the fair value of net assets acquired in a business combination. Goodwill is tested for impairment at the reporting unit level, which is the same or one level below the operating segment. We have one operating segment: Skillz Platform, Inc. We identify our reporting unit by assessing whether there are components of the operating segment which constitute businesses for which discrete financial information is available and reviewed regularly by segment managers. We test goodwill for impairment at least annually during the fourth fiscal quarter, or more frequently if indicators of impairment exist during the fiscal year. Events or circumstances which could trigger an impairment review include a significant adverse change in legal factors or in the business climate, loss of key customers, an adverse action or assessment by a regulator, unanticipated competition, a loss of key personnel, significant changes in the manner of our use of the acquired assets or the strategy for our overall business, significant negative industry or economic trends or significant underperformance relative to expected historical or projected future results of operations. 
+ 
+ 39 
+
+TABLE OF CONTENTS 
+
+ When testing goodwill for impairment, we first perform a qualitative assessment. If we determine it is not more likely than not a reporting unit s fair value is less than our carrying amount, then no further analysis is necessary. If we determine it is more likely than not that a reporting unit s fair value is less than its carrying amount, then we compare the estimated fair value of the reporting unit with its carrying amount, including goodwill. If the estimated fair value of the reporting unit exceeds its carrying amount, goodwill is not considered to be impaired. If, however, the fair value of the reporting unit is less than its carrying amount, then such balance would be recorded as an impairment loss. Any impairment loss is limited to the carrying amount of goodwill allocated to the reporting unit. 
+ 
+ Impairment of Long-Lived Assets 
+ Long-lived assets consist of property, plant equipment and intangible assets with estimable useful lives subject to depreciation and amortization. Intangible assets consist of purchased intangible assets including developed technology, customer relationships, trademarks and tradenames and are amortized over their useful lives ranging from one to eight years using the straight-line method of amortization. We review long-lived assets for impairment whenever events or changes in circumstances indicate that the carrying amount of an asset or asset group may not be recoverable. Recoverability of an asset or asset group to be held and used is measured by a comparison of the carrying amount of an asset or asset group to the estimated undiscounted future cash flows expected to be generated by the asset or asset group. If the carrying amount of the asset or asset group exceeds its estimated future cash flows, an impairment charge is recognized in the amount by which the carrying amount of the asset or asset group exceeds the fair value of the asset or asset group. 
+ 
+ Investment in Non-Marketable Equity Securities 
+ We have elected to measure our existing investments in non-marketable equity securities at cost, less impairments, with remeasurements to fair value only upon the occurrence of observable price changes in orderly transactions for the identical or similar securities of the same issuer measurement alternative ). This election is reassessed each reporting period to determine whether non-marketable equity securities have a readily determinable fair value, in which case they would no longer be eligible for this election. We evaluate our non-marketable equity securities for impairment at each reporting period based on a qualitative assessment that considers various potential impairment indicators. Impairment indicators might include, but would not necessarily be limited to, a significant deterioration in the earnings performance, credit rating, asset quality, or business prospects of the investee, a significant adverse change in the regulatory, economic, or technological environment of the investee, a bona fide offer to purchase, an offer by the investee to sell, or a completed auction process for the same or similar securities for an amount less than the carrying amount of the investments in those securities. If an impairment exists, a loss is recognized in the consolidated statements of operations for the amount by which the carrying value exceeds the fair value of the investment. Gains and losses resulting from the remeasurement of non-marketable equity securities, including impairment, are recorded through other income (expense), net in the consolidated statement of operations. We separately present investments in non-marketable equity securities within long-term assets on the consolidated balance sheets. 
+ 
+ Recent Accounting Pronouncements 
+ See Note 2 to our consolidated financial statements for more information about recent accounting pronouncements, the timing of their adoption, and our assessment, to the extent we have made one, of their potential impact on our financial condition and our results of operations. 
+ 
+ ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK 
+ We are exposed to a variety of market and other risks, including the effects of changes in interest rates, inflation, as well as risks to the availability of funding sources. 
+ Interest Rate Risk 
+ The market risk inherent in our financial instruments and our financial position represents the potential loss arising from adverse changes in interest rates. As of September 30, 2021, we had cash and cash equivalents of 540.3 million, which primarily consisted of money market fund accounts for which the fair market value would be affected by changes in the general level of U.S. interest rates. However, due to the low-risk profile of our investments, an immediate 10 change in interest rates would not have a material effect on the fair market value of our cash and cash equivalents. 
+ Foreign Currency Risk 
+ There was no material foreign currency risk for the nine months ended September 30, 2021 and 2020. 
+ 40 
+
+TABLE OF CONTENTS 
+
+ ITEM 4. CONTROLS AND PROCEDURES 
+ We maintain a system of disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934 (the "Exchange Act")) designed to ensure that the information required to be disclosed by us in the reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the rules and forms of the Securities and Exchange Commission, and is accumulated and communicated to our management, including our Chief Executive Officer (our principal executive officer) and Chief Financial Officer (our principal financial officer), as appropriate, to allow timely decisions regarding required disclosure. 
+ Our management, with the participation of our Chief Executive Officer and our Chief Financial Officer, has evaluated the effectiveness of our disclosure controls and procedures under the Exchange Act as of September 30, 2021, the end of the period covered by this Quarterly Report on Form 10-Q. Based on such evaluation, our Chief Executive Officer and our Chief Financial Officer have concluded that, as of such date, our disclosure controls and procedures were effective at the reasonable assurance level. 
+ On April 12, 2021, the staff of the SEC issued an SEC Staff Statement the SEC Staff Statement in which the SEC Staff clarified its interpretations of certain generally accepted accounting principles related to warrants issued by Special Purpose Acquisition Companies SPACs ). Prior to the SEC Staff Statement, we believed that our warrant accounting was consistent with generally accepted accounting principles. Our belief was supported by the fact that most other SPACs and parties who have merged with SPACs similarly interpreted the warrant accounting principles at issue. However, based on the clarifications expressed in the SEC Staff Statement which resulted in the restatement discussed in our Annual Report on Form 10-K/A for the year ended December 31, 2020, the Company s management and the Chief Executive Officer and Chief Financial Officer concluded as of December 31, 2020, there was a material weakness in controls related to the classification and accounting for warrants issued by a SPAC, which did not operate effectively to appropriately apply the provisions of ASC 815. 
+ Remediation of Material Weakness 
+ To remediate the material weakness, the Company studied and clarified its understanding of the accounting of contracts that may be settled in the Company s own stock, such as warrants, as equity of the entity or as an asset or liability as highlighted in the SEC Staff Statement, and implemented additional review procedures and enhanced its accounting policy related to the accounting for such contracts to determine proper accounting in accordance with GAAP as clarified by the SEC Staff Statement. Based on actions taken, as well as the evaluation of the design and operating effectiveness of these new controls, management believes that the material weakness has been remediated, subject to the ongoing evaluation of the design and operating effectiveness of these controls in connection with its annual assessment of internal control over financial reporting . 
+ Changes in Internal Control 
+ There was no change in our internal control over financial reporting (as defined in Rules 13a-15(f) and 15d-15(f) under the Exchange Act) that occurred during the fiscal quarter ended September 30, 2021 that has materially affected, or is reasonably likely to materially affect, our internal control over financial reporting other than the changes described above related to the material weakness related to the accounting for the warrants issued by SPACs and the acquisition of Aarki. 
+ 41 
+
+TABLE OF CONTENTS 
+
+ PART II 
+ 
+ ITEM 1. LEGAL PROCEEDINGS 
+ Refer to note 7, Contingencies and Commitments, in this Form 10-Q. 
+ 
+ ITEM 1A. RISK FACTORS 
+ There have been no material changes from the risk factors as previously disclosed in Amendment No. 1 on Form 10-K/A to our Annual Report on Form 10-K for the year ended December 31, 2020. 
+
+ITEM 2. UNREGISTERED SALES OF EQUITY SECURITIES AND USE OF PROCEEDS 
+ In connection with the acquisition of Aarki, aggregate consideration paid by the Company was approximately 162.3 million, which consisted of approximately 95.3 million in cash with the remaining approximately 67.1 million comprised of 4.4 million shares of Skillz Class A common stock. The shares of Skillz Class A common stock issued in connection with the acquisition were issued in reliance upon exemptions from the registration requirements of the Securities Act, pursuant to Section 4(a)(2) thereof and/or Regulation D promulgated thereunder, based upon appropriate representations and certifications that Skillz has received from Aarki and each Aarki stockholder receiving Skillz Class A common stock. The issuance of any additional shares of Skillz Class A common stock in connection with the payment of any contingent merger consideration described above is also expected to be exempt from the registration requirements of the Securities Act, pursuant to Section 4(a)(2) thereof and/or Regulation D promulgated thereunder. 
+ 
+ ITEM 3. DEFAULTS UPON SENIOR SECURITIES 
+ None. 
+ 
+ ITEM 4. MINE SAFETY DISCLOSURES 
+ Not applicable. 
+ 
+ ITEM 5. OTHER INFORMATION 
+ None. 
+ 42 
+
+TABLE OF CONTENTS 
+
+ ITEM 6. EXHIBITS 
+ Exhibit No. 
+ Exhibit Description 
+ Form 
+ Exhibit 
+ Filing Date 
+ 10.1 Offer Letter, signed by Skillz Inc. and Stanley Mbugua, dated September 2, 2021 
+ 31.1 Certification of Chief Executive Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 31.2 Certification of Chief Financial Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 32.1 Certification of Chief Executive Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 32.2 Certification of Chief Financial Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 101.INS Inline XBRL Instance Document - the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document. 101.SCH Inline XBRL Taxonomy Extension Schema Document 
+ 101.CAL Inline XBRL Taxonomy Extension Calculation Linkbase Document 
+ 101.DEF Inline XBRL Definition Linkbase Document 101.LAB Inline XBRL Taxonomy Extension Label Linkbase Document 101.PRE Inline XBRL Taxonomy Extension Presentation Linkbase Document 104 Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101). 
+ Filed herewith. 
+ Submitted electronically with the report. 
+ 43 
+
+TABLE OF CONTENTS 
+
+ SIGNATURES 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized, in the City of New York, State of New York, on the ninth day of November, 2021. 
+ SKILLZ INC. By: /s/ Andrew Paradise 
+ Name: Andrew Paradise Title: Chief Executive Officer and Chairman 
+ 
+ 44

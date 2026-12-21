@@ -1,0 +1,10 @@
+check,passed,detail
+success_rate,True,1837 of 1837 filings scored (100.0%); minimum 95%
+score_range,True,"positive and negative are within [0, 1] and polarity equals their difference"
+year_coverage,True,every batch year has a scored filing
+form_coverage,True,every form type in the batch has a scored filing
+score_spread,True,polarity varies across the batch
+mean_polarity,True,"batch mean 0.1316, reference mean 0.1367, shift 0.0051, limit 0.10"
+std_polarity,True,"batch std 0.1413, reference std 0.1444, ratio 0.98"
+mean_polarity_10-K,True,"10-K batch mean 0.1480, reference mean 0.1463, shift 0.0017"
+mean_polarity_10-Q,True,"10-Q batch mean 0.1262, reference mean 0.1335, shift 0.0073"
