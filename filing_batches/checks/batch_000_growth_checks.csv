@@ -1,0 +1,7 @@
+check,passed,detail
+success_rate,True,1840 of 1840 filings scored (100.0%); minimum 95%
+score_range,True,"positive and negative are within [0, 1] and polarity equals their difference"
+year_coverage,True,every batch year has a scored filing
+form_coverage,True,every form type in the batch has a scored filing
+score_spread,True,polarity varies across the batch
+distribution_reference,True,no reference yet; this batch's moments are recorded if the other checks pass

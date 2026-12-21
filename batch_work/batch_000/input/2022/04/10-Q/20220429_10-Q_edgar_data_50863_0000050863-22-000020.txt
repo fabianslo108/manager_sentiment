@@ -1,0 +1,684 @@
+0000050863-22-000020.txt : 20220429
+
+10-Q
+ 1
+ intc-20220402.htm
+ 10-Q
+
+intc-20220402 
+
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION 
+ Washington, D.C. 20549 
+ FORM 
+ (Mark One) 
+ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the quarterly period ended 
+ Or 
+ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from to 
+ 
+ Commission File Number 
+
+(Exact name of registrant as specified in its charter) 
+ (State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification No.) (Address of principal executive offices) (Zip Code) 
+ 
+ (Registrant s telephone number, including area code) 
+ N/A 
+ (Former name, former address and former fiscal year, if changed since last report) 
+ Securities registered pursuant to Section 12(b) of the Act: 
+ Title of each class Trading Symbol(s) Name of each exchange on which registered 
+ Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. No 
+ Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T 232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). No 
+ Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of large accelerated filer, accelerated filer, smaller reporting company, and "emerging growth company" in Rule 12b-2 of the Exchange Act. 
+ Accelerated filer Non-accelerated filer Smaller reporting company Emerging growth company 
+ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. 
+ Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes No 
+ As of April 2, 2022, the registrant had outstanding million shares of common stock. 
+
+Table of Contents 
+ The Organization of Our Quarterly Report on Form 10-Q 
+ The order and presentation of content in our Form 10-Q differs from the traditional SEC Form 10-Q format. Our format is designed to improve readability and better present how we organize and manage our business. See "Form 10-Q Cross-Reference Index" within Other Key Information for a cross-reference index to the traditional SEC Form 10-Q format. 
+ We have defined certain terms and abbreviations used throughout our Form 10-Q in "Key Terms" within Consolidated Condensed Financial Statements and Supplemental Details. 
+ The preparation of our Consolidated Condensed Financial Statements is in conformity with U.S. GAAP. Our Form 10-Q includes key metrics that we use to measure our business, some of which are non-GAAP measures. See "Non-GAAP Financial Measures" within MD A for an explanation of these measures and why management uses them and believes they provide investors with useful supplemental information. 
+ Page Forward-Looking Statements 
+ 1 
+ A Quarter in Review 
+ 2 
+ Consolidated Condensed Financial Statements and Supplemental Details 
+ Consolidated Condensed Statements of Income 3 
+ Consolidated Condensed Statements of Comprehensive Income 4 
+ Consolidated Condensed Balance Sheets 5 
+ Consolidated Condensed Statements of Cash Flows 6 
+ Consolidated Condensed Statements of Stockholders' Equity 7 
+ Notes to Consolidated Condensed Financial Statements 8 
+ Key Terms 23 
+ Management's Discussion and Analysis 
+ Segment Trends and Results 24 
+ Consolidated Results of Operations 30 
+ Liquidity and Capital Resources 34 
+ Non-GAAP Financial Measures 36 
+ Other Key Information 
+ Quantitative and Qualitative Disclosures about Market Risk 39 
+ Risk Factors 39 
+ Controls and Procedures 40 
+ Issuer Purchases of Equity Securities 40 
+ Disclosure Pursuant to Section 13(r) of the Securities Exchange Act of 1934 41 
+ Exhibits 42 
+ Form 10-Q Cross-Reference Index 43 
+
+Table of Contents 
+
+Forward-Looking Statements 
+ This Form 10-Q contains forward-looking statements that involve a number of risks and uncertainties. Words such as "anticipate," "expect," "intend," "aim," "strive," "objective," "goals," "plans," "ambitions," "opportunity," "outlook," "predict," "future," "to be," "roadmap," "achieve," "grow," "committed," "believes," "seeks," "targets," "milestones," "estimated," "continues," "likely," "possible," "may," "might," "potentially," "will," "would," "should," "could," "on track," "positioned," and variations of such words and similar expressions are intended to identify such forward-looking statements. In addition, any statements that refer to Intel s strategy and its anticipated benefits, including updates to our reporting structure; Intel's process and packaging technology, roadmap, and schedules, including future node performance and other metrics; manufacturing expansion and financing plans; investment plans, and impacts of investment plans, including in the U.S. and abroad; future responses to and effects of COVID-19, including manufacturing, transportation, and operational restrictions or disruptions, such as the recent Shanghai port shutdown; future economic conditions; projections of our future financial performance; future business, social, and environmental performance, goals, measures and strategies; our anticipated growth and trends in our businesses and operations; projected growth and trends in markets relevant to our businesses; business plans; future products, services and technology, and the expected regulation, availability, production and benefits of such products, services and technology; projected costs and yield trends; product and manufacturing plans, goals, timelines, ramps, progress and future product and process leadership and performance; geopolitical conditions, including the impacts of Russia's war on Ukraine and the suspension of our operations; expected timing and impact of acquisitions, divestitures, and other significant transactions, including statements relating to the pending acquisitions of Tower Semiconductor Ltd. and Granulate Cloud Solutions Ltd, the sale of our NAND memory business, and the proposed initial public offering of Mobileye; expected completion of restructuring activities; availability, uses, sufficiency, and cost of capital and of capital resources, including expected returns to stockholders such as dividends and share repurchases, and the expected timing of future repurchases; our valuation; future production capacity and product supply; supply expectations, including regarding constraints, limitations, pricing and industry shortages; the future purchase, use, and availability of products, components and services supplied by third parties, including third-party IP and manufacturing services; tax- and accounting-related expectations; LIBOR-related expectations; our role in the Rapid Assured Microelectronics Prototypes - Commercial program; uncertain events or assumptions, including statements relating to TAM, product or customer demand or market opportunity; and other characterizations of future events or circumstances are forward-looking statements. Such statements are based on management's expectations as of the date of this filing, unless an earlier date is specified, and involve many risks and uncertainties that could cause our actual results to differ materially from those expressed or implied in our forward-looking statements. Such risks and uncertainties include those described throughout this report and our 2021 Form 10-K, particularly in "Risk Factors" within Other Key Information. Given these risks and uncertainties, readers are cautioned not to place undue reliance on such forward-looking statements. Readers are urged to carefully review and consider the various disclosures made in this Form 10-Q and in other documents we file from time to time with the SEC that disclose risks and uncertainties that may affect our business. Unless specifically indicated otherwise, the forward-looking statements in this Form 10-Q do not reflect the potential impact of any divestitures, mergers, acquisitions, or other business combinations that have not been completed as of the date of this filing. In addition, the forward-looking statements in this Form 10-Q are made as of the date of this filing, unless an earlier date is specified, including expectations based on third-party information and projections that management believes to be reputable, and Intel does not undertake, and expressly disclaims any duty, to update such statements, whether as a result of new information, new developments, or otherwise, except to the extent that disclosure may be required by law. 
+
+Intel, the Intel logo, and Intel Core are trademarks of Intel Corporation or its subsidiaries in the U.S. and/or other countries. 
+ Other names and brands may be claimed as the property of others. 
+ 
+ 1 
+
+Table of Contents 
+
+A Quarter in Review 
+ 
+ Total revenue of 18.4 billion was down 1.3 billion year over year as CCG decreased 13 and DCAI increased 22 . CCG was down on lower notebook and desktop volume, partially offset by higher notebook and desktop ASPs, and lower revenue due to the continued ramp down from the exit of our 5G smartphone modem business. DCAI revenue increased on higher server volume due to strength in hyperscale products and continued recovery from COVID-driven lows in Q1 2021, partially offset by lower server ASPs. NEX revenue increased on strong demand for cloud networking and edge products. Refer to Note 2: Operating Segments within Notes to Consolidated Condensed Financial Statements for further information about the recent changes to our operating segments. 
+ Revenue Gross Margin Diluted EPS Cash Flows GAAP B Non-GAAP B 
+ GAAP Non-GAAP 
+ GAAP Non-GAAP 
+ Operating Cash Flow B 
+ Adjusted Free Cash Flow B 
+
+18.4B 50.4 53.1 1.98 0.87 5.9B 5.5B GAAP GAAP non-GAAP 1 
+ GAAP non-GAAP 1 
+ GAAP non-GAAP 1 
+ Revenue down 1.3B or 7 from Q1 2021 Gross margin down 4.8 ppts from Q1 2021 Gross margin down 5.7 ppt from Q1 2021 Diluted EPS up 1.15 or 141 from Q1 2021 Diluted EPS down 0.47 or 35 from Q1 2021 Operating cash flow up 543M or 10 from Q1 2021 Adjusted free cash flow up 4.2B or 303 from Q1 2021 Lower revenue in CCG and lack of Corporate revenue from a prepaid customer supply agreement in Q1 2021; higher revenue in DCAI and NEX. Non-GAAP Q1 2021 revenue excludes historical results of the divested NAND business. 
+ Lower gross margin from higher unit cost and higher period charges from ramp of Intel 4, partially offset by changes in revenue. Non-GAAP gross margin excludes amortization of acquisition-related intangibles, share-based compensation, and historical results of the divested NAND business. Higher EPS from gains on the sale of McAfee and on the NAND divestiture, and the benefit from the EC fine reversal, partially offset by higher operating expenses from additional investment and a higher effective tax rate. Non-GAAP results incrementally exclude Restructuring and other charges, (Gains) losses from divestiture, (Gains) losses on equity investments, net , the tax reform adjustment, and the tax effects of non-GAAP adjustments . 
+ Higher operating cash flow driven by decrease in cash used in net working capital and benefit from the EC fine reversal, offset by lower income after adjusting for non-cash items, including the gain on the sale of McAfee and pre-tax gain from the divestiture of our NAND business. Adjusted free cash flow increased due to the proceeds on the sale of McAfee. 
+ 
+ Key Developments 
+ We announced our plans to invest up to 80 billion in the European Union over the next decade across the semiconductor value chain from R D to manufacturing to state-of-the art packaging technologies. We plan to invest up to an initial 17 billion into a leading-edge semiconductor fab mega-site in Germany, to create a new R D and design hub in France, and to invest in R D, manufacturing and foundry services in Ireland, Italy, Poland and Spain. 
+ We entered into a definitive agreement to acquire Tower Semiconductor Ltd., a leading foundry for analog semiconductor solutions. The acquisition is expected to advance our IDM 2.0 strategy by accelerating our global end-to-end foundry business. 
+ We announced an agreement to acquire Granulate Cloud Solutions Ltd, an Israel-based developer of real-time continuous optimization software. The acquisition of Granulate should help cloud and data center customers maximize compute workload performance and reduce infrastructure and cloud costs. 
+ We continue to progress on our previously announced intention to take Mobileye public in the US via an IPO. 
+ 
+ 1 See "Non-GAAP Financial Measures" within MD A. 
+ 2 See "Key Terms" within Consolidated Condensed Financial Statements and Supplemental Details. 
+
+A Quarter in Review 2 
+
+Table of Contents 
+
+Consolidated Condensed Statements of Income 
+ 
+ Three Months Ended (In Millions, Except Per Share Amounts; Unaudited) 
+ Apr 2, 2022 Mar 27, 2021 Net revenue Cost of sales Gross margin Research and development Marketing, general and administrative Restructuring and other charges ) Operating expenses Operating income Gains (losses) on equity investments, net Interest and other, net ) Income before taxes Provision for taxes Net income Earnings per share basic Earnings per share diluted Weighted average shares of common stock outstanding: Basic Diluted 
+ See accompanying notes. 
+ 
+ Financial Statements Consolidated Condensed Statements of Income 3 
+
+Table of Contents 
+
+Consolidated Condensed Statements of Comprehensive Income 
+ 
+ Three Months Ended 
+ (In Millions; Unaudited) 
+ Apr 2, 2022 Mar 27, 2021 Net income Changes in other comprehensive income, net of tax: Net unrealized holding gains (losses) on derivatives ) ) Actuarial valuation and other pension benefits (expenses), net Translation adjustments and other ) ) Other comprehensive income (loss) ) ) Total comprehensive income 
+ See accompanying notes. 
+ 
+ Financial Statements Consolidated Condensed Statements of Comprehensive Income 4 
+
+Table of Contents 
+
+Consolidated Condensed Balance Sheets 
+ 
+ (In Millions) 
+ Apr 2, 2022 Dec 25, 2021 (unaudited) Assets Current assets: Cash and cash equivalents Short-term investments Accounts receivable Inventories Assets held for sale Other current assets Total current assets Property, plant and equipment, net of accumulated depreciation of 87,096 85,294 as of December 25, 2021) Equity investments Goodwill Identified intangible assets, net Other long-term assets Total assets Liabilities and stockholders equity Current liabilities: Short-term debt Accounts payable Accrued compensation and benefits Other accrued liabilities Total current liabilities Debt Income taxes payable Deferred income taxes Other long-term liabilities Contingencies (Note 12) Stockholders equity: Common stock and capital in excess of par value, 4,089 issued and outstanding (4,070 issued and outstanding as of December 25, 2021) Accumulated other comprehensive income (loss) ) ) Retained earnings Total stockholders equity Total liabilities and stockholders equity 
+ See accompanying notes. 
+ 
+ Financial Statements Consolidated Condensed Balance Sheets 5 
+
+Table of Contents 
+
+Consolidated Condensed Statements of Cash Flows 
+
+Three Months Ended (In Millions; Unaudited) 
+ Apr 2, 2022 Mar 27, 2021 Cash and cash equivalents, beginning of period Cash flows provided by (used for) operating activities: Net income Adjustments to reconcile net income to net cash provided by operating activities: Depreciation Share-based compensation Restructuring and other charges Amortization of intangibles (Gains) losses on equity investments, net ) ) (Gains) losses on divestitures ) Changes in assets and liabilities: Accounts receivable ) Inventories ) Accounts payable ) Accrued compensation and benefits ) ) Prepaid customer supply agreements ) ) Income taxes Other assets and liabilities ) ) Total adjustments ) Net cash provided by operating activities Cash flows provided by (used for) investing activities: Additions to property, plant and equipment ) ) Additions to held for sale NAND property, plant and equipment ) ) Purchases of short-term investments ) ) Maturities and sales of short-term investments Sales of equity investments Proceeds from divestitures Other investing ) Net cash used for investing activities ) ) Cash flows provided by (used for) financing activities: Payments on finance leases ) Proceeds from sales of common stock through employee equity incentive plans Repurchase of common stock ) Payment of dividends to stockholders ) ) Other financing ) ) Net cash provided by (used for) financing activities ) ) Net increase (decrease) in cash and cash equivalents ) Cash and cash equivalents, end of period Supplemental disclosures: Acquisition of property, plant, and equipment included in accounts payable and accrued liabilities Cash paid during the period for: Interest, net of capitalized interest Income taxes, net of refunds 
+ See accompanying notes. 
+ 
+ Financial Statements Consolidated Condensed Statements of Cash Flows 6 
+
+Table of Contents 
+
+Consolidated Condensed Statements of Stockholders' Equity 
+ 
+ Common Stock and Capital in Excess of Par Value 
+ Accumulated Other Comprehensive Income (Loss) Retained Earnings 1 
+ Total (In Millions, Except Per Share Amounts; Unaudited) Shares Amount Three Months Ended Balance as of December 25, 2021 ) Net income Other comprehensive income (loss) ) ) Employee equity incentive plans and other Share-based compensation Repurchase of common stock Restricted stock unit withholdings ) ) ) Cash dividends declared 0.37 per share) ) ) Balance as of April 2, 2022 ) Balance as of December 26, 2020 ) Net income Other comprehensive income (loss) ) ) Employee equity incentive plans and other Share-based compensation Temporary equity reduction Repurchase of common stock ) ) ) ) Restricted stock unit withholdings ) ) ) ) Cash dividends declared 0.70 per share) ) ) Balance as of March 27, 2021 ) 
+ 1 
+ See accompanying notes. 
+ 
+ Financial Statements Consolidated Condensed Statements of Stockholders' Equity 7 
+
+Table of Contents 
+
+Notes to Consolidated Condensed Financial Statements 
+
+Financial Statements Notes to Financial Statements 8 
+
+Table of Contents 
+
+Notebook Other Datacenter and AI Network and Edge Accelerated Computing Systems and Graphics Mobileye Intel Foundry Services All other Total operating segment revenue Operating income (loss): Client Computing Datacenter and AI Network and Edge Accelerated Computing Systems and Graphics ) ) Mobileye Intel Foundry Services ) ) All other ) ) Total operating income 
+ The following table presents intersegment revenue before eliminations: 
+ Total operating segment revenue Less: Accelerated Computing Systems and Graphics intersegment revenue ) ) Total net revenue 
+
+Financial Statements Notes to Financial Statements 9 
+
+Table of Contents 
+
+Weighted average shares of common stock outstanding basic Dilutive effect of employee equity incentive plans Weighted average shares of common stock outstanding diluted Earnings per share basic Earnings per share diluted 
+ Potentially dilutive shares of common stock from employee equity incentive plans are determined by applying the treasury stock method to the assumed exercise of outstanding stock options, the assumed vesting of outstanding RSUs, and the assumed issuance of common stock under the stock purchase plan. 
+
+Work in process 
+ Finished goods 
+ Total inventories 
+ 
+ Interest expense 
+ ) ) Other, net 
+ ) Total interest and other, net ) 
+ Interest expense in the preceding table is net of million of interest capitalized in the first three months of 2022 million in the first three months of 2021). Other, net in the first three months of 2022, includes a gain of billion resulting from the first closing of the divestiture of our NAND memory business. 
+
+Financial Statements Notes to Financial Statements 10 
+
+Table of Contents 
+
+Litigation charges and other ) Total restructuring and other charges ) 
+ Litigation charges and other includes billion in the first quarter of 2022 from the annulled penalty related to an EC fine that was recorded and paid in 2009, and a charge of billion in the first quarter of 2021 related to the VLSI litigation. These are recorded as a Corporate benefit and charge, respectively, in the "all other" category presented in "Note 2: Operating Segments" within Notes to Consolidated Condensed Financial Statements. Refer to "Note 12: Contingencies" within Notes to Consolidated Condensed Financial Statements for further information on legal proceedings related to the EC fine and the VLSI litigation. 
+ 
+ billion as of April 2, 2022 and billion as of December 25, 2021. For hedged investments still held at the reporting date, we recorded net losses of million in the first three months of 2022 million of net losses in the first three months of 2021). Net gains on the related derivatives were million in the first three months of 2022 million of net gains in the first three months of 2021). 
+ Our remaining unhedged marketable debt investments are reported at fair value, with unrealized gains or losses, net of tax, recorded in accumulated other comprehensive income (loss). The adjusted cost of these investments was billion as of April 2, 2022 and billion as of December 25, 2021, which approximated the fair value for these periods. 
+ Due in 1 2 years 
+ Due in 2 5 years 
+ Due after 5 years 
+ Instruments not due at a single maturity date 
+ Total 
+ Equity Investments 
+ Non-marketable equity securities 
+ Equity method investments 
+ Total 
+
+Financial Statements Notes to Financial Statements 11 
+
+Table of Contents 
+ ) Observable price adjustments on non-marketable equity securities 
+ Impairment charges 
+ ) ) Sale of equity investments and other Total gains (losses) on equity investments, net 
+ 1 Sale of equity investments and other includes realized gains (losses) on sales of non-marketable equity investments, our share of equity method investees' gains (losses) and distributions, and initial fair value adjustments recorded upon a security becoming marketable. 
+ Gains and losses for our marketable and non-marketable equity securities for each period were as follows: 
+ Three Months Ended (In Millions) 
+ Apr 2, 2022 Mar 27, 2021 Net gains (losses) recognized during the period on equity securities 
+ ) Less: Net (gains) losses recognized during the period on equity securities sold during the period ) ) Unrealized gains (losses) recognized during the reporting period on equity securities still held at the reporting date ) 
+ McAfee Corp. 
+ McAfee Corp. (McAfee) completed its initial public offering in October 2020. Due to our ownership and significant influence as of December 25, 2021, we accounted for it as an equity method investment. We had no accounting carrying value as of December 25, 2021. 
+ In Q1 2022, the sale of McAfee to an investor group was completed. We received billion in cash for the sale of our remaining share of McAfee and recognized billion of gains in Sale of equity investments and other . 
+ Beijing Unisoc Technology Ltd. 
+ We account for our interest in Beijing Unisoc Technology Ltd. (Unisoc) as a non-marketable equity security. In the first quarter of 2021, we recognized million in observable price adjustments in our investment in Unisoc. As of April 2, 2022 the net book value of the investment is billion billion as of December 25, 2021). 
+ 
+ per share in cash, representing a total enterprise value of approximately billion as of the agreement date. This transaction is subject to certain regulatory approvals and customary closing conditions. If the agreement is terminated under certain circumstances involving the failure to obtain required regulatory approvals, we will be obligated to pay Tower a termination fee of million. 
+ Divestitures 
+ NAND Memory Business 
+ In October 2020, we signed an agreement with SK hynix Inc. (SK hynix) to divest our NAND memory business for billion in cash. The NAND memory business includes our NAND memory fabrication facility in Dalian, China and certain related equipment and tangible assets (the Fab Assets), our NAND SSD business (the NAND SSD Business), and our NAND memory technology and manufacturing business (the NAND OpCo Business). The transaction will be completed in two closings. 
+
+Financial Statements Notes to Financial Statements 12 
+
+Table of Contents 
+
+billion of consideration, with the remaining billion to be received by the second closing of the transaction, expected to be no earlier than March 2025. In connection with the first closing, we recognized a pre-tax gain of billion within interest and other, net, and tax expense of million. Based on our ongoing obligation under the NAND wafer manufacturing and sale agreement, million of the first closing consideration was deferred and will be recognized between the first and second closing within interest and other, net. 
+ At the first closing, we sold to SK hynix the Fab Assets and the NAND SSD Business and transferred certain employees, IP, and other assets related to the NAND OpCo Business to separately created wholly owned subsidiaries of Intel. The equity interest of the NAND OpCo Business will transfer to SK hynix at the second closing. In connection with the first closing, we and certain affiliates of SK hynix also entered into a NAND wafer manufacturing and sale agreement, pursuant to which we will manufacture and sell to SK hynix NAND memory wafers to be manufactured using the Fab Assets in Dalian, China until the second closing. We have concluded based on the terms of the transaction agreements that the subsidiaries are variable interest entities for which we are not the primary beneficiary, because the governance structure of these entities does not allow us to direct the activities that would most significantly impact their economic performance. In line with this conclusion, we fully deconsolidated our ongoing interests in the NAND OpCo Business, and recorded receivables for the remaining proceeds of billion, a portion of which is short-term and will be paid related to the transfer of inventory for processing under the NAND wafer manufacturing and sale agreement. 
+ Property, plant and equipment, net Total sold 
+ The wafer manufacturing and sale agreement includes incentives and penalties that are contingent on the cost of operation and output of the NAND OpCo Business. These incentives and penalties present a maximum exposure of up to million annually, and billion in the aggregate. We are currently in negotiations with SK hynix to update the operating plan of the NAND OpCo Business in light of the current business environment and projections, which may impact the metrics associated with the incentives and penalties and our expectations of the performance of the NAND OpCo Business against those metrics. 
+ Our transactions with the NAND OpCo Business between the first and second closings are considered related party transactions due to our equity interests and the wafer manufacturing and sales agreement. Related party transactions include certain assets that transferred at first closing between Intel and the NAND OpCo Business, or costs that we incurred on behalf of the NAND OpCo Business, for which we are entitled to be reimbursed. As of April 2, 2022, we have a receivable due to Intel of million recorded within Other current assets on our Consolidated Condensed Balance Sheets. We will be reimbursed for costs of approximately million per quarter for 2022 for corporate function services, which include human resources, information technology, finance, supply chain, and other compliance requirements associated with being wholly owned subsidiaries. 
+ 
+ billion variable-rate revolving credit facility agreement, extending the maturity date by one year to March 2027 and transitioning the interest terms from LIBOR to term SOFR. The revolving credit facility had no borrowings outstanding as of April 2, 2022. 
+ We have an ongoing authorization from our Board of Directors to borrow up to billion under our commercial paper program. 
+ Our senior floating rate note pays interest quarterly and our senior fixed rate notes pay interest semiannually. We may redeem the fixed rate notes prior to their maturity at our option at specified redemption prices and subject to certain restrictions. The obligations under our notes rank equally in the right of payment with all of our other existing and future senior unsecured indebtedness and effectively rank junior to all liabilities of our subsidiaries. 
+
+Financial Statements Notes to Financial Statements 13 
+
+Table of Contents 
+
+Financial institution instruments Government debt Reverse repurchase agreements Short-term investments: Corporate debt Financial institution instruments Government debt Other current assets: Derivative assets Loans receivable Marketable equity securities 4 
+ Other long-term assets: Derivative assets Loans receivable Total assets measured and recorded at fair value Liabilities Other accrued liabilities: Derivative liabilities Other long-term liabilities: Derivative liabilities Total liabilities measured and recorded at fair value 
+ 1 Level 1 investments consist of money market funds. Level 2 investments consist primarily of commercial paper, certificates of deposit, time deposits, and notes and bonds issued by financial institutions. 
+ 2 Level 1 investments consist primarily of U.S. Treasury securities. Level 2 investments consist primarily of U.S. agency notes and non-U.S. government debt. 
+ 3 The fair value of our loans receivable for which we elected the fair value option did not significantly differ from the contractual principal balance. 
+ 4 Level 2 investments consist of marketable equity securities subject to security-specific restrictions. 
+ Assets Measured and Recorded at Fair Value on a Non-Recurring Basis 
+ Our non-marketable equity securities, equity method investments, and certain non-financial assets, such as intangible assets and property, plant and equipment, are recorded at fair value only if an impairment or observable price adjustment is recognized in the current period. If an observable price adjustment or impairment is recognized on our non-marketable equity securities during the period, we classify these assets as Level 3. 
+ Financial Instruments Not Recorded at Fair Value on a Recurring Basis 
+ Financial instruments not recorded at fair value on a recurring basis include non-marketable equity securities and equity method investments that have not been remeasured or impaired in the current period, grants receivable, reverse repurchase agreements with original maturities greater than three months, and issued debt. 
+
+Financial Statements Notes to Financial Statements 14 
+
+Table of Contents 
+
+million (the aggregate carrying value as of December 25, 2021 was million). The aggregate carrying value of reverse repurchase agreements with original maturities greater than three months as of April 2, 2022 was million (the aggregate carrying value as of December 25, 2021 was ). 
+ billion as of April 2, 2022 billion as of December 25, 2021). 
+ 
+ ) ) Other comprehensive income (loss) before reclassifications ) ) ) Amounts reclassified out of accumulated other comprehensive income (loss) ) ) Tax effects Other comprehensive income (loss) ) ) ) Balance as of April 2, 2022 ) ) ) 
+ million (before taxes) of net derivative losses included in accumulated other comprehensive income (loss) into earnings within the next 12 months. 
+ 
+ Interest rate contracts 
+ Other 
+ Total 
+
+Financial Statements Notes to Financial Statements 15 
+
+Table of Contents 
+
+Interest rate contracts 
+ Total derivatives designated as hedging instruments 
+ Derivatives not designated as hedging instruments: 
+ Foreign currency contracts 3 
+ Interest rate contracts 
+ Equity contracts 
+ Total derivatives not designated as hedging instruments Total derivatives 
+ 1 Derivative assets are recorded as other assets, current and non-current. 
+ 2 Derivative liabilities are recorded as other liabilities, current and non-current. 
+ 3 The majority of these instruments mature within 12 months. 
+ Amounts Offset in the Consolidated Condensed Balance Sheets 
+ ) ) Reverse repurchase agreements 
+ ) Total assets ) ) Liabilities: Derivative liabilities subject to master netting arrangements ) ) Total liabilities ) ) 
+ Dec 25, 2021 Gross Amounts Not Offset in the Balance Sheet (In Millions) Gross Amounts Recognized Gross Amounts Offset in the Balance Sheet Net Amounts Presented in the Balance Sheet Financial Instruments Cash and Non-Cash Collateral Received or Pledged Net Amount Assets: Derivative assets subject to master netting arrangements ) ) Reverse repurchase agreements ) Total assets ) ) Liabilities: Derivative liabilities subject to master netting arrangements ) ) Total liabilities ) ) 
+
+Financial Statements Notes to Financial Statements 16 
+
+Table of Contents 
+
+million net losses in the first three months of 2022 million net losses in the first three months of 2021). Substantially all of our cash flow hedges were foreign currency contracts for all periods presented. 
+ During the first three months of 2022 and 2021, the amounts excluded from effectiveness testing were insignificant. 
+ Derivatives in Fair Value Hedging Relationships) ) Hedged items 
+ Total) ) ) ) 
+ The total notional amount of pay-variable and receive-fixed interest rate swaps was billion as of April 2, 2022 and as of December 25, 2021. 
+ Derivatives Not Designated as Hedging Instruments 
+ Interest rate contracts 
+ Interest and other, net 
+ Other 
+ Various 
+ ) Total 
+
+Financial Statements Notes to Financial Statements 17 
+
+Table of Contents 
+
+billion billion as of May 2009), which we subsequently paid during the third quarter of 2009, and ordered us to "immediately bring to an end the infringement referred to in" the EC decision. 
+ The EC decision contained no specific direction on whether or how we should modify our business practices. Instead, the decision stated that we should "cease and desist" from further conduct that, in the EC's opinion, would violate applicable law. We took steps, which are subject to the EC's ongoing review, to comply with that decision pending appeal. We had discussions with the EC to better understand the decision and to explain changes to our business practices. 
+ We appealed the EC decision to the Court of First Instance (which has been renamed the General Court) in July 2009. The hearing of our appeal took place in July 2012. In June 2014, the General Court rejected our appeal in its entirety. In August 2014, we filed an appeal with the European Court of Justice. In November 2014, Intervener Association for Competitive Technologies filed comments in support of Intel s grounds of appeal. The EC and interveners filed briefs in November 2014, we filed a reply in February 2015, and the EC filed a rejoinder in April 2015. The Court of Justice held oral argument in June 2016. In October 2016, Advocate General Wahl, an advisor to the Court of Justice, issued a non-binding advisory opinion that favored Intel on a number of grounds. The Court of Justice issued its decision in September 2017, setting aside the judgment of the General Court and sending the case back to the General Court to examine whether the rebates at issue were capable of restricting competition. The General Court appointed a panel of five judges to consider our appeal of the EC s 2009 decision in light of the Court of Justice s clarifications of the law. In November 2017, the parties filed initial Observations about the Court of Justice s decision and the appeal and were invited by the General Court to offer supplemental comments to each other s Observations, which the parties submitted in March 2018. Responses to other questions posed by the General Court were filed in May and June 2018, and the General Court heard oral argument in March 2020. In January 2022, the General Court issued a decision annulling the EC's findings against Intel regarding rebates as well as the fine imposed on Intel, which was returned to Intel in February 2022. In April 2022, the EC appealed the General Court's decision to the Court of Justice. Given the procedural posture and the nature of this proceeding, including the need to review and assess the claims and arguments made in the appeal, which seeks an order that would require a further proceeding and decision by the General Court, we are unable to make a reasonable estimate of the potential loss or range of losses, if any, that might arise from this matter. 
+ Litigation Related to Security Vulnerabilities 
+ In June 2017, a Google research team (GPZ) notified us and other companies that it had identified security vulnerabilities (now commonly referred to as Spectre and Meltdown that affect many types of microprocessors, including our products. As is standard when findings like these are presented, we worked together with other companies in the industry to verify the research and develop and validate software and firmware updates for impacted technologies. On January 2, 2018, information on the security vulnerabilities was publicly reported, before software and firmware updates to address the vulnerabilities were made widely available. 
+ Following various lawsuits that allege a variety of common law and statutory claims, including claims sounding in fraud and unfair trade practices, and in anticipation of defending against those claims, we evaluated the potential impact on our business and operations from the aforesaid litigation and security vulnerabilities. To date, we do not expect a material financial impact on our business or operations. 
+ Numerous lawsuits have been filed against Intel and, in certain cases, our current and former executives and directors, in U.S. federal and state courts and in certain courts in other countries relating to the Spectre and Meltdown security vulnerabilities, as well as other variants of these vulnerabilities that have since been identified. 
+
+Financial Statements Notes to Financial Statements 18 
+
+Table of Contents 
+
+Financial Statements Notes to Financial Statements 19 
+
+Table of Contents 
+
+Financial Statements Notes to Financial Statements 20 
+
+Table of Contents 
+
+Financial Statements Notes to Financial Statements 21 
+
+Table of Contents 
+
+Financial Statements Notes to Financial Statements 22 
+
+Table of Contents 
+
+Key Terms 
+ 
+ We use terms throughout our document that are specific to Intel or that are abbreviations that may not be commonly known or used. Below is a list of these terms used in our document. 
+ Term Definition 5G The fifth-generation mobile network, which is expected to bring dramatic improvements in network speeds and latency, and which we view as a transformative technology and opportunity for many industries ADAS Advanced driver-assistance systems AI Artificial intelligence ASP Average selling price AXG Advanced Computing and Graphics operating segment CCG Client Computing Group operating segment CODM Chief operating decision maker COVID-19 The infectious disease caused by the most recently discovered coronavirus (aka SARS-CoV-2), which was declared a global pandemic by the World Health Organization CPU Processor or central processing unit DCAI Data Center and AI operating segment EC European Commission Form 10-K Annual Report on Form 10-K Form 10-Q Quarterly Report on Form 10-Q FPGA Field-programmable gate array GPU Graphics processing unit HPC-AI High performance computing for AI IFS Intel Foundry Services operating segment IP Intellectual property LIBOR London Inter-Bank Offered Rate, an interest rate average calculated from estimates by the leading banks in London MBMW Multi-Beam Mask Writer MD A Management's Discussion Analysis MG A Marketing, general and administrative NAND NAND flash memory NEX Networking and Edge operating segment nm Nanometer ODM Original design manufacturer OEM Original equipment manufacturer R D Research and development RSU Restricted stock unit SEC U.S. Securities and Exchange Commission SoC A System-on-a-Chip, which integrates most of the components of a computer or other electronic system into a single silicon chip. We offer a range of SoC products in CCG, DCAI, and NEX. In our DCAI and NEX businesses, we offer SoCs across many market segments for a variety of applications, including products targeted for 5G base stations and network infrastructure SOFR Secured Overnight Financing Rate, a benchmark interest rate for dollar-denominated derivatives and loans, replacing LIBOR SSD Solid-state drive TAM Total addressable market Tax Reform U.S. Tax Cuts and Jobs Act U.S. GAAP U.S. Generally Accepted Accounting Principles VLSI VLSI Technology LLC 
+
+Financial Statements Notes to Financial Statements 23 
+
+Table of Contents 
+
+Management's Discussion and Analysis We previously announced several organizational changes that would accelerate the execution and innovation of our Company by allowing us to capture growth in both large traditional markets and high-growth emerging markets. This includes the reorganization of our business units to capture this growth and to provide increased transparency, focus and accountability. As a result, we modified our segment reporting in Q1 2022 to align to the previously announced business reorganization. All prior-period segment data has been retrospectively adjusted to reflect the way we internally manage and monitor segment performance starting in fiscal year 2022. 
+ For additional key highlights of our results of operations, see "A Quarter in Review." 
+ 
+ Client Computing 
+ We are committed to advancing PC experiences by delivering an annual cadence of leadership products and deepening our relationships with industry partners to co-engineer and deliver leading platform innovation. We focus on long-term operating systems, system architecture, hardware, and application integration that enables industry-leading PC experiences. We intend to embrace these opportunities by investing more heavily in the PC, ramping its capabilities even more aggressively, and designing the PC experience even more deliberately. By doing this, we believe we will continue to fuel innovation across Intel, providing a growing source of IP, scale, and cash flow. CCG Revenue B 
+ CCG Operating Income B 
+ 
+ Notebook 
+ Desktop 
+ Other 
+ 
+ Revenue Summary 
+ Notebook revenue was 6.0 billion, down 997 million from Q1 2021. Notebook unit sales decreased 35 driven by lower demand in the consumer and education market segments following a supply chain inventory digestion cycle compared to COVID-driven highs in Q1 2021, partially offset by an increase in ASPs of 32 due to an increased mix of commercial and consumer products, and lower mix of education. 
+ Desktop revenue was 2.6 billion, down 130 million from Q1 2021. Desktop unit sales decreased 11 driven by lower demand in consumer and education market segments, partially offset by an increase in ASPs of 7 , driven by commercial recovery from COVID-19. 
+ Other revenue was 694 million, down 303 million primarily driven by the continued ramp down from the exit of our 5G smartphone modem business. 
+ Operating Income Summary 
+ Operating income in Q1 2022 decreased 34 from Q1 2021, with an operating margin of 30 . 
+ (In Millions) 2,827 Q1 2022 CCG Operating Income (700) Higher desktop and notebook unit cost primarily from increased mix of 10nm SuperFin products (355) Higher operating expenses driven by increased investments in leadership products (340) Higher period charges primarily associated with ramp up of Intel 4 and increased engineering samples (150) Lower gross margin from revenue, primarily driven by desktop and notebook 84 Other 4,288 Q1 2021 CCG Operating Income 
+ 
+ MD A 24 
+
+Table of Contents 
+
+Datacenter and AI 
+ DCAI delivers workload-optimized platforms to empower datacenter and hyperscale solutions for diverse computing needs. We are focused on delivering the hardware and software portfolio our customers need to support the increased demand for high performance computing and processing of increasingly complex algorithms. DCAI offers a portfolio of leadership products, including CPUs, FPGAs, and AI accelerators, and Intel persistent memory together with a broad portfolio of software and solutions that enable our hardware s differentiated features to deliver performance to customers. Our customers and partners include hyperscale customers, OEM/ODMs, enterprises, independent software vendors, system integrators, communications service providers, and governments. 
+ DCAI Revenue B DCAI Operating Income B 
+ 
+ Revenue Summary 
+ 
+ Revenue was 6.0 billion, up 1.1 billion from Q1 2021, primarily driven by an increase in server revenue. Server volume increased 28 due to demand from our hyperscale customer-related products and continued recovery from COVID-driven lows in Q1 2021. This was partially offset by a 3 decrease in server ASPs due to customer and product mix. Other DCAI revenue increased primarily due to growth in our FPGA business. 
+ Operating Income Summary 
+ 
+ Operating income in Q1 2022 decreased 1 from Q1 2021, with an operating margin of 28 . 
+ (In Millions) 
+ 1,686 Q1 2022 DCAI Operating Income (345) Higher period charges primarily associated with ramp up of Intel 4 (275) Higher operating expenses driven by increased investment in leadership products (155) Higher period charges primarily driven by inventory reserves taken in 2022 (145) Higher server unit cost primarily from increased mix of 10nm SuperFin products 810 Higher gross margin from server revenue 165 Higher gross margin from other DCAI product revenue (75) Other 1,706 Q1 2021 DCAI Operating Income 
+ 
+ MD A 25 
+
+Table of Contents 
+
+Network Edge 
+ NEX lifts the world's networks and edge systems from fixed function hardware into open software running on programmable hardware. We work with partners and customers to deliver and deploy intelligent edge platforms that allow software developers to continuously evolve, improve, and tailor systems to gain more control, security, and flexibility. We have a broad portfolio of hardware and software platforms, tools and ecosystem partnerships for the rapid digital transformation happening from edge to cloud. We are leveraging our core strengths in process, manufacturing at scale, and software, to grow traditional markets and to accelerate entry into emerging ones. 
+ NEX Revenue B NEX Operating Income B 
+ 
+ Revenue Summary 
+ 
+ Revenue was 2.2 billion, up 414 million from Q1 2021, driven by increased demand for cloud networking and post-COVID transformation of the edge. 
+ Operating Income Summary 
+ Operating income in Q1 2022 increased 51 from Q1 2021, with an operating margin of 17 . 
+ (In Millions) 
+ 366 Q1 2022 NEX Operating Income 290 Higher gross margin from NEX revenue, primarily driven by demand for cloud networking and the edge 55 Lower unit cost primarily from increased mix of 10nm SuperFin products (195) Higher period charges primarily associated with ramp of Intel 4 (105) Higher operating expenses driven by increased investment in leadership products 78 Other 243 Q1 2021 NEX Operating Income 
+
+MD A 26 
+
+Table of Contents 
+
+Accelerated Computing Systems and Graphics 
+ AXG delivers products and technologies designed to help our customers solve the toughest computational problems. Our vision is to enable persistent and immersive computing, at scale, and accessible by billions of people within milliseconds, which drives an incredible demand for compute - from endpoints to data centers. 
+ Our portfolio includes CPUs for high performance computing and GPUs targeted for a range of workloads and platforms from gaming and content creation on client devices to delivering media and gaming in the cloud, and the most demanding HPC and AI workload on supercomputers. To address new market opportunities and emerging workloads, we also develop custom accelerators with blockchain acceleration, as an example. 
+ AXG Revenue B AXG Operating Income (Loss) B 
+ 
+ Revenue and Operating Income (Loss) Summary 
+ 
+ Q1 2022 vs. Q1 2021 
+ Revenue was 219 million, up 38 million from Q1 2021. We had an operating loss of 390 million, down 214 million from Q1 2021 due to increased reserves and roadmap investments. 
+
+MD A 27 
+
+Table of Contents 
+
+Mobileye 
+ Mobileye is a global leader in driving assistance and self-driving solutions. Our product portfolio covers the entire stack required for assisted and autonomous driving, including compute platforms, computer vision and machine learning-based sensing, mapping and localization, driving policy, and active sensors in development. Mobileye's unique assets in ADAS allow for building a scalable self-driving stack that meets the requirements for both Robotaxi and consumer-level autonomy. Our customers and strategic partners include major global OEMs, Tier 1 automotive system integrators, and public transportation operators. 
+ Mobileye Revenue B Mobileye Operating Income B 
+ 
+ Revenue and Operating Income Summary 
+ 
+ Q1 2022 vs. Q1 2021 
+ Mobileye revenue was 394 million, up 17 million from Q1 2021. Operating income was 148 million, down 23 million from Q1 2021. 
+
+MD A 28 
+
+Table of Contents 
+
+Intel Foundry Services 
+ IFS seeks to empower our customers by delivering industry-leading silicon and packaging with a differentiated IP portfolio via a secure and sustainable supply of semiconductors. We intend to leverage our decades-long investment in advancing Moore s Law to spark innovation and customization for our customers on leading edge nodes and mature specialty processes, through support of an open multi-Intel System Architecture ecosystem. Our early customers include traditional fabless customers, cloud service providers, automotive customers and aerospace firms. We offer a combination of leading-edge packaging and process technology, world-class differentiated internal IPs (ex. x86, graphics, AI), broad third party ecosystem and silicon design support. Additionally, our offerings include mask-making equipment for advanced lithography used by most of the world s leading-edge foundries. 
+ IFS Revenue B IFS Operating Income (Loss) B 
+ 
+ Revenue and Operating Income (Loss) Summary 
+ 
+ Q1 2022 vs. Q1 2021 
+ Revenue was 283 million, up 180 million from Q1 2021, driven by higher sales of MBMW tools. We had an operating loss of 31 million, up 3 million from Q1 2021. 
+
+MD A 29 
+
+Table of Contents 
+
+Consolidated Results of Operations 
+ Three Months Ended Q1 2022 Q1 2021 (In Millions, Except Per Share Amounts) Amount of Net Revenue Amount of Net Revenue Net revenue 18,353 100.0 19,673 100.0 Cost of sales 9,109 49.6 8,819 44.8 Gross margin 9,244 50.4 10,854 55.2 Research and development 4,362 23.8 3,623 18.4 Marketing, general and administrative 1,752 9.5 1,328 6.8 Restructuring and other charges (1,211) (6.6) 2,209 11.2 Operating income 4,341 23.7 3,694 18.8 Gains (losses) on equity investments, net 4,323 23.6 368 1.9 Interest and other, net 997 5.4 (156) (0.8) Income before taxes 9,661 52.6 3,906 19.9 Provision for taxes 1,548 8.4 545 2.8 Net income 8,113 44.2 3,361 17.1 Earnings per share diluted 1.98 0.82 
+ 
+ MD A 30 
+
+Table of Contents 
+
+Revenue Segment Revenue Walk B 
+
+Q1 2022 vs. Q1 2021 
+ Our Q1 2022 revenue was 18.4 billion, down 1.3 billion or 7 from Q1 2021. CCG was down 13 due to lower notebook and desktop volume, partially offset by higher notebook and desktop ASPs, and lower revenue due to the continued ramp down from the exit of our 5G smartphone modem business. Notebook volume declined driven by lower demand in the consumer and education market segments following a supply chain inventory digestion cycle compared to COVID-driven highs in Q1 2021, while desktop demand also declined in consumer and education. DCAI revenue increased 22 on higher server volume due to demand from hyperscale customer-related products and continued recovery from COVID-driven lows in Q1 2021, partially offset by lower server ASPs due to customer and product mix. NEX revenue increased 23 on strong demand for cloud networking and post-COVID transformation of the edge. The decrease in our "all other" revenue reflects revenue of 1.1 billion in Q1 2021 related to the divested NAND memory business for which historical results are recorded in all other , and 584 million of revenue recognized in Q1 2021 from a prepaid customer supply customer. 
+ 
+ Gross Margin 
+ We derived a substantial majority of our overall gross margin from the sale of products in the CCG and DCAI operating segments. Our overall gross margin dollars in Q1 2022 decreased by 1.6 billion, or 15 compared to Q1 2021. 
+ Gross Margin B 
+ 
+ (Percentages in chart indicate gross margin as a percentage of total revenue) 
+ 
+ (In Millions) 9,244 Q1 2022 Gross Margin (790) Higher unit cost primarily from increased mix of 10nm SuperFin products (880) Higher period charges primarily associated with ramp of Intel 4 (584) Lack of revenue recognized in Q1 2021 from a prepaid customer supply contract (308) Lower gross margin related to the divested NAND memory business (155) Higher period charges primarily driven by inventory reserves taken in 2022 (150) Lower gross margin from revenue, primarily driven by desktop and notebook 1,100 Higher gross margin from Server, cloud networking and the edge 157 Other 10,854 Q1 2021 Gross Margin 
+ 
+ MD A 31 
+
+Table of Contents 
+
+Operating Expenses 
+ Total R D and MG A expenses for Q1 2022 were 6.1 billion, up 23 from Q1 2021. These expenses represent 33.3 of revenue for Q1 2022 and 25.2 of revenue for Q1 2021. 
+ Research and Development B 
+ Marketing, General, and Administrative B 
+ 
+ (Percentages indicate expenses as a percentage of total revenue) 
+ 
+ Research and Development 
+ 
+ Q1 2022 vs. Q1 2021 
+ R D increased by 739 million, or 20.4 , driven by the following: + Investments in our process technology + Investments in our businesses to drive strategic growth + Increase in corporate spending + Incentive-based cash compensation 
+ Marketing, General, and Administrative 
+ 
+ Q1 2022 vs. Q1 2021 
+ MG A increased by 424 million, or 31.9 , driven by the following: + Increase in corporate spending + Incentive-based cash compensation 
+ 
+ Gains (Losses) on Equity Investments and Interest and Other, Net 
+ (In Millions) 
+ Q1 2022 Q1 2021 Ongoing mark-to-market adjustments on marketable equity securities (430) (291) Observable price adjustments on non-marketable equity securities 71 551 Impairment charges (23) (38) Sale of equity investments and other 
+ 4,705 146 Gains (losses) on equity investments, net 4,323 368 Interest and other, net 
+ 997 (156) 
+ Gains (losses) on equity investments, net 
+ Ongoing mark-to-market adjustments during Q1 2022 and Q1 2021 were primarily related to our interest in Montage Technology, Co. Ltd and others. 
+ In Q1 2021, we recognized 471 million in observable price adjustments in our investment in Beijing Unisoc Technology Ltd. 
+ 
+ MD A 32 
+
+Table of Contents 
+
+In Q1 2022 the sale of McAfee to an investor group was completed. We received 4.6 billion in cash for the sale of the remaining share of McAfee and recognized 4.6 billion of gains in Sale of equity investments and other . 
+ Interest and other, net 
+ In Q1 2022, we recognized 997 million, primarily due to a gain of 1.1 billion from the first closing of the divestiture of our NAND memory business. 
+ 
+ Restructuring and Other Charges 
+ (In Millions) Q1 2022 Q1 2021 Employee severance and benefit arrangements 5 6 Litigation charges and other (1,216) 2,203 Total restructuring and other charges (1,211) 2,209 
+ Litigation charges and other includes 1.2 billion in Q1 2022 from the annulled penalty related to an EC fine that was recorded and paid in 2009, and a charge of 2.2 billion in Q1 2021 related to the VLSI litigation. 
+ 
+ Provision for Taxes 
+ (In Millions) 
+ Q1 2022 Q1 2021 Income before taxes 
+ 9,661 3,906 Provision for taxes 
+ 1,548 545 Effective tax rate 
+ 16.0 14.0 
+ In Q1 2022, our effective tax rate increased primarily due to the equity sale of McAfee and the divestiture of our NAND memory business, partially offset by a change in tax law from 2017 Tax Reform and a higher proportion of our income being taxed in non-U.S. jurisdictions. Beginning in January 2022, Tax Reform changes related to the capitalization of R D costs derive much of the fluctuation in our results. 
+
+MD A 33 
+
+Table of Contents 
+
+Liquidity and Capital Resources 
+ We consider the following when assessing our liquidity and capital resources: 
+ (In Millions) 
+ Apr 2, 2022 Dec 25, 2021 Cash and cash equivalents 
+ 6,215 4,827 Short-term investments 32,481 24,426 Loans receivable and other 500 240 Total cash and investments 1 
+ 39,196 29,493 Total debt 37,247 38,101 
+ We believe we have sufficient sources of funding to meet our business requirements for the next 12 months and in the longer term. Cash generated by operations, supplemented by our total cash and investments 1 , as shown in the preceding table, is our primary source of liquidity for funding our strategic business requirements. Our short-term requirements include capital expenditures for worldwide manufacturing and assembly and test, including investments in our process technology roadmap; working capital requirements; and potential acquisitions, strategic investments, and dividends. Our long-term requirements incrementally contemplate additional investments in the significant manufacturing expansion plans we announced as part of our IDM 2.0 strategy and additional investments to accelerate our process technology. 
+ We expect to benefit from government incentives under pending legislation, and any incentives above our current expectations would enable us to increase the pace and size of our IDM 2.0 investments. Conversely, incentives below our expectations would increase our anticipated cash requirements. 
+ In March 2022, we amended our 5.0 billion variable-rate revolving credit facility, extending the maturity date by one year to March 2027 and transitioning the interest terms from LIBOR to term SOFR. Other potential sources of liquidity include our commercial paper program and our automatic shelf registration statement on file with the SEC, pursuant to which we may offer an unspecified amount of debt, equity, and other securities. Under our commercial paper program, we have an ongoing authorization from our Board of Directors to borrow up to 10.0 billion. As of April 2, 2022, we had no outstanding commercial paper or borrowings on the revolving credit facility. 
+ We maintain a diverse investment portfolio that we continually analyze based on issuer, industry, and country. Substantially all of our investments in debt instruments and financing receivables are in investment-grade securities. 
+ 
+ Cash from Operations B 
+ Capital Expenditures B Cash to Stockholders B 
+ 
+ Dividends Dividends 
+ Buybacks 
+ 
+ Three Months Ended (In Millions) 
+ Apr 2, 2022 Mar 27, 2021 Net cash provided by operating activities 5,891 5,348 Net cash used for investing activities 
+ (2,640) (2,001) Net cash provided by (used for) financing activities 
+ (1,863) (4,020) Net increase (decrease) in cash and cash equivalents 1,388 (673) 
+
+1 See "Non-GAAP Financial Measures" within MD A. 
+ 
+ MD A 34 
+
+Table of Contents 
+
+Operating Activities 
+ Cash provided by operating activities is net income adjusted for certain non-cash items and changes in assets and liabilities. 
+ For the first three months of 2022 compared to the first three months of 2021, the increase in cash provided by operations was primarily driven by a decrease in cash used in net working capital and benefit from the EC fine reversal, offset by lower income after adjusting for non-cash items, including the gain on the sale of McAfee and the pre-tax gain from the divestiture of our NAND business. Net working capital changes were primarily driven by a decrease in accounts receivable and a prepaid customer supply agreement payment in Q1 2021, offset by increases in inventory. 
+ Investing Activities 
+ Investing cash flows consist primarily of capital expenditures, investment purchases, sales, maturities, and disposals, and proceeds from divestitures and cash used for acquisitions. 
+ Cash used for investing activities was higher in the first three months of 2022 compared to the first three months of 2021, primarily driven by increased purchases of short-term investments and capital expenditures, offset by proceeds from the divestiture of our NAND business, proceeds for our remaining share of McAfee, and increased maturities and sales of short-term investments. 
+ Financing Activities 
+ Financing cash flows consist primarily of payment of dividends to stockholders, issuance and repayment of short-term and long-term debt, proceeds from the sale of shares of common stock through employee equity incentive plans, and repurchases of common stock. 
+ Cash used for financing activities was lower in the first three months of 2022 compared to the first three months of 2021 due to our shift away from repurchases of common stock, partially offset by payments on finance leases. 
+
+MD A 35 
+
+Table of Contents 
+
+Non-GAAP Financial Measures 
+ In addition to disclosing financial results in accordance with US GAAP, this document contains references to the non-GAAP financial measures below. We believe these non-GAAP financial measures provide investors with useful supplemental information about our operating performance, enable comparison of financial trends and results between periods where certain items may vary independent of business performance, and allow for greater transparency with respect to key metrics used by management in operating our business and measuring our performance. Certain of these non-GAAP financial measures are used in our performance-based RSUs and our annual cash bonus plan. 
+ Starting in the first quarter of 2022, we incrementally exclude from our non-GAAP results, share-based compensation and all gains and losses on equity investments. The adjustment for all gains and losses on equity investments includes the ongoing mark-to-market adjustments previously excluded from our non-GAAP results. 
+ Our non-GAAP financial measures reflect adjustments based on one or more of the following items, as well as the related income tax effects where applicable. Income tax effects have been calculated using an appropriate tax rate for each adjustment. These non-GAAP financial measures should not be considered a substitute for, or superior to, financial measures calculated in accordance with US GAAP, and the financial results calculated in accordance with US GAAP and reconciliations from these results should be carefully evaluated. 
+ Non-GAAP adjustment or measure Definition Usefulness to management and investors NAND memory business We completed the first closing of the divestiture of our NAND memory business to SK hynix on December 29, 2021 and fully deconsolidated our ongoing interests in the NAND OpCo Business in the first quarter of 2022. 
+ We exclude the impact of our NAND memory business in certain non-GAAP measures. While the second closing of the sale is still pending and subject to closing conditions, management does not view the historical results of the business as part of the company s core operations. We believe these adjustments provide investors with a useful view, through the eyes of management, of the company s core business model and how management currently evaluates core operational performance. In making these adjustments, we have not made any changes to our methods for measuring and calculating revenue or other financial statement amounts. 
+ Acquisition-related adjustments Amortization of acquisition-related intangible assets consists of amortization of intangible assets such as developed technology, brands, and customer relationships acquired in connection with business combinations. Charges related to the amortization of these intangibles are recorded within both cost of sales and MG A in our US GAAP financial statements. Amortization charges are recorded over the estimated useful life of the related acquired intangible asset, and thus are generally recorded over multiple years. We exclude amortization charges for our acquisition-related intangible assets for purposes of calculating certain non-GAAP measures because these charges are inconsistent in size and are significantly impacted by the timing and valuation of our acquisitions. These adjustments facilitate a useful evaluation of our current operating performance and comparison to our past operating performance and provide investors with additional means to evaluate cost and expense trends. Restructuring and other charges Restructuring charges are costs associated with a formal restructuring plan and are primarily related to employee severance and benefit arrangements. Other charges include a benefit in Q1 2022 related to the annulled EC fine, a charge in Q1 2021 related to the VLSI litigation, and periodic goodwill and asset impairments, pension charges, and costs associated with restructuring activity. We exclude restructuring and other charges, including any adjustments to charges recorded in prior periods, for purposes of calculating certain non-GAAP measures because these costs do not reflect our core operating performance. These adjustments facilitate a useful evaluation of our core operating performance and comparisons to past operating results and provide investors with additional means to evaluate expense trends. 
+ 
+ MD A 36 
+
+Table of Contents 
+
+Non-GAAP adjustment or measure Definition Usefulness to management and investors Share-based compensation Share-based compensation consists of charges related to our employee equity incentive plans. We exclude charges related to share-based compensation for purposes of calculating certain non-GAAP measures because we believe these adjustments provide better comparability to peer company results and because these charges are not viewed by management as part of our core operating performance. We believe these adjustments provide investors with a useful view, through the eyes of management, of the company s core business model, how management currently evaluates core operational performance, and additional means to evaluate expense trends, including in comparison to other peer companies. Gains (losses) from divestiture Gains or losses are recognized at the close of a divestiture, or over a specified deferral period when deferred consideration is received at the time of closing. Based on our ongoing obligation under the NAND wafer manufacturing and sale agreement entered into in connection with the first closing of the sale of our NAND memory business on December 29, 2021, a portion of the initial closing consideration was deferred and will be recognized between first and second closing. We exclude gains or losses resulting from divestitures for purposes of calculating certain non-GAAP measures because they do not reflect our current operating performance. These adjustments facilitate a useful evaluation of our current operating performance and comparisons to past operating results. (Gains) losses on equity investments, net (Gains) losses on equity investments, net consists of ongoing mark-to-market adjustments on marketable equity securities, observable price adjustments on non-marketable equity securities, impairment charges, and sale of equity investments and other. We exclude these non-operating earnings for better comparability between periods. The exclusion reflects how management evaluates the core operations of the business. Tax Reform Adjustments for Tax Reform reflect the impact of a change in tax law from 2017 Tax Reform related to the capitalization of R D costs. 
+ We exclude the impacts of this 2022 change in U.S. tax treatment of R D costs for purposes of calculating certain non-GAAP measures as we believe these adjustments facilitate a better evaluation of our current operating performance and comparison to past operating results. 
+ Adjusted free cash flow We reference a non-GAAP financial measure of adjusted free cash flow, which is used by management when assessing our sources of liquidity, capital resources, and quality of earnings. Adjusted free cash flow is operating cash flow adjusted to exclude 1) additions to property, plant and equipment, net of proceeds from capital grants received, 2) payments on finance leases, and 3) proceeds from the McAfee equity sale. This non-GAAP financial measure is helpful in understanding our capital requirements and sources of liquidity by providing an additional means to evaluate the cash flow trends of our business. Since the 2017 divestiture, McAfee equity distributions and sales have contributed to operating and free cash flow, and while the McAfee equity sale in Q1 2022 would typically be excluded from adjusted free cash flow as an equity sale, we believe including the sale proceeds in adjusted free cash flow facilitate a better, more consistent comparison to past presentations of liquidity. 
+ Total cash and investments Total cash and investments is used by management when assessing our sources of liquidity, which includes cash and cash equivalents, short-term investments, and loans receivable and other. This non-GAAP measure is helpful in understanding our capital resources and liquidity position. 
+ 
+ MD A 37 
+
+Table of Contents 
+
+Following are the reconciliations of our most comparable U.S. GAAP measures to our non-GAAP measures presented: 
+ Three Months Ended (In Millions, Except Per Share Amounts) 
+ Apr 2, 2022 Mar 27, 2021 Net revenue 18,353 19,673 NAND memory business (1,107) Non-GAAP net revenue 18,353 18,566 Gross margin percentage 50.4 55.2 Acquisition-related adjustments 1.9 1.6 Share-based compensation 0.8 0.4 NAND memory business 1.7 Non-GAAP gross margin percentage 1 
+ 53.1 58.8 Operating income 4,341 3,694 Acquisition-related adjustments 404 364 Restructuring and other charges (1,211) 2,209 Share-based compensation 707 425 NAND memory business (171) Non-GAAP operating income 4,241 6,521 Operating margin 23.7 18.8 Acquisition-related adjustments 2.2 1.9 Restructuring and other charges (6.6) 11.2 Share-based compensation 3.9 2.2 NAND memory business 1.0 Non-GAAP operating margin 1 
+ 23.1 35.1 Earnings per share diluted 1.98 0.82 Acquisition-related adjustments 0.10 0.09 Restructuring and other charges (0.30) 0.54 Share-based compensation 0.17 0.10 (Gains) losses from divestiture (0.27) (Gains) losses on equity investments, net (1.05) (0.09) NAND memory business (0.04) Tax Reform (0.09) Income tax effects 0.33 (0.08) Non-GAAP earnings per share diluted 0.87 1.34 
+ 1 Our reconciliation of GAAP to non-GAAP prior year operating and gross margin percentages reflects the exclusion of our NAND memory business from net revenue. 
+ Three Months Ended (In Millions) Apr 2, 2022 Mar 27, 2021 Net cash provided by operating activities 5,891 5,348 Net additions to property, plant and equipment (4,604) (3,972) Payments on finance leases (299) Sale of equity investment 4,561 Adjusted free cash flow 5,549 1,376 Net cash used for investing activities (2,640) (2,001) Net cash provided by (used for) financing activities (1,863) (4,020) 
+ 
+ MD A 38 
+
+Table of Contents 
+
+Other Key Information 
+ 
+ Quantitative and Qualitative Disclosures About Market Risk 
+ We are affected by changes in currency exchange and interest rates, as well as equity and commodity prices. Our risk management programs are designed to reduce, but may not entirely eliminate, the impacts of these risks. For discussion about market risk and sensitivity analysis related to changes in currency exchange rates, interest rates, equity prices, and commodity prices refer to "Quantitative and Qualitative Disclosures About Market Risk" within MD A in our 2021 Form 10-K. 
+ 
+ Risk Factors 
+ The risks described in "Risk Factors" within Other Key Information in our 2021 Form 10-K could materially and adversely affect our business, financial condition, and results of operations, and the trading price of our common stock could decline. We have updated below the risk factor included in our 2021 Form 10-K titled "Global or regional conditions can harm our financial results," which also reflects an update to the allocation of revenues by region. As discussed below, the impact of the war in Ukraine can also exacerbate other risks discussed in the Risk Factors sections of our 2021 Form 10-K and this report, which could in turn have a material adverse effect on us. The Risk Factors section in our 2021 Form 10-K otherwise remains current in all material respects. These risk factors do not identify all risks that we face our operations could also be affected by factors that are not presently known to us or that we currently consider to be immaterial to our operations. Due to risks and uncertainties, known and unknown, our past financial results may not be a reliable indicator of future performance and historical trends should not be used to anticipate results or trends in future periods. Refer also to the other information set forth in this Form 10-Q, including in the Forward-Looking Statements, MD A, and Consolidated Condensed Financial Statements and Supplemental Details sections. 
+ Global or regional conditions can harm our financial results. We have manufacturing, assembly and test, R D, sales, and other operations in many countries, and some of our business activities are concentrated in one or more geographic areas. Moreover, sales outside the US accounted for 86 of our revenue for the fiscal year ended December 25, 2021, with revenue from billings to China contributing 29 of our total revenue. As a result, our operations and our financial results, including our ability to execute our business strategy, manufacture, assemble and test, design, develop, or sell products, and the demand for our products, are at times adversely affected by a number of global and regional factors outside of our control. 
+ Adverse changes in global or regional economic conditions periodically occur, including recession or slowing growth, changes or uncertainty in fiscal, monetary, or trade policy, higher interest rates, tighter credit, inflation, lower capital expenditures by businesses including on IT infrastructure, increases in unemployment, and lower consumer confidence and spending. Adverse changes in economic conditions, including those related to the COVID-19 pandemic, can significantly harm demand for our products and make it more challenging to forecast our operating results and make business decisions, including regarding prioritization of investments in our business. An economic downturn or increased uncertainty may also lead to increased credit and collectability risks, higher borrowing costs or reduced availability of capital and credit markets, reduced liquidity, adverse impacts on our suppliers, failures of counterparties including financial institutions and insurers, asset impairments, and declines in the value of our financial instruments. 
+ We can be adversely affected by other global and regional factors that periodically occur, including: 
+ geopolitical and security issues, such as armed conflict and civil or military unrest, political instability, human rights concerns, and terrorist activity, including, for example, geopolitical tensions and conflict affecting Israel, where our Mobileye business headquarters and certain of our fabrication facilities are located; 
+ natural disasters, public health issues (including the COVID-19 pandemic), and other catastrophic events; 
+ inefficient infrastructure and other disruptions, such as supply chain interruptions, materials shortages or delays, and large-scale outages or unreliable provision of services from utilities, transportation, data hosting, or telecommunications providers; 
+ formal or informal imposition of new or revised export, import, or doing-business regulations, including trade sanctions, tariffs, and changes in the ability to obtain export licenses, which could be changed without notice; 
+ government restrictions on, or nationalization of, our operations in any country, or restrictions on our ability to repatriate earnings from or distribute compensation or other funds in a particular country; 
+ adverse changes relating to government grants, tax credits, or other government incentives, including more favorable incentives provided to competitors; 
+ differing employment practices and labor issues, including restricted access to talent; 
+ ineffective legal protection of our IP rights in certain countries; 
+ local business and cultural factors that differ from our current standards and practices; 
+ continuing uncertainty regarding social, political, immigration, and tax and trade policies in the US and abroad; and 
+ fluctuations in the market values of our domestic and international investments, and in the capital and credit markets, which can be negatively affected by liquidity, credit deterioration or losses, interest rate changes, financial results, political risk, sovereign risk, or other factors. 
+ 
+ Other Key Information 39 
+
+Table of Contents 
+
+For example, Russia and Belarus contributed less than .5 of direct sales to our total revenue for the year ended December 25, 2021. In response to Russia s war with Ukraine, numerous countries and organizations have imposed financial and other sanctions and export controls against Russia and Belarus, while businesses, including the Company, have limited or suspended Russian operations. Russia has likewise imposed currency restrictions and regulations and may further take retaliatory trade or other actions, including the nationalization of foreign businesses. These and other actions have exposed the Company to the risks described herein; to additional uncertainty and risk regarding increases to supply, commodity, and other costs, damage to our reputation, and cyberattacks; and may increase the likelihood, or amplify the impacts, of other risks, including those highlighted in the Risk Factors section of our 2021 Form 10-K. 
+ We are also subject to risks related to the cessation of US dollar LIBOR. Certain of our derivatives and floating-rate investments reference US dollar LIBOR, and a portion of our indebtedness bears interest at variable interest rates, primarily based on US dollar LIBOR. No new US dollar LIBOR-based activity should be conducted after 2021, and US dollar LIBOR will be unavailable for use in our existing contracts and financial instruments beyond June 30, 2023. While reasonable alternatives to LIBOR have been introduced into markets, our transition from LIBOR to alternative reference rates could result in an increase in our interest expense and/or a reduction in our interest income. 
+ 
+ Controls and Procedures 
+ Inherent Limitations on Effectiveness of Controls 
+ Our management, including the principal executive officer and principal financial officer, does not expect that our disclosure controls and procedures or our internal control over financial reporting will prevent or detect all errors and all fraud. A control system, no matter how well-designed and operated, can provide only reasonable, not absolute, assurance that the control system s objectives will be met. The design of a control system must reflect the fact that there are resource constraints, and the benefits of controls must be considered relative to their costs. Further, because of the inherent limitations in all control systems, no evaluation of controls can provide absolute assurance that misstatements due to error or fraud will not occur or that all control issues and instances of fraud, if any, have been detected. 
+ Evaluation of Disclosure Controls and Procedures 
+ Based on management s evaluation (with the participation of our principal executive officer and principal financial officer), as of the end of the period covered by this report, our principal executive officer and principal financial officer have concluded that our disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended (the Exchange Act)), are effective to provide reasonable assurance that information required to be disclosed by us in reports that we file or submit under the Exchange Act is recorded, processed, summarized, and reported within the time periods specified in SEC rules and forms, and is accumulated and communicated to management, including our principal executive officer and principal financial officer, as appropriate, to allow timely decisions regarding required disclosure. 
+ Changes in Internal Control Over Financial Reporting 
+ There were no changes to our internal control over financial reporting (as defined in Rules 13a-15(f) and 15d-15(f) under the Exchange Act) that occurred during the quarter ended April 2, 2022 that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 
+ 
+ Issuer Purchases of Equity Securities 
+ We have an ongoing authorization, originally approved by our Board of Directors in 2005 and subsequently amended, to repurchase shares of our common stock in open market or negotiated transactions. No shares were repurchased during the quarter ending April 2, 2022. As of April 2, 2022, we were authorized to repurchase up to 110.0 billion, of which 7.2 billion remained available. 
+ We issue RSUs as part of our equity incentive plans. In our Consolidated Condensed Financial Statements, we treat shares of common stock withheld for tax purposes on behalf of our employees in connection with the vesting of RSUs as common stock repurchases because they reduce the number of shares that would have been issued upon vesting. These withheld shares of common stock are not considered common stock repurchases under our authorized common stock repurchase program. 
+ 
+ Other Key Information 40 
+
+Table of Contents 
+
+Disclosure Pursuant to Section 13(r) of the Securities Exchange Act of 1934 
+ Section 13(r) of the Exchange Act requires an issuer to disclose certain information in its periodic reports if it or any of its affiliates knowingly engaged in certain activities, transactions or dealings with individuals or entities subject to specific U.S. economic sanctions during the reporting period, even when the activities, transactions, or dealings are conducted in compliance with applicable law. On March 2, 2021, the U.S. Secretary of State designated the Federal Security Service of the Russian Federation (FSB) as a party subject to one such sanction. From time to time, our local subsidiary is required to engage with the FSB as a licensing authority and file documents in order to conduct business within the Russian Federation. All such dealings are explicitly authorized by General License 1B issued by the U.S. Department of the Treasury s Office of Foreign Assets Control (OFAC), and there are no gross revenues or net profits directly associated with any such dealings by us with the FSB. We plan to continue these activities as required to conduct business in the Russian Federation to the extent permitted by applicable law. 
+ On April 15, 2021, the U.S. Department of the Treasury designated Pozitiv Teknolodzhiz, AO (Positive Technologies), a Russian IT security firm, as a party subject to one of the sanctions specified in Section 13(r). Prior to the designation, we communicated with Positive Technologies regarding its IT security research and coordinated disclosure of security vulnerabilities identified by the firm. Based on a license issued by OFAC, we resumed such communications. There are no gross revenues or net profits directly associated with any such activities. We plan to continue these communications in accordance with the terms and conditions of the OFAC license. 
+ 
+ Other Key Information 41 
+
+Table of Contents 
+
+Exhibits 
+ Incorporated by Reference Exhibit Number Exhibit Description Form File Number Exhibit Filing Date Filed or Furnished Herewith 3.1 Third Restated Certificate of Incorporation of Intel Corporation, dated May 17, 2006 
+ 8-K 000-06217 3.1 5/22/2006 3.2 Intel Corporation Bylaws, as amended and restated on March 10, 2021 
+ 8-K 000-06217 3.2 3/16/2021 10.1 
+ Offer Letter between Intel Corporation and David A. Zinsner dated January 6, 2022 
+ 8-K 000-06217 10.1 1/10/2022 10.2 Intel Corporation 2006 Employee Stock Purchase Plan, as amended and restated, effective February 15, 2022 
+ X 31.1 Certification of the Chief Executive Officer pursuant to Rule 13a-14(a) of the Exchange Act 
+ X 31.2 Certification of the Chief Financial Officer pursuant to Rule 13a-14(a) of the Exchange Act 
+ X 32.1 Certification of the Chief Executive Officer and the Chief Financial Officer pursuant to Rule 13a-14(b) of the Exchange Act and 18 U.S.C. Section 1350 
+ X 101 Inline XBRL Document Set for the consolidated condensed financial statements and accompanying notes in Consolidated Condensed Financial Statements and Supplemental Details X 104 Cover Page Interactive Data File - formatted in Inline XBRL and included as Exhibit 101 X 
+ Management contracts or compensation plans or arrangements in which directors or executive officers are eligible to participate. 
+ 
+ Other Key Information 42 
+
+Table of Contents 
+
+Form 10-Q Cross-Reference Index 
+ Item Number Item Part I - Financial Information Item 1. Financial Statements Pages 3 - 23 
+ Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations: Results of operations Pages 2 , 24 - 33 
+ Liquidity and capital resources Pages 34 - 35 
+ Off-balance sheet arrangements (a) Contractual obligations Pages 13 , 34 
+ Item 3. Quantitative and Qualitative Disclosures About Market Risk Page 39 
+ Item 4. Controls and Procedures Page 40 
+ Part II - Other Information Item 1. Legal Proceedings Pages 18 - 22 
+ Item 1A. Risk Factors Page 39 
+ Item 2. Unregistered Sales of Equity Securities and Use of Proceeds Page 40 
+ Item 3. Defaults Upon Senior Securities Not applicable Item 4. Mine Safety Disclosures Not applicable Item 5. Other Information Disclosure Pursuant to Section 13(r) of the Securities Exchange Act of 1934 Page 41 
+ Item 6. Exhibits Page 42 
+ Signatures Page 44 
+ 
+ (a) As of April 2, 2022, we did not have any significant off-balance sheet arrangements, as previously defined in Item 303(a)(4)(ii) of SEC Regulation S-K. 
+
+Other Key Information 43 
+
+Table of Contents 
+
+Signatures 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized. 
+ INTEL CORPORATION (Registrant) Date: April 28, 2022 By: /s/ DAVID ZINSNER David Zinsner Executive Vice President, Chief Financial Officer, Principal Financial Officer, and Principal Accounting Officer 
+ 
+ 44

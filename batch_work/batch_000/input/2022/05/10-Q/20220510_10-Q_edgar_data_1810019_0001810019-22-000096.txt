@@ -1,0 +1,963 @@
+0001810019-22-000096.txt : 20220510
+
+10-Q
+ 1
+ rxt-20220331.htm
+ 10-Q
+
+rxt-20220331 
+
+UNITED STATES 
+ SECURITIES AND EXCHANGE COMMISSION 
+ Washington, D.C. 20549 
+ 
+ FORM 
+ (Mark one) 
+ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ For the quarterly period ended . 
+ OR 
+ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ For the transition period from ______ to ______. 
+ 
+ Commission File Number: 
+
+(Exact name of registrant as specified in its charter) 
+
+(State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification No.) 
+
+, 
+ (Address of principal executive offices, including zip code) 
+ 
+ ) 
+ (Registrant's telephone number, including area code) 
+ 
+ None 
+ (Former name, former address and former fiscal year, if changed since last report) 
+ 
+ Securities registered pursuant to Section 12(b) of the Act: 
+ Title of each class Trading Symbol(s) Name of each exchange on which registered 
+
+Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. No 
+ 
+ Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T 232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit and post such files). No 
+
+Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of large accelerated filer," "accelerated filer," "smaller reporting company, and "emerging growth company" in Rule 12b-2 of the Exchange Act. 
+
+Accelerated filer 
+ 
+ Non-accelerated filer 
+ 
+ Smaller reporting company 
+ 
+ Emerging growth company 
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. 
+ 
+ Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes No 
+ 
+ On May 5 , 2022, sh ares of the registrant s common stock, par value 0.01 per share, were outstanding. 
+
+RACKSPACE TECHNOLOGY, INC. 
+ TABLE OF CONTENTS 
+ 
+ Part I - Financial Information Item 1. Financial Statements: Unaudited Consolidated Balance Sheets as of December 31, 2021 and March 31, 2022 
+ 3 
+ Unaudited Consolidated Statements of Comprehensive Income Loss for the Three Months Ended March 31, 2021 and March 31, 2022 
+ 4 
+ Unaudited Consolidated Statements of Cash Flows for the Three Months Ended March 31, 2021 and March 31, 2022 
+ 5 
+ Unaudited Consolidated Statements of Stockholders' Equity for the Three Months Ended March 31, 2021 and March 31, 2022 
+ 7 
+ Notes to the Unaudited Consolidated Financial Statements 
+ 8 
+ Item 2. Management's Discussion and Analysis of Financial Condition and Results of Operations 
+ 25 
+ Item 3. Quantitative and Qualitative Disclosures About Market Risk 
+ 44 
+ Item 4. Controls and Procedures 
+ 45 
+ Part II - Other Information Item 1. Legal Proceedings 
+ 46 
+ Item 1A. Risk Factors 
+ 46 
+ Item 2. Unregistered Sales of Equity Securities and Use of Proceeds 
+ 46 
+ Item 3. Defaults Upon Senior Securities 
+ 46 
+ Item 4. Mine Safety Disclosures 
+ 46 
+ Item 5. Other Information 
+ 46 
+ Item 6. Exhibits 
+ 47 
+ Signatures 
+ 48 
+
+SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 
+ 
+ This Quarterly Report on Form 10-Q for the quarterly period ended March 31, 2022 (this "Quarterly Report") contains certain information that may constitute forward-looking statements within the meaning of the U.S. Private Securities Litigation Reform Act of 1995. While we have specifically identified certain information as being forward-looking in the context of its presentation, we caution you that all statements contained in this report that are not clearly historical in nature, including statements regarding anticipated financial performance, management s plans and objectives for future operations, business prospects, market conditions, and other matters are forward-looking. Forward-looking statements are contained principally in the sections of this report entitled Risk Factors, and Management s Discussion and Analysis of Financial Condition and Results of Operations. Without limiting the generality of the preceding sentence, any time we use the words expects, intends, will, anticipates, believes, confident, continue, propose, seeks, could, may, should, estimates, forecasts, might, goals, objectives, targets, planned, projects, and similar expressions, we intend to clearly express that the information deals with possible future events and is forward-looking in nature. However, the absence of these words or similar expressions does not mean that a statement is not forward-looking. 
+ 
+ Forward-looking information involves risks, uncertainties, and other factors that could cause actual results to differ materially from those expressed or implied in, or reasonably inferred from, such statements, including without limitation, the effects of the COVID-19 pandemic on our results of operations and business, and the risks and uncertainties disclosed or referenced under the heading Risk Factors in our Annual Report on Form 10-K for the year ended December 31, 2021. Therefore, caution should be taken not to place undue reliance on any such forward-looking statements. Much of the information in this report that looks toward future performance of the company is based on various factors and important assumptions about future events that may or may not actually occur. As a result, our operations and financial results in the future could differ materially and substantially from those we have discussed in the forward-looking statements included in this Quarterly Report. We assume no obligation (and specifically disclaim any such obligation) to publicly update or revise any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. 
+ 
+ TRADEMARKS, TRADE NAMES AND SERVICE MARKS 
+ 
+ Rackspace, Rackspace Technology, Fanatical, Rackspace Fabric, "Rackspace Data Freedom," "Rackspace Services for VMware Cloud TM " and "My Rackspace" are registered or unregistered trademarks of Rackspace US, Inc. in the United States and/or other countries. OpenStack is a registered trademark of OpenStack, LLC and OpenStack Foundation in the United States. Solely for convenience, trademarks, trade names and service marks referred to in this Quarterly Report may appear without the or symbols, but such references are not intended to indicate, in any way, that we will not assert, to the fullest extent under applicable law, our rights or the rights of the applicable licensor to these trademarks, trade names and service marks. Other trademarks, trade names and service marks appearing in this Quarterly Report are the property of their respective holders. We do not intend our use or display of other companies trade names, trademarks or service marks to imply a relationship with, or endorsement or sponsorship of us by, any other companies. 
+
+Table of Contents 
+
+ PART I FINANCIAL INFORMATION 
+ 
+ ITEM 1 - FINANCIAL STATEMENTS 
+ 
+ RACKSPACE TECHNOLOGY, INC. 
+ CONSOLIDATED BALANCE SHEETS 
+ (Unaudited) 
+ (In millions, except per share data) December 31, 2021 March 31, 2022 ASSETS Current assets: Cash and cash equivalents Accounts receivable, net of allowance for doubtful accounts and accrued customer credits of and , respectively 
+ Prepaid expenses Other current assets Total current assets Property, equipment and software, net Goodwill, net Intangible assets, net Operating right-of-use assets Other non-current assets Total assets LIABILITIES AND STOCKHOLDERS' EQUITY Current liabilities: Accounts payable and accrued expenses Accrued compensation and benefits Deferred revenue Debt Accrued interest Operating lease liabilities Finance lease liabilities Financing obligations Other current liabilities Total current liabilities Non-current liabilities: Debt Operating lease liabilities Finance lease liabilities Financing obligations Deferred income taxes Other non-current liabilities Total liabilities Commitments and Contingencies (Note 7) Stockholders' equity: Preferred stock, par value per share: shares authorized; shares issued or outstanding 
+ Common stock, par value per share: shares authorized; and shares issued; and shares outstanding, respectively 
+ Additional paid-in capital Accumulated other comprehensive income Accumulated deficit ) ) Treasury stock, at cost; and shares held, respectively 
+ ) Total stockholders' equity Total liabilities and stockholders' equity 
+ 
+ See accompanying notes to the unaudited consolidated financial statements. 
+ - 3 - 
+
+Table of Contents 
+
+ RACKSPACE TECHNOLOGY, INC. 
+ CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME (LOSS) 
+ (Unaudited) 
+ 
+ Three Months Ended March 31, (In millions, except per share data) 2021 2022 Revenue Cost of revenue ) ) Gross profit Selling, general and administrative expenses ) ) Gain on sale of land Income from operations Other income (expense): Interest expense ) ) Loss on investments, net ) ) Debt modification and extinguishment costs ) Other expense, net ) ) Total other income (expense) ) ) Loss before income taxes ) ) Benefit (provision) for income taxes ) Net loss ) ) Other comprehensive income (loss), net of tax Foreign currency translation adjustments ) Unrealized gain on derivative contracts Amount reclassified from accumulated other comprehensive income (loss) to earnings Other comprehensive income (loss) Comprehensive income (loss) ) Net loss per share: Basic and diluted Weighted average number of shares outstanding: Basic and diluted 
+ 
+ See accompanying notes to the unaudited consolidated financial statements. 
+ - 4 - 
+
+Table of Contents 
+
+ RACKSPACE TECHNOLOGY, INC. 
+ CONSOLIDATED STATEMENTS OF CASH FLOWS 
+ (Unaudited) 
+ Three Months Ended March 31, (In millions) 2021 2022 Cash Flows From Operating Activities Net loss ) ) Adjustments to reconcile net loss to net cash provided by operating activities: Depreciation and amortization Amortization of operating right-of-use assets Deferred income taxes ) Share-based compensation expense Gain on sale of land ) Debt modification and extinguishment costs Unrealized loss on derivative contracts Loss on investments, net Provision for bad debts and accrued customer credits ) ) Amortization of debt issuance costs and debt discount Other operating activities ) Changes in operating assets and liabilities: Accounts receivable ) ) Prepaid expenses and other current assets Accounts payable, accrued expenses, and other current liabilities ) ) Deferred revenue Operating lease liabilities ) ) Other non-current assets and liabilities Net cash provided by operating activities Cash Flows From Investing Activities Purchases of property, equipment and software ) ) Acquisitions, net of cash acquired ) Proceeds from sale of land Other investing activities Net cash used in investing activities ) ) Cash Flows From Financing Activities Proceeds from employee stock plans Shares of common stock repurchased ) Proceeds from borrowings under long-term debt arrangements Payments on long-term debt ) ) Payments for debt issuance costs ) Payments on financing component of interest rate swap ) Principal payments of finance lease liabilities ) ) Principal payments of financing obligations ) ) Net cash used in financing activities ) ) Effect of exchange rate changes on cash, cash equivalents, and restricted cash ) ) Increase (decrease) in cash, cash equivalents, and restricted cash ) Cash, cash equivalents, and restricted cash at beginning of period Cash, cash equivalents, and restricted cash at end of period 
+ - 5 - 
+
+Table of Contents 
+
+ Supplemental Cash Flow Information Cash payments for interest, net of amount capitalized Cash payments for income taxes, net of refunds Non-cash Investing and Financing Activities Acquisition of property, equipment and software by finance leases Acquisition of property, equipment and software by financing obligations Increase in property, equipment and software accrued in liabilities Non-cash purchases of property, equipment and software Debt issuance costs included in accrued liabilities Other non-cash investing and financing activities 
+ 
+ The following table provides a reconciliation of cash, cash equivalents, and restricted cash to the total of such amounts shown on the Consolidated Statements of Cash Flows. 
+ 
+ Three Months Ended March 31, (In millions) 2021 2022 Cash and cash equivalents Restricted cash included in other non-current assets Total cash, cash equivalents, and restricted cash shown in the statement of cash flows 
+ 
+ See accompanying notes to the unaudited consolidated financial statements. 
+ - 6 - 
+
+Table of Contents 
+
+ RACKSPACE TECHNOLOGY, INC. 
+ CONSOLIDATED STATEMENTS OF STOCKHOLDERS' EQUITY 
+ (Unaudited) 
+ (In millions) Common Stock Additional Paid-In Capital Accumulated Other Comprehensive Loss Accumulated Deficit Treasury Stock, at Cost Total Stockholders' Equity Shares Amount Shares Amount Balance at December 31, 2020 ) ) Issuance of common stock Exercise of stock options and release of stock awards Share-based compensation expense Net loss ) ) Other comprehensive income Balance at March 31, 2021 ) ) 
+
+(In millions) Common Stock Additional Paid-In Capital Accumulated Other Comprehensive Income Accumulated Deficit Treasury Stock, at Cost Total Stockholders' Equity Shares Amount Shares Amount Balance at December 31, 2021 ) Exercise of stock options and release of stock awards Share-based compensation expense Net loss ) ) Other comprehensive income Repurchase of common stock ) ) Balance at March 31, 2022 ) ) 
+ 
+ See accompanying notes to the unaudited consolidated financial statements. 
+ - 7 - 
+
+Table of Contents 
+
+ RACKSPACE TECHNOLOGY, INC. 
+ NOTES TO THE UNAUDITED CONSOLIDATED FINANCIAL STATEMENTS 
+
+1. 
+ 
+ of Just Analytics Pte. Ltd. ("Just Analytics"), a leading provider of cloud-based data, analytics, and artificial intelligence services based in the Asia, Pacific and Japan region. The acquisition was completed for million in cash consideration, net of cash acquired, together with future deferred payments that are considered post-combination compensation costs and will be recognized over the next three years. The acquisition of Just Analytics was not material to the unaudited consolidated financial statements. 
+
+- 8 - 
+
+Table of Contents 
+
+Impact of COVID-19 
+ 
+ The effects of COVID-19 (and any variations thereof) continue to evolve, and the full impact and duration of the virus are unknown. Currently, COVID-19 has not had a significant impact on our operations or financial performance; however, there are remaining uncertainties as a result of COVID-19, particularly the possibility of new variant strain(s) of the virus, the potential resurgence in the spread of the virus and the pace of economic recovery, which continue to impact the estimates and assumptions needed to prepare our consolidated financial statements and footnotes. 
+ 
+ Russia and Ukraine Conflict 
+ 
+ Political and economic uncertainty surrounding the Russian conflict in Ukraine could have a material adverse effect on our business. Currently, the conflict has not had a significant impact on our operations or financial performance. However, our overall performance depends in part on worldwide economic and geopolitical conditions. We are monitoring the situation and the potential for the conflict to spread to other countries which could adversely impact our customers and operations, and we may take actions that modify our business operations as may be required by federal, state or local authorities, or that we determine are in the best interests of our employees, customers, partners, suppliers and stockholders. 
+ 
+ Significant Accounting Policies and Estimates 
+ 
+ Our Annual Report includes an additional discussion of the significant accounting policies and estimates used in the preparation of our consolidated financial statements. There were no material changes to our significant accounting policies and estimates during the three months ended March 31, 2022. 
+
+- 9 - 
+
+Table of Contents 
+
+ - 10 - 
+
+Table of Contents 
+
+ 2. 
+ 
+ Current portion of contract assets Other current assets Non-current portion of contract assets Other non-current assets Current portion of deferred revenue Deferred revenue Non-current portion of deferred revenue Other non-current liabilities 
+ 
+ million and million as of December 31, 2021 and March 31, 2022, respectively. 
+ 
+ Amounts recognized in revenue for the three months ended March 31, 2021 and 2022, which were included in deferred revenue as of the beginning of each period, totaled million and million, respectively. 
+ 
+ Cost Incurred to Obtain and Fulfill a Contract 
+ 
+ As of December 31, 2021 and March 31, 2022, the balances of capitalized costs to obtain a contract were million and million, respectively, and the balances of capitalized costs to fulfill a contract were million and million, respectively. These capitalized costs are included in Other non-current assets on the Consolidated Balance Sheets. 
+ 
+ Amortization of capitalized implementation costs 
+ 
+ Remaining Performance Obligations 
+ 
+ As of March 31, 2022, the aggregate amount of transaction price allocated to remaining performance obligations was million, of which is expected to be recognized as revenue during the remainder of 2022 and the remainder thereafter. These remaining performance obligations primarily relate to our fixed-term arrangements. Our other revenue arrangements are usage-based, and as such, we recognize revenue based on the right to invoice for the services performed. 
+ - 11 - 
+
+Table of Contents 
+
+ 3. 
+ 
+ Weighted average shares outstanding: Common stock Number of shares used in per share computations Net loss per share 
+ 
+ Potential common share equivalents consist of shares issuable upon the exercise of stock options, vesting of restricted stock or purchase under the Employee Stock Purchase Plan (the "ESPP"), as well as contingent shares associated with our acquisition of Datapipe Parent, Inc. Since we were in a net loss position for both periods presented, basic net loss per share is the same as diluted net loss per share for both periods as the inclusion of all potential common shares outstanding would have been anti-dilutive. We excluded million and million potential common shares from the computation of dilutive loss per share for the three months ended March 31, 2021 and 2022, respectively. 
+
+4. 
+ Software Furniture and fixtures Buildings and leasehold improvements Land Property, equipment and software, at cost Less: Accumulated depreciation ) ) Work in process Property, equipment and software, net 
+ 
+ On January 15, 2021, we completed the sale of a parcel of undeveloped land in the United Kingdom adjacent to one of our existing data centers. The net book value of the land prior to the sale was million and we received cash proceeds of million, less brokerage and professional fees of million, resulting in net cash proceeds of million. Therefore, we recorded a gain on sale of land of million to "Gain on sale of land" in the Consolidated Statements of Comprehensive Income (Loss) for the three months ended March 31, 2021. 
+ 
+ - 12 - 
+
+Table of Contents 
+
+ 5. 
+ 
+ Just Analytics acquisition Foreign currency translation ) ) ) Balance as of March 31, 2022 
+ Gross goodwill Less: Accumulated impairment charges ) ) ) Goodwill, net as of March 31, 2022 
+
+) ) Property tax abatement ) ) Other ) ) Total definite-lived intangible assets ) ) Trade name (indefinite-lived) Total intangible assets other than goodwill ) ) 
+
+- 13 - 
+
+Table of Contents 
+
+ 6. 
+ 
+ Revolving Credit Facility August 7, 2025 Senior Secured Notes 
+ February 15, 2028 Senior Notes 
+ December 1, 2028 Less: unamortized debt issuance costs ) ) Less: unamortized debt discount ) ) Total debt Less: current portion of debt ) ) Debt, excluding current portion 
+ (1) Interest rates are as of each respective balance sheet date. 
+ 
+ Senior Facilities 
+ 
+ Our senior secured credit facilities include a first lien term loan facility (the "Term Loan Facility") and a revolving credit facility (the "Revolving Credit Facility" and, together with the Term Loan Facility, the "Senior Facilities"). 
+ 
+ On February 9, 2021, we amended and restated the credit agreement governing our Senior Facilities (the "First Lien Credit Agreement"), which included a new million senior secured first lien term loan facility due on February 15, 2028 and our existing million Revolving Credit Facility. We used the borrowings under the Term Loan Facility, together with the proceeds from the issuance of the Senior Secured Notes described below (together, the "February 2021 Refinancing Transaction"), to repay all borrowings under our prior term loan facility (the "Prior Term Loan Facility"), to pay related fees and expenses and for general corporate purposes. 
+ 
+ Borrowings under the Senior Facilities bear interest at an annual rate equal to an applicable margin plus, at our option, either (a) a LIBOR rate determined by reference to the costs of funds for Eurodollar deposits for the interest period relevant to such borrowing, adjusted for certain additional costs, subject to a floor, in the case of the Term Loan Facility, and a floor, in the case of the Revolving Credit Facility, or (b) a base rate determined by reference to the highest of (i) the federal funds rate plus , (ii) the prime rate of Citibank, N.A. and (iii) the one-month adjusted LIBOR plus . The applicable margin for the Term Loan Facility is for LIBOR loans and for base rate loans and the applicable margin for the Revolving Credit Facility is for LIBOR loans and for base rate loans. Interest is due at the end of each interest period elected, not exceeding days, for LIBOR loans and at the end of every calendar quarter for base rate loans. 
+ 
+ In addition to paying interest on the outstanding principal under the Senior Facilities, the Revolving Credit Facility also includes a commitment fee equal to per annum in respect of the unused commitments that is due quarterly. This commitment fee is subject to one step-down based on the net first lien leverage ratio. 
+ 
+ As of March 31, 2022, the interest rate on the Term Loan Facility was . We are required to make quarterly principal payments of million, which began on June 30, 2021. See Note 12, "Derivatives," for information on interest rate swap agreements we utilize to manage the interest rate risk on the Term Loan Facility. 
+ 
+ In addition to the quarterly amortization payments discussed above, the Senior Facilities require us to make certain mandatory prepayments, including using (i) a portion of annual excess cash flow, as defined in the First Lien Credit Agreement, to prepay the Term Loan Facility, (ii) net cash proceeds of certain non-ordinary assets sales or dispositions of property to prepay the Term Loan Facility and (iii) net cash proceeds of any issuance or incurrence of debt not permitted under the Senior Facilities to prepay the Term Loan Facility. We may make voluntary prepayments at any time without penalty, except in connection with a repricing event, as defined in the First Lien Credit Agreement. 
+ 
+ - 14 - 
+
+Table of Contents 
+
+ million, based on quoted market prices for identical assets that are traded in over-the-counter secondary markets that are not considered active. The fair value of the Term Loan Facility is classified as Level 2 within the fair value hierarchy. 
+ 
+ Rackspace Technology Global is the borrower under the Senior Facilities, and all obligations under the Senior Facilities are (i) guaranteed by Inception Parent, Inc., Rackspace Technology Global s immediate parent company, on a limited recourse basis and secured by the equity interests of Rackspace Technology Global held by Inception Parent, Inc. and (ii) guaranteed by Rackspace Technology Global s wholly-owned domestic restricted subsidiaries and secured by substantially all material owned assets of Rackspace Technology Global and the subsidiary guarantors, including the equity interests held by each, in each case subject to certain exceptions. The only financial covenant is with respect to the Revolving Credit Facility which limits the net first lien leverage ratio to a maximum of to 1.00; however, this covenant is only applicable and tested if the aggregate amount of outstanding borrowings under the Revolving Credit Facility and letters of credit issued thereunder (excluding million of undrawn letters of credit and cash collateralized letters of credit) is equal to or greater than of the Revolving Credit Facility commitments at the end of a fiscal quarter. Other covenants include limitations on restricted payments, indebtedness, investments, liens, asset sales and transactions with affiliates. 
+ 
+ As of March 31, 2022, we were in compliance with all covenants under the Senior Facilities. 
+ 
+ The Revolving Credit Facility matures on August 7, 2025. As of March 31, 2022, we had total commitments of million and outstanding borrowings under the Revolving Credit Facility or letters of credit issued thereunder. 
+ 
+ Senior Secured Notes due 2028 
+ 
+ On February 9, 2021, Rackspace Technology Global issued million aggregate principal amount of Senior Secured Notes due 2028 (the Senior Secured Notes ). The Senior Secured Notes will mature on February 15, 2028 and bear interest at an annual fixed rate of . Interest is payable semiannually on each February 15 and August 15, commencing on August 15, 2021. The Senior Secured Notes are not subject to registration rights. As noted above, we used the net proceeds from the issuance of the Senior Secured Notes, together with borrowings under the Term Loan Facility described above, to repay all borrowings outstanding under the Prior Term Loan Facility, to pay related fees and expenses and for general corporate purposes. 
+ 
+ Rackspace Technology Global is the issuer of the Senior Secured Notes, and obligations under the Senior Secured Notes are fully and unconditionally guaranteed, jointly and severally, by all of Rackspace Technology Global s wholly-owned domestic restricted subsidiaries (as subsidiary guarantors) that guarantee the Senior Facilities. The Senior Secured Notes and the related guarantees are secured by first-priority security interests in substantially all material owned assets of Rackspace Technology Global and the subsidiary guarantors, including the equity interest held by each, subject to certain exceptions, which assets also secure the Senior Facilities. The indenture governing the Senior Secured Notes (the " Notes Indenture") describes certain terms and conditions under which other current and future domestic subsidiaries are required to become guarantors of the Senior Secured Notes. 
+ 
+ Rackspace Technology Global may redeem the Senior Secured Notes at its option, in whole at any time or in part from time to time, at the following redemption prices: prior to February 15, 2024, at a redemption price equal to of the principal amount, plus the applicable premium described in the Notes Indenture and accrued and unpaid interest, if any, to but excluding the redemption date; from February 15, 2024 to February 14, 2025, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date; from February 15, 2025 to February 14, 2026, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date; and from February 15, 2026 and thereafter, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date. Rackspace Technology Global may also redeem prior to February 15, 2024 up to of the aggregate principal amount of the Senior Secured Notes with funds in an aggregate amount not to exceed the net cash proceeds from certain equity offerings at a redemption price equal to of the principal amount of the Senior Secured Notes to be redeemed, plus accrued and unpaid interest, if any, to, but excluding, the redemption date. Notwithstanding the foregoing, Rackspace Technology Global m ay redeem during each twelve-month period, commencing with February 9, 2021, up to of the original aggregate principal amount of the Senior Secured Notes at a redemption price of , plus accrued and unpaid interest, if any, to, but excluding, the applicable redemption date. 
+
+- 15 - 
+
+Table of Contents 
+
+ Notes Indenture contains covenants that, among other things, limit our ability to incur certain additional debt, incur certain liens securing debt, pay certain dividends or make other restricted payments, make certain investments, make certain asset sales and enter into certain transactions with affiliates. These covenants are subject to a number of exceptions, limitations, and qualifications as set forth in the Notes Indenture. Additionally, upon the occurrence of a change of control (as defined in the Notes Indenture), we will be required to make an offer to repurchase all of the outstanding Senior Secured Notes at a price in cash equal to of the aggregate principal amount, plus accrued and unpaid interest, if any, to, but not including the purchase date. 
+ 
+ As of March 31, 2022, Rackspace Technology Global was in compliance with all covenants under the Notes Indenture. 
+ 
+ The fair value of the Senior Secured Notes as of March 31, 2022 was million, based on quoted market prices for identical assets that are traded in over-the-counter secondary markets that are not considered active. The fair value of the Senior Secured Notes are classified as Level 2 within the fair value hierarchy. 
+ 
+ Senior Notes due 2028 
+ 
+ On December 1, 2020, Rackspace Technology Global issued million aggregate principal amount of Senior Notes due 2028 (the " Senior Notes"). The Senior Notes will mature on December 1, 2028 and bear interest at an annual fixed rate of . Interest is payable semiannually on each June 1 and December 1, commencing on June 1, 2021. The Senior Notes are not subject to registration rights. 
+ 
+ Rackspace Technology Global is the issuer of the Senior Notes, and obligations under the Senior Notes are guaranteed on a senior unsecured basis by all of Rackspace Technology Global s wholly-owned domestic restricted subsidiaries (as subsidiary guarantors) that guarantee the Senior Facilities. The Senior Notes are effectively junior to the indebtedness under the Senior Facilities and the Senior Secured Notes, to the extent of the collateral securing the Senior Facilities and the Senior Secured Notes. The indenture governing the Senior Notes (the " Notes Indenture") describes certain terms and conditions under which other current and future domestic subsidiaries are required to become guarantors of the Senior Notes. 
+ 
+ Rackspace Technology Global may redeem the Senior Notes at its option, in whole at any time or in part from time to time, at the following redemption prices: prior to December 1, 2023, at a redemption price equal to of the principal amount, plus the applicable premium described in the Notes Indenture and accrued and unpaid interest, if any, to but excluding the redemption date; from December 1, 2023 to November 30, 2024, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date; from December 1, 2024 to November 30, 2025, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date; and from December 1, 2025 and thereafter, at a redemption price equal to of the principal amount, plus accrued and unpaid interest, if any, to but excluding the redemption date. Rackspace Technology Global may also redeem prior to December 1, 2023 up to of the aggregate principal amount of the Senior Notes with funds in an aggregate amount not to exceed the net cash proceeds from certain equity offerings at a redemption price equal to of the principal amount of the Senior Notes to be redeemed, plus accrued and unpaid interest, if any, to, but excluding, the redemption date. 
+ 
+ The Notes Indenture contains covenants that, among other things, limit our ability to incur certain additional debt, incur certain liens securing debt, pay certain dividends or make other restricted payments, make certain investments, make certain asset sales and enter into certain transactions with affiliates. These covenants are subject to a number of exceptions, limitations, and qualifications as set forth in the Notes Indenture. Additionally, upon the occurrence of a change of control (as defined in the Notes Indenture), we will be required to make an offer to repurchase all of the outstanding Senior Notes at a price in cash equal to of the aggregate principal amount, plus accrued and unpaid interest, if any, to, but not including the purchase date. 
+ 
+ As of March 31, 2022, Rackspace Technology Global was in compliance with all covenants under the Notes Indenture. 
+ 
+ The fair value of the Senior Notes as of March 31, 2022 was million, based on quoted market prices for identical assets that are traded in over-the-counter secondary markets that are not considered active. The fair value of the Senior Notes are classified as Level 2 within the fair value hierarchy. 
+ 
+ - 16 - 
+
+Table of Contents 
+
+ million of the Prior Term Loan Facility and wrote off million in unamortized debt issuance costs and debt discount associated with the portion of the Prior Term Loan Facility that was deemed extinguished. We recognized million borrowed under the Term Loan Facility and million of associated debt issuance costs and debt discount, including amounts allocated from the Prior Term Loan Facility, both classified as a direct deduction from the carrying value of non-current debt on our Consolidated Balance Sheets. We recognized million aggregate principal amount of the Senior Secured Notes due 2028 and million of associated debt issuance costs, including amounts allocated from the Prior Term Loan Facility. The February 2021 Refinancing Transaction resulted in expense of million recorded within "Debt modification and extinguishment costs" in our Consolidated Statements of Comprehensive Income (Loss) for the three months ended March 31, 2021. The expense was comprised of the write-off of unamortized debt issuance costs and debt discount associated with the portion of the Prior Term Loan Facility that was deemed extinguished, as well as million in third party fees associated with the modification. 
+
+7. 
+
+- 17 - 
+
+Table of Contents 
+
+ 8. 
+ 
+ of our workforce. Substantially all of the employees impacted by the reduction in workforce were notified of the reduction on July 22, 2021 and had exited the company as of March 31, 2022. 
+ 
+ During the three months ended March 31, 2022, we did not incur any material exit and disposal costs under Accounting Standards Codification ("ASC") No. 420, Exit or Disposal Cost Obligations ASC 420 ). 
+
+Charges Cash payments ) ) Liability as of March 31, 2022 
+ Total cumulative costs incurred as of March 31, 2022 
+ 
+ The liability for employee related costs primarily consists of one-time termination benefits and was recorded in "Accrued compensation and benefits" in the Consolidated Balance Sheets as of March 31, 2022 . The liability for other costs represents a contract termination cost and was recorded in "Accounts payable and accrued expenses" in the Consolidated Balance Sheets as of March 31, 2022 . 
+ 
+ We do not expect to incur any additional future ASC 420 exit and disposal costs related to the July 2021 Restructuring Plan. 
+
+9. 
+ 
+ million of shares of our common stock from time to time through open-market transactions, privately negotiated transactions, accelerated share repurchases, and other transactions in accordance with applicable security laws. The program expires on September 30, 2023 and can be discontinued at any time. During the three months ended March 31, 2022, we repurchased million, or million shares, of our common stock on the open market under this program. Shares purchased pursuant to the program are recorded as treasury stock at cost in the Consolidated Balance Sheets . As of March 31, 2022, approximately million of the amount authorized by the board under the current program remained available for additional purchases. 
+ - 18 - 
+
+Table of Contents 
+
+ 10. 
+ 
+ million restricted stock units ("RSUs") under the Rackspace Technology, Inc. 2020 Equity Incentive Plan with a weighted-average grant date fair value of . The majority of the RSUs were granted as part of our annual compensation award process and vest ratably over a period, subject to continued service. 
+ 
+ In addition, during the three months ended March 31, 2022, we granted million performance stock units ("PSUs") under the Rackspace Technology, Inc. 2020 Equity Incentive Plan with a weighted-average grant date fair value of . These PSUs represent the target amount of grants, and the actual number of shares awarded upon vesting may vary depending upon the achievement of the relevant market condition which is based on Rackspace s Total Shareholder Return TSR relative to the TSR of a comparator group of IT and Cloud Services Companies. The awards are eligible to vest in equal annual installments over based on the attainment of the market condition and the employee s continued service through the end of the applicable measurement period and were valued using a Monte Carlo simulation. 
+ 
+ Selling, general and administrative expenses Pre-tax share-based compensation expense Less: Income tax benefit ) ) Total share-based compensation expense, net of tax 
+ 
+ As of March 31, 2022, there was million of total unrecognized compensation cost related to stock options, RSUs, PSUs, and the ESPP, which will be recognized using the service period or over our best estimate of the period over which the performance condition will be met, as applicable. 
+
+11. 
+ 
+ - 19 - 
+
+Table of Contents 
+
+ 12. 
+
+On January 9, 2020, we designated certain of our swaps as cash flow hedges. On the designation date, the cash flow hedges were in a million liability position. 
+ 
+ During the year ended December 31, 2021, we completed a series of transactions to modify our interest rate swap positions as follows: (i) All the interest rate swaps outstanding as of December 31, 2020, with the exception of the agreement that matured on February 3, 2021, were de-designated as cash flow hedges on January 31, 2021, (ii) on February 12, 2021, we entered into a million receive-fixed interest rate swap which was designed to offset the terms of the remaining December 2016 swaps, and (iii) on February 12, 2021, we terminated all December 2018 swaps and entered into a billion pay-fixed interest rate swap, effectively blending the liability position of our existing interest rate swap agreements into the new swap and extending the term of our hedged position to February 2026. 
+ 
+ The amount remaining in Accumulated other comprehensive income (loss)" for the de-designated December 2016 and December 2018 swaps at the de-designation date was app roximately million, and will be amortized as an increase to "Interest expense" over the effective period of the original swap agreements. 
+ 
+ The new receive-fixed interest rate swap qualifies as a hybrid instrument in accordance with ASC No. 815, Derivatives and Hedging , consisting of a loan and an embedded derivative for which the fair value option has been elected. This million swap will remain undesignated to economically offset the now undesignated December 2016 swaps. This new swap and the December 2016 swaps matured on February 3, 2022. Cash settlements related to this receive-fixed interest rate swap will offset and are classified as operating activities in the Consolidated Statements of Cash Flows. 
+ 
+ The new pay-fixed interest rate swap also qualifies as a hybrid instrument in accordance with ASC No. 815, Derivatives and Hedging , consisting of a loan and an embedded at-market derivative that was designated as a cash flow hedge. The loan is accounted for at amortized cost over the life of the swap while the embedded at-market derivative is accounted for at fair value. This new billion swap is indexed to three-month LIBOR and will be net settled on a quarterly basis with the counterparty for the difference between the fixed rate of and the variable rate based upon three-month LIBOR (subject to a floor of as applied to the notional amount of the swap. In connection with the transactions discussed above, no cash was exchanged between us and the counterparty. The liability of the terminated interest rate swaps as well as the inception value of the receive-fixed interest rate swap was blended into the new pay-fixed interest rate swap. The cash flows related to the portion treated as debt will be classified as financing activities in the Consolidated Statements of Cash Flows while the portion treated as an at-market derivative will be classified as operating activities. 
+ 
+ As of December 31, 2021 and March 31, 2022, the cash flow hedge was highly effective. 
+ - 20 - 
+
+Table of Contents 
+
+ Active Matured February 3, 2022 February 3, 2017 Active Matured February 3, 2022 Entered into December 2018: February 3, 2019 Terminated Terminated November 3, 2023 February 3, 2020 Terminated Terminated November 3, 2023 February 3, 2021 Terminated Terminated November 3, 2023 February 3, 2022 Terminated Terminated November 3, 2023 Entered into February 2021: February 3, 2021 ) ) Active Matured February 3, 2022 February 9, 2021 Active Active February 9, 2026 Total 
+ 
+ Our interest rate swap agreements, excluding the portion treated as debt, are recognized at fair value in the Consolidated Balance Sheets and are valued using pricing models that rely on market observable inputs such as yield curve data, which are classified as Level 2 inputs within the fair value hierarchy. 
+ 
+ Fair Values of Derivatives on the Consolidated Balance Sheets 
+ 
+ Interest rate swaps Other current liabilities Total Derivatives designated as hedging instruments Location Interest rate swaps Other current assets Interest rate swaps Other non-current assets Interest rate swaps Other current liabilities (2) 
+ Interest rate swaps Other non-current liabilities (3) 
+ Total 
+ (1) The entire balance as of December 31, 2021 is comprised of the receive-fixed interest rate swap for which the fair value option has been elected. 
+ (2) The balance as of December 31, 2021 and March 31, 2022 includes million and million, respectively, related to the financing component of the pay-fixed interest rate swap. 
+ (3) The entire balance is comprised of the financing component of the pay-fixed interest rate swap. 
+ 
+ - 21 - 
+
+Table of Contents 
+
+ ) ) Liabilities Interest rate swaps ) ) 
+ 
+ Effect of Derivatives on the Consolidated Statements of Comprehensive Income (Loss) ) Foreign currency contracts (1) 
+ Other expense, net ) Derivatives designated as hedging instruments Location Interest rate swaps Interest expense ) ) 
+ (1) Relates to foreign currency forward contracts settled on November 30, 2021. As of December 31, 2021 and March 31, 2022, we do not have any outstanding foreign currency hedging contracts. 
+ 
+ Interest expense was million and million for the three months ended March 31, 2021 and 2022, respectively. As of March 31, 2022, the amount of cash flow hedge losses included within "Accumulated other comprehensive income (loss)" that is expected to be reclassified as an increase to "Interest expense" over the next 12 months is approximately million. See Note 13, "Accumulated Other Comprehensive Income (Loss)," for information regarding changes in fair value of our derivatives designated as hedging instruments. 
+ 
+ Credit-risk-related Contingent Features 
+ 
+ We have agreements with interest rate swap counterparties that contain a provision whereby if we default on any of our material indebtedness, then we could also be declared in default of our interest rate swap agreements. As of March 31, 2022, our outstanding interest rate swap agreement was in a net asset position. 
+ 
+ - 22 - 
+
+Table of Contents 
+
+ 13. 
+ 
+ ) ) Foreign currency translation adjustments, net of tax expense of 
+ Unrealized gain on derivative contracts, net of tax expense of 
+ Amount reclassified from Accumulated comprehensive income (loss) into earnings, net of tax benefit of (1) 
+ Balance at March 31, 2021 ) ) 
+ (1) Includes interest expense recognized of million and amortization of off-market swap value and accumulated loss at hedge de-designation of million for the three months ended March 31, 2021. 
+
+(In millions) Accumulated Foreign Currency Translation Adjustments Accumulated Gain (Loss) on Derivative Contracts Accumulated Other Comprehensive Income Balance at December 31, 2021 ) Foreign currency translation adjustments, net of tax benefit of 
+ ) ) Unrealized gain on derivative contracts, net of tax expense of 
+ Amount reclassified from Accumulated comprehensive income (loss) into earnings, net of tax benefit of (1) 
+ Balance at March 31, 2022 
+ (1) Includes interest expense recognized of million and amortization of off-market swap value and accumulated loss at hedge de-designation of million for the three months ended March 31, 2022. 
+
+14. 
+ 
+ million, of which million, or , is due to ABRY affiliates. Investment funds affiliated with ABRY are also co-investors in Rackspace Technology. 
+ 
+ Apollo Global Securities, LLC, an affiliate of Apollo, received million in connection with their role as an initial purchaser of the Senior Secured Notes issued on February 9, 2021 and million in arranger fees in connection with the entry into the Term Loan Facility on February 9, 2021. 
+ 
+ On February 2, 2021, we issued shares of common stock to DPH 123, LLC, an ABRY affiliate, for no additional consideration pursuant to the Agreement and Plan of Merger, dated as of September 6, 2017, in connection with our November 15, 2017 acquisition of Datapipe Parent, Inc. 
+ 
+ - 23 - 
+
+Table of Contents 
+
+ 15. 
+ 
+ operating segments, which correspond directly to our reportable segments: Multicloud Services, Apps Cross Platform, and OpenStack Public Cloud. Our segments are based upon a number of factors, including, the basis for our budgets and forecasts, organizational and management structure and the financial information regularly used by our Chief Operating Decision Maker to make key decisions and to assess performance. We assess financial performance of our segments on the basis of revenue and segment gross profit. For the calculation of segment gross profit, we allocate certain costs, such as data center operating costs, customer support costs, license expense, and depreciation, to our segments generally based on segment revenue. 
+ 
+ Apps Cross Platform OpenStack Public Cloud Total consolidated revenue Segment gross profit: Multicloud Services Apps Cross Platform OpenStack Public Cloud Total consolidated segment gross profit Less: Share-based compensation expense ) ) Other compensation expense (1) 
+ ) ) Purchase accounting impact on expense (2) 
+ ) ) Restructuring and transformation expenses (3) 
+ ) ) Selling, general and administrative expenses ) ) Gain on sale of land Interest expense ) ) Loss on investments, net ) ) Debt modification and extinguishment costs ) Other expense, net ) ) Total consolidated loss before income taxes ) ) 
+ 
+ (1) Adjustments for retention bonuses, mainly in connection with restructuring and transformation projects, and the related payroll tax, and payroll taxes associated with the exercise of stock options and vesting of restricted stock. 
+ (2) Adjustment for the impact of purchase accounting from the Rackspace Acquisition on expenses. 
+
+- 24 - 
+
+Table of Contents 
+
+ ITEM 2 - MANAGEMENT S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION 
+ AND RESULTS OF OPERATIONS 
+ 
+ The following Management s Discussion and Analysis of Financial Condition and Results of Operations MD A is intended to help readers understand our results of operations, financial condition and cash flows and should be read in conjunction with the consolidated financial statements and the related notes included elsewhere in this Quarterly Report on Form 10-Q (this "Quarterly Report") and with the audited consolidated financial statements and the related notes included in our Annual Report. References to Rackspace Technology, we, our company, the company, us, or our refer to Rackspace Technology, Inc. and its consolidated subsidiaries. 
+ 
+ The following discussion contains forward-looking statements that are subject to risks and uncertainties. Actual results may differ materially from those contained in any forward-looking statements. See Special Note Regarding Forward-Looking Statements contained elsewhere in this Quarterly Report. 
+ 
+ - 25 - 
+
+Table of Contents 
+
+ Overview 
+ 
+ We are a leading end-to-end multicloud technology services company. We design, build and operate our customers cloud environments across all major technology platforms, irrespective of technology stack or deployment model. We partner with our customers at every stage of their cloud journey, enabling them to modernize applications, build new products and adopt innovative technologies. 
+ 
+ We operate our business and report our results through three reportable segments: (1) Multicloud Services, (2) Apps Cross Platform and (3) OpenStack Public Cloud. Our Multicloud Services segment includes our multicloud services offerings, as well as professional services related to designing and building multicloud solutions and cloud-native applications. Our Apps Cross Platform segment includes managed applications, managed security and data services, as well as professional services related to designing and implementing application, security and data services. In early 2017, we determined that our OpenStack Public Cloud offering was not core to our go-forward operations and we ceased to incentivize our sales team to promote and sell the product by the end of that year. We continue to serve our existing OpenStack Public Cloud customer base while we focus our growth strategy and investments on our Multicloud Services and Apps Cross Platform offerings. See Item 1 of Part I, Financial Statements - Note 15, "Segment Reporting," for additional information about our segments. We refer to certain supplementary Core financial measures, which reflect the results or otherwise pertain to the performance of our Multicloud Services and Apps Cross Platform segments, in the aggregate. Our Core financial measures exclude the results and performance of our OpenStack Public Cloud segment. 
+ 
+ On July 21, 2021, we committed to an internal restructuring plan (the "July 2021 Restructuring Plan"), to drive a change in the type and location of certain positions that was expected to result in the termination of approximately 10 of our workforce. We recorded total charges of 3.2 million for the three months ended March 31, 2022 related to this restructuring plan which are not accounted for as exit and disposal costs under ASC 420, consisting primarily of one-time offshore build out costs. We expect to incur additional expenses of approximately 3 million throughout the remainder of 2022. We expect to realize approximately 95 to 100 million in gross annual savings compared to expense levels prior to the commencement of the plan. 
+ 
+ Company Evaluating Strategic Alternatives 
+ 
+ On May 10, 2022, we announced that following a recently completed in-depth strategic review and evaluation of various strategic options for our businesses, and also based on inbound interest for one of our product lines, we had concluded that a sum of the parts valuation of Rackspace Technology could be greater than our current enterprise value. This is in part driven by the attractive growth profile of Public Cloud. Accordingly, we are evaluating strategic alternatives and other options. We intend to provide further information as appropriate in light of developments. There can be no assurance that this evaluation will lead to any particular outcome or a change in our business as currently conducted. 
+ 
+ Impact of COVID-19 
+ 
+ The effects of COVID-19 and its variants continue to evolve, and the full impact and duration of the virus are unknown. Managing COVID-19 continues to severely impact healthcare systems and businesses worldwide. The effects of COVID-19 and its variants and the response to the virus have negatively impacted overall economic conditions. To date, COVID-19 and its variants have not adversely affected our results of operations or financial condition in any material respect. However, there are remaining uncertainties as a result of COVID-19, particularly the possibility of new variant strain(s) of the virus, the potential resurgence in the spread of the virus and the pace of economic recovery. The full extent to which COVID-19 and its variants may impact our financial condition or results of operations over the medium to long term, therefore, remains uncertain. Due to our recurring revenue business model, the effect of COVID-19 and its variants may not be fully reflected in our results of operations until future periods, if at all. We will continue to actively monitor the situation and may take further actions that alter our business operations as may be required by federal, state or local authorities, or that we determine are in the best interests of our employees, customers, partners, suppliers and stockholders. 
+ 
+ - 26 - 
+
+Table of Contents 
+
+ Russia and Ukraine Conflict 
+ 
+ Political and economic uncertainty surrounding the Russian conflict in Ukraine could have a material adverse effect on our business. Currently, the conflict has not had a significant impact on our operations or financial performance. However, our overall performance depends in part on worldwide economic and geopolitical conditions. We are monitoring the situation and the potential for the conflict to spread to other countries which could adversely impact our customers and operations, and we may take actions that modify our business operations as may be required by federal, state or local authorities, or that we determine are in the best interests of our employees, customers, partners, suppliers and stockholders. 
+
+Key Factors Affecting Our Performance 
+ 
+ We believe our combination of proprietary technology, automation capabilities and technical expertise creates a value proposition for our customers that is hard to replicate for both competitors and in-house IT departments. Our continued success depends to a significant extent on our ability to meet the challenges presented by our highly competitive and dynamic market, including the following key factors: 
+ 
+ Differentiating Our Service Offerings in a Competitive Market Environment 
+ 
+ Our success depends to a significant extent on our ability to differentiate, expand and upgrade our service offerings in line with developing customer needs, while deepening our relationships with leading public cloud service providers and establishing new relationships, including with sales partners. We are a certified premier consulting and managed services partner to some of the largest cloud computing platforms, including Amazon Web Services ("AWS"), Microsoft Azure, Google Cloud, Oracle, SAP and VMware. We believe we are unique in our ability to serve customers across major technology stacks and deployment options, all while delivering a Fanatical Customer Experience. Our existing and prospective customers are also under increasing pressure to move from on-premise or self-managed IT to the cloud to compete effectively in a digital economy and maximize the value of their cloud investments, which we believe presents an opportunity for professional services projects as well as new recurring business. 
+ 
+ Customer Relationships and Retention 
+ 
+ Our success greatly depends on our ability to retain and develop opportunities with our existing customers and to attract new customers. We operate in a growing but competitive and evolving market environment, requiring innovation to differentiate us from our competitors. We believe that our integrated cloud service portfolio and our differentiated customer experience and technology are keys to retaining and growing revenue from existing customers as well as acquiring new customers. For example, we believe that Rackspace Fabric provides customers a unified experience across their entire cloud and security footprint, and that our Rackspace Elastic Engineering model helps customers embrace a cloud native approach with on-demand access to a dedicated team of highly skilled cloud architects and engineers. These offerings differentiate us from legacy IT service providers that operate under long-term fixed and project-based fee structures often tethered to their existing technologies with less automation. 
+ 
+ Business Mix Shift 
+ 
+ The mix of revenue within our Multicloud Services segment has shifted in recent years, from mature offerings such as managed hosting and colocation to managed public cloud services. Since the mature offerings are hosted on our own infrastructure, these offerings carry a higher gross margin, but also a higher burden on the company for operating expenses and capital expenditures. Conversely, as managed public cloud services are hosted on third-party infrastructure, these services carry a lower gross margin, but also a correspondingly lower operating expense and capital expenditure burdens. As a result, despite the difference in gross margins between the mature offerings and the growth offerings, the operating margins for the different classes of offerings are relatively similar. 
+ 
+ - 27 - 
+
+Table of Contents 
+
+ Shift in Capital Intensity 
+ 
+ In recent years, the mix of our consolidated revenues has shifted from high capital intensity service offerings to low capital intensity service offerings and we expect this mix shift to continue. Historically, we primarily offered managed hosting and OpenStack Public Cloud services to our customers, which required us to deploy servers and equipment to ensure adequate capacity for new customers and, in certain cases, on behalf of customers at the start or during the performance of a contract, resulting in a high level of anticipatory and success-based capital expenditures. Today, the vast majority of our revenue is derived from service offerings, such as managed public cloud services, application services and professional services, which have significantly lower success-based capital requirements because they allow us to leverage our partners infrastructure or technology to make our capital expenditures more efficient. As a result, we have recently experienced and expect to continue to experience changes in our capital expenditures requirements. 
+ 
+ Our capital expenditures equaled 8 and 4 of our revenue for the three months ended March 31, 2021 and 2022, respectively. While there is some variability in capital expenditures from quarter to quarter due to timing of purchases, we expect to maintain current capex intensity levels over the longer term. 
+ 
+ Human Capital 
+ 
+ Our ability to be successful and to execute on our strategies depends on our ability to hire and retain qualified employees. Like others in our industry, we are realizing higher than historical levels of voluntary attrition. As a result, we are accelerating our best shoring efforts and expanding the geographic reach of our recruiting pool. The company continues to enhance and develop programs to attract, retain and develop top talent. 
+
+Key Components of Statement of Operations 
+ 
+ Revenue 
+ 
+ A substantial amount of our revenue, particularly within our Multicloud Services segment, is generated pursuant to contracts that typically have a fixed term (typically from 12 to 36 months). Our customers generally have the right to cancel their contracts by providing us with written notice prior to the end of the fixed term, though most of our contracts provide for termination fees in the event of cancellation prior to the end of their term, typically amounting to the outstanding value of the contract. These contracts include a monthly recurring fee, which is determined based on the computing resources utilized and provided to the customer, the complexity of the underlying infrastructure and the level of support we provide. Our public cloud services within the Multicloud Services segment and most of our Apps Cross Platform and OpenStack Public Cloud services generate usage-based revenue invoiced on a monthly basis and can be canceled at any time without penalty. We also generate revenue from usage-based fees and fees from professional services earned from customers using our hosting and other services. We typically recognize revenue on a daily basis, as services are provided, in an amount that reflects the consideration to which we expect to be entitled in exchange for our services. Our usage-based arrangements generally include a variable consideration component, consisting of monthly utility fees, with a defined price and undefined quantity. Our customer contracts also typically contain service level guarantees, including with respect to network uptime requirements, that provide discounts when we fail to meet specific obligations and, with respect to certain products, we may offer volume discounts based on usage. As these variable consideration components consist of a single distinct daily service provided on a single performance obligation, we account for all of them as services are provided and earned. 
+ 
+ Cost of revenue 
+ 
+ Cost of revenue consists primarily of usage charges for third-party infrastructure and personnel costs (including salaries, bonuses, benefits and share-based compensation) for engineers, developers and other employees involved in the delivery of services to our customers. Cost of revenue also includes depreciation of servers, software and other systems infrastructure, data center rent and other infrastructure maintenance and support costs, including software license costs and utilities. Cost of revenue is driven mainly by demand for our services, our service mix and the cost of labor in a given geography. 
+ - 28 - 
+
+Table of Contents 
+
+ Selling, general and administrative expenses (SG A) 
+ 
+ Selling, general and administrative expenses consist primarily of personnel costs (including salaries, bonuses, commissions, benefits and share-based compensation) for our sales force, executive team and corporate administrative and support employees, including our human resources, finance, accounting and legal functions. SG A also includes research and development costs, repair and maintenance of corporate infrastructure, facilities rent, third-party advisory fees (including audit, legal and management consulting costs), marketing and advertising costs and insurance, as well as the amortization of related intangible assets and certain depreciation of fixed assets. 
+ 
+ SG A also includes transaction costs related to acquisitions and financings along with costs related to integration and business transformation initiatives which may impact the comparability of SG A between periods . Employee related costs and other costs incurred, as discussed in Item 1 of Part I, Financial Statements - Note 8, " July 2021 Restructuring Plan, " are also included within SG A. 
+ 
+ Income taxes 
+ 
+ Our income tax benefit (provision) and deferred tax assets and liabilities reflect management s best assessment of estimated current and future taxes to be paid. We are under certain domestic and foreign tax audits. Due to the complexity involved with certain tax matters, there is the possibility that the various taxing authorities may disagree with certain tax positions filed on our income tax returns. We believe we have made adequate provision for all uncertain tax positions. See Item 1 of Part I, Financial Statements - Note 11, "Taxes." 
+ 
+ - 29 - 
+
+Table of Contents 
+
+ Results of Operations 
+ 
+ We discuss our historical results of operations, and the key components of those results, below. Past financial results are not necessarily indicative of future results. 
+ 
+ Three Months Ended March 31, 2021 Compared to Three Months Ended March 31, 2022 
+ 
+ The following table sets forth our results of operations for the specified periods, as well as changes between periods and as a percentage of revenue for those same periods (totals in table may not foot due to rounding): 
+ 
+ Three Months Ended March 31, Year-Over-Year Comparison 2021 2022 (In millions, except Amount Revenue Amount Revenue Amount Change Revenue 725.9 100.0 775.5 100.0 49.6 6.8 Cost of revenue (490.6) (67.6) (549.5) (70.9) (58.9) 12.0 Gross profit 235.3 32.4 226.0 29.1 (9.3) (4.0) Selling, general and administrative expenses (231.0) (31.8) (205.1) (26.4) 25.9 (11.2) Gain on sale of land 19.9 2.7 (19.9) (100.0) Income from operations 24.2 3.3 20.9 2.7 (3.3) (13.6) Other income (expense): Interest expense (52.6) (7.2) (50.1) (6.5) 2.5 (4.8) Loss on investments, net (3.7) (0.5) (0.1) (0.0) 3.6 (97.3) Debt modification and extinguishment costs (37.0) (5.1) 37.0 (100.0) Other expense, net (1.8) (0.3) (3.6) (0.5) (1.8) 100.0 Total other income (expense) (95.1) (13.1) (53.8) (6.9) 41.3 (43.4) Loss before income taxes (70.9) (9.8) (32.9) (4.2) 38.0 (53.6) Benefit (provision) for income taxes 6.9 0.9 (5.6) (0.7) (12.5) NM Net loss (64.0) (8.8) (38.5) (5.0) 25.5 (39.8) 
+ NM = not meaningful. 
+ 
+ Revenue 
+ 
+ Revenue increased 50 million, or 6.8 , to 776 million in the three months ended March 31, 2022 from 726 million in the three months ended March 31, 2021. Revenue was positively impacted by new customer acquisition and growing customer spend in our Multicloud Services segment, as discussed below. 
+ 
+ After removing the impact of foreign currency fluctuations, on a constant currency basis, revenue increased 7.3 year-over-year. The following table presents revenue growth by segment: 
+ Three Months Ended March 31, Change (In millions, except 2021 2022 Actual Constant Currency (1) 
+ Multicloud Services 579.6 640.1 10.4 11.0 Apps Cross Platform 97.3 94.8 (2.6) (2.4) Core Revenue 676.9 734.9 8.6 9.0 OpenStack Public Cloud 49.0 40.6 (17.0) (16.6) Total 725.9 775.5 6.8 7.3 
+ (1) Refer to " Non-GAAP Financial Measures " in this section for further explanation and reconciliation. 
+ 
+ - 30 - 
+
+Table of Contents 
+
+ Multicloud Services revenue in the three months ended March 31, 2022 increased 10 on an actual basis, and 11 on a constant currency basis, from the three months ended March 31, 2021. Underlying growth was driven by both the acquisition of new customers and increased spend by existing customers, partially offset by cancellations by existing customers. Offerings in this segment with the strongest growth include managed public cloud services on AWS, Microsoft Azure and Google Cloud, and Rackspace Services for VMware Cloud. 
+ 
+ Apps Cross Platform revenue in the three months ended March 31, 2022 decreased 3 on an actual basis, and 2 on a constant currency basis, from the three months ended March 31, 2021, due to the discontinuation of a non-core line of business in 2021. The impact of that decrease was partially offset by growth in our productivity and collaboration applications offerings. 
+ 
+ OpenStack Public Cloud revenue in the three months ended March 31, 2022 decreased 17 on an actual and constant currency basis from the three months ended March 31, 2021 due to customer churn. 
+ 
+ Cost of Revenue 
+ 
+ Cost of revenue increased 59 million, or 12 , to 550 million in the three months ended March 31, 2022 from 491 million in the three months ended March 31, 2021, primarily due to an increase in usage charges for third-party infrastructure associated with growth in these offer ings. The increase in third-party infrastructure expense was partially offset by a decline in personnel costs primarily due to cost savings as a result of shifting roles to lower-cost locations as part of our continued focus on business optimization initiatives, including the July 2021 Restructuring Plan. We also had higher severance expense in the prior period. In addition, there were year-over-year data center expense reductions as a result of initiatives to lower our cost structure, which included the consolidation of data center facilities. 
+ 
+ As a percentage of revenue, cost of revenue increased 330 basis points in the three months ended March 31, 2022 to 70.9 from 67.6 in the three months ended March 31, 2021, primarily driven by an 850 basis point increase in usage charges for third-party infrastructure, partially offset by a decrease related to personnel costs and data center expense. 
+ 
+ Gross Profit and Non-GAAP Gross Profit 
+ 
+ Our consolidated gross profit was 226 million in the three months ended March 31, 2022, a decrease of 9 million from 235 million in the three months ended March 31, 2021. Our Non-GAAP Gross Profit was 236 million in the three months ended March 31, 2022, a decrease o f 14 million from 250 million in the three months ended March 31, 2021. Non-GAAP Gross Profit is a non-GAAP financial measure. See Non-GAAP Financial Measures below for more information. Our consolidated gross margin was 29.1 in the three months ended March 31, 2022, a decrease of 330 basis points from 32.4 in the three months ended March 31, 2021. 
+ 
+ - 31 - 
+
+Table of Contents 
+
+ The table below presents a reconciliation of total consolidated gross profit to Non-GAAP Gross Profit, which represents the total of our individual segment gross profit measures. 
+ 
+ Three Months Ended March 31, (In millions) 2021 2022 Total consolidated gross profit 235.3 226.0 Share-based compensation expense 4.9 2.8 Other compensation expense (1) 
+ 1.3 0.8 Purchase accounting impact on expense (2) 
+ 1.2 0.7 Restructuring and transformation expenses (3) 
+ 7.2 5.3 Non-GAAP Gross Profit 249.9 235.6 
+ (1) Adjustments for retention bonuses, mainly in connection with restructuring and transformation projects, and the related payroll tax, and payroll taxes associated with the exercise of stock options and vesting of restricted stock. (2) Adjustment for the impact of purchase accounting from the Rackspace Acquisition on expenses. 
+ (3) Adjustment for the impact of business transformation and optimization activities, as well as associated severance, facility closure costs and lease termination expenses. This amount also includes certain costs associated with the July 2021 Restructuring Plan which are not accounted for as exit and disposal costs under ASC 420, including one-time offshore build out costs. 
+
+Our segment gross profit and gross margin for the periods indicated, and the change in gross profit between periods is shown in the table below: 
+ 
+ Three Months Ended March 31, Year-Over-Year Comparison (In millions, except 2021 2022 Segment gross profit: Amount of Segment Revenue Amount of Segment Revenue Amount Change Multicloud Services 196.4 33.9 188.2 29.4 (8.2) (4.2) Apps Cross Platform 34.9 35.9 34.5 36.4 (0.4) (1.1) OpenStack Public Cloud 18.6 38.0 12.9 31.8 (5.7) (30.6) Non-GAAP Gross Profit 249.9 235.6 (14.3) (5.7) 
+ 
+ Multicloud Services gross profit decreased 4 in the three months ended March 31, 2022 from the three months ended March 31, 2021. Segment gross profit as a percentage of segment revenue decreased by 450 basis points, reflecting an 18 increase in segment cost of revenue and a 10 increase in segment revenue. The increase i n costs was mainly driven by higher third-party infrastructure costs due to the increase in revenue in our growth offerings resulting in a larger proportion of these services within this segment, partially offset by lower personnel and data center expense. 
+ 
+ Apps Cross Platform gross profit and segment gross profit as a percentage of revenue was relatively flat year-over-year. The decrease in segment revenue was offset by a reduction in segment cost of rev enue. 
+ 
+ OpenStack Public Cloud gross profit decreased 31 in the three months ended March 31, 2022 from the three months ended March 31, 2021 due to customer churn. Segment gross profit as a percentage of segment revenue decreased by 620 basis points, reflecting a 17 decrease in segment revenue, partially offset by a 9 decrease in segment cost of revenue. 
+ 
+ The aggregate amount of costs reflected in consolidated gross profit but excluded from Non-GAAP Gross Profit was 9.6 million in the three months ended March 31, 2022, a decrease of 5.0 million from 14.6 million in the three months ended March 31, 2021, reflecting lower share-based and other compensation expense, restructuring and transformation expenses, and purchase accounting adjustments. 
+ 
+ For more information about our segment gross profit, see Item 1 of Part I, Financial Statements - Note 15, "Segment Reporting." 
+ 
+ - 32 - 
+
+Table of Contents 
+
+ Selling, General and Administrative Expenses 
+ 
+ Selling, general and administrative expenses decreased 26 million, or 11 , to 205 million in the three months ended March 31, 2022 from 231 million in the three months ended March 31, 2021, due to a decline in personnel costs from cost savings as a result of shifting roles to lower-cost locations as part of our continued focus on business optimization initiatives, including the July 2021 Restructuring Plan. There were also reductions in costs related to other business optimization and integration initiatives compared to the prior period, as well as lower amortization expense related to certain intangible assets reaching the end of their useful life. 
+ 
+ As a percentage of revenue, selling, general and administrative expenses decreased 540 basis points, to 26.4 in the three months ended March 31, 2022 from 31.8 in the three months ended March 31, 2021, for the reasons discussed above. 
+ 
+ Gain on Sale of Land 
+ 
+ In January 2021, we recorded a 20 million gain related to the sale of a parcel of undeveloped land in the United Kingdom adjacent to one of our existing data centers, as further discussed in Item 1 of Part I, Financial Statements - Note 4, "Property, Equipment and Software, net." 
+ 
+ Interest Expense 
+ 
+ Interest expense decreased 3 million to 50 million in the three months ended March 31, 2022 from 53 million in the three months ended March 31, 2021, primarily driven by a reduction in total debt outstanding and lower interest rates as a result of the February 2021 Refinancing Transaction. 
+ 
+ Debt Modification and Extinguishment Costs 
+ 
+ We recorded 37 million of debt modification and extinguishment costs in the three months ended March 31, 2021 related to the February 2021 Refinancing Transaction, as further discussed in Item 1 of Part I, Financial Statements - Note 6, "Debt." 
+ 
+ Benefit (Provision) for Income Taxes 
+ 
+ Income tax increased to a 6 million expense in the three months ended March 31, 2022 from a 7 million benefit in the three months ended March 31, 2021. Our effective tax rate decreased from 9.7 in the three months ended March 31, 2021 to (17.2) in the three months ended March 31, 2022. The decrease in the effective tax rate year-over-year and the difference between the effective tax rate for the three months ended March 31, 2022 and the statutory rate are primarily due to the geographic distribution of profits, application of the GILTI provisions, tax effects from share-based compensation and executive compensation that is nondeductible under IRC Section 162(m). 
+ - 33 - 
+
+Table of Contents 
+
+ Non-GAAP Financial Measures 
+ 
+ We track several non-GAAP financial measures to monitor and manage our underlying financial performance. The following discussion includes the presentation of constant currency revenue, Non-GAAP Gross Profit, Non-GAAP Net Income (Loss), Non-GAAP Operating Profit, Adjusted EBITDA and Non-GAAP Earnings Per Share EPS ), which are non-GAAP financial measures that exclude the impact of certain costs, losses and gains that are required to be included in our profit and loss measures under GAAP. Although we believe these measures are useful to investors and analysts for the same reasons they are useful to management, as discussed below, these measures are not a substitute for, or superior to, U.S. GAAP financial measures or disclosures. Other companies may calculate similarly-titled non-GAAP measures differently, limiting their usefulness as comparative measures. We have reconciled each of these non-GAAP measures to the applicable most comparable GAAP measure throughout this MD A. 
+ 
+ Constant Currency Revenue 
+ 
+ We use constant currency revenue as an additional metric for understanding and assessing our growth excluding the effect of foreign currency rate fluctuations on our international business operations. Constant currency information compares results between periods as if exchange rates had remained constant period over period and is calculated by translating the non-U.S. dollar income statement balances for the most current period to U.S. dollars using the average exchange rate from the comparative period rather than the actual exchange rates in effect during the respective period. We also believe this is an important metric to help investors evaluate our performance in comparison to prior periods. 
+ 
+ The following table presents, by segment, actual and constant currency revenue and constant currency revenue growth rates, for and between the periods indicated: 
+ 
+ Three Months Ended March 31, 2021 Three Months Ended March 31, 2022 Change (In millions, except Revenue Revenue Foreign Currency Translation (a) 
+ Revenue in Constant Currency Actual Constant Currency Multicloud Services 579.6 640.1 3.0 643.1 10.4 11.0 Apps Cross Platform 97.3 94.8 0.2 95.0 (2.6) (2.4) OpenStack Public Cloud 49.0 40.6 0.2 40.8 (17.0) (16.6) Total 725.9 775.5 3.4 778.9 6.8 7.3 
+ (a) The effect of foreign currency is calculated by translating current period results using the average exchange rate from the prior comparative period. 
+ 
+ Non-GAAP Gross Profit 
+ 
+ We present Non-GAAP Gross Profit in this MD A, which represents the total of our individual segment gross profit measures, because we believe the measure is useful in analyzing trends in our underlying, recurring gross margins. We define Non-GAAP Gross Profit as our consolidated gross profit, adjusted to exclude the impact of share-based compensation expense and other non-recurring or unusual compensation items, purchase accounting-related effects, and certain business transformation-related costs. For a reconciliation of total consolidated gross profit to Non-GAAP Gross Profit, see G ross Profit and Non-GAAP Gross Profit in the year-over-year comparison under "Results of Operations" above. 
+ 
+ - 34 - 
+
+Table of Contents 
+
+ Non-GAAP Net Income (Loss), Non-GAAP Operating Profit and Adjusted EBITDA 
+ 
+ We present Non-GAAP Net Income (Loss), Non-GAAP Operating Profit and Adjusted EBITDA because they are a basis upon which management assesses our performance and we believe they are useful to evaluating our financial performance. We believe that excluding items from net income that may not be indicative of, or are unrelated to, our core operating results, and that may vary in frequency or magnitude, enhances the comparability of our results and provides a better baseline for analyzing trends in our business. 
+ 
+ The Rackspace Acquisition was structured as a leveraged buyout of Rackspace Technology Global, our predecessor, and resulted in several accounting and capital structure impacts. For example, the revaluation of our assets and liabilities resulted in a significant increase in our amortizable intangible assets and goodwill, the incurrence of a significant amount of debt to partially finance the Rackspace Acquisition resulted in interest payments that reflect our high leverage and cost of debt capital, and the conversion of Rackspace Technology Global s unvested equity compensation into a cash-settled bonus plan and obliga tion to pay management fees to our equityholders resulted in new cash commitments. In addition, the change in ownership and management resulting from the Rackspace Acquisition led to a strategic realignment in our operations that had a significant impact on our financial results. Following the Rackspace Acquisition, we acquired several businesses, sold businesses and investments that we deemed to be non-core and launched multiple integration and business transformation initiatives intended to improve the efficiency of people and operations and identify recurring cost savings and new revenue growth opportunities. We believe that these transactions and activities resulted in costs, which have historically been substantial, and that may not be indicative of, or are not related to, our core operating results, including interest related to the incurrence of additional debt to finance acquisitions and third party legal, advisory and consulting fees and severance, retention bonus and other internal costs that we believe would not have been incurred in the absence of these transactions and activities and also may not be indicative of, or related to, our core operating results. 
+ 
+ We define Non-GAAP Net Income (Loss) as net income (loss) adjusted to exclude the impact of non-cash charges for share-based compensation, special bonuses and other compensation expense, transaction-related costs and adjustments, restructuring and transformation charges, the amortization of acquired intangible assets and certain other non-operating, non-recurring or non-core gains and losses, as well as the tax effects of these non-GAAP adjustments. 
+ 
+ We define Non-GAAP Operating Profit as income (loss) from operations adjusted to exclude the impact of non-cash charges for share-based compensation, special bonuses and other compensation expense, transaction-related costs and adjustments, restructuring and transformation charges, the amortization of acquired intangible assets and certain other non-operating, non-recurring or non-core gains and losses. 
+ 
+ We define Adjusted EBITDA as net income (loss) adjusted to exclude the impact of non-cash charges for share-based compensation, special bonuses and other compensation expense, transaction-related costs and adjustments, restructuring and transformation charges, certain other non-operating, non-recurring or non-core gains and losses, interest expense, income taxes, and depreciation and amortization. 
+ 
+ Non-GAAP Operating Profit and Adjusted EBITDA are management s principal metrics for measuring our underlying financial performance. Non-GAAP Operating Profit and Adjusted EBITDA, along with other quantitative and qualitative information, are also the principal financial measures used by management and our board of directors in determining performance-based compensation for our management and key employees. 
+ 
+ These non-GAAP measures are not intended to imply that we would have generated higher income or avoided net losses if the Rackspace Acquisition and the subsequent transactions and initiatives had not occurred. In the future we may incur expenses or charges such as those added back to calculate Non-GAAP Net Income (Loss), Non-GAAP Operating Profit or Adjusted EBITDA. Our presentation of Non-GAAP Net Income (Loss), Non-GAAP Operating Profit and Adjusted EBITDA should not be construed as an inference that our future results will be unaffected by these items. Other companies, including our peer companies, may calculate similarly-titled measures in a different manner from us, and therefore, our non-GAAP measures may not be comparable to similarly-titled measures of other companies. Investors are cautioned against using these measures to the exclusion of our results in accordance with GAAP. 
+ 
+ The following tables present a reconciliation of Non-GAAP Net Income, Non-GAAP Operating Profit and Adjusted EBITDA to the most directly comparable GAAP financial measures: 
+ 
+ - 35 - 
+
+Table of Contents 
+
+ Net loss reconciliation to Non-GAAP Net Income 
+ Three Months Ended March 31, (In millions) 2021 2022 Net loss (64.0) (38.5) Share-based compensation expense 17.2 17.0 Special bonuses and other compensation expense (a) 
+ 4.0 3.4 Transaction-related adjustments, net (b) 
+ 8.4 5.3 Restructuring and transformation expenses (c) 
+ 38.6 23.3 Gain on sale of land (19.9) Net loss on divestiture and investments (d) 
+ 3.7 0.1 Debt modification and extinguishment costs (e) 
+ 37.0 Other expense, net (f) 
+ 1.8 3.6 Amortization of intangible assets (g) 
+ 46.4 42.2 Tax effect of non-GAAP adjustments (h) 
+ (24.1) (10.5) Non-GAAP Net Income 49.1 45.9 
+ 
+ Income from operations reconciliation to Non-GAAP Operating Profit 
+ Three Months Ended March 31, (In millions) 2021 2022 Income from operations 24.2 20.9 Share-based compensation expense 17.2 17.0 Special bonuses and other compensation expense (a) 
+ 4.0 3.4 Transaction-related adjustments, net (b) 
+ 8.4 5.3 Restructuring and transformation expenses (c) 
+ 38.6 23.3 Gain on sale of land (19.9) Amortization of intangible assets (g) 
+ 46.4 42.2 Non-GAAP Operating Profit 118.9 112.1 
+ 
+ Net loss reconciliation to Adjusted EBITDA 
+ Three Months Ended March 31, (In millions) 2021 2022 Net loss (64.0) (38.5) Share-based compensation expense 17.2 17.0 Special bonuses and other compensation expense (a) 
+ 4.0 3.4 Transaction-related adjustments, net (b) 
+ 8.4 5.3 Restructuring and transformation expenses (c) 
+ 38.6 23.3 Gain on sale of land (19.9) Net loss on divestiture and investments (d) 
+ 3.7 0.1 Debt modification and extinguishment costs (e) 
+ 37.0 Other expense, net (f) 
+ 1.8 3.6 Interest expense 52.6 50.1 Provision (benefit) for income taxes (6.9) 5.6 Depreciation and amortization (i) 
+ 107.7 101.4 Adjusted EBITDA 180.2 171.3 
+ - 36 - 
+
+Table of Contents 
+
+ (a) Includes expense related to retention bonuses, mainly relating to restructuring and integration projects, and the related payroll tax, senior executive signing bonuses and relocation costs, and payroll taxes associated with the exercise of stock options and vesting of restricted stock. 
+ (b) Includes legal, professional, accounting and other advisory fees related to acquisitions, certain one-time costs related to being a first year public company, integration costs of acquired businesses, purchase accounting adjustments (including deferred revenue fair value discount), payroll costs for employees that dedicate significant time to supporting these projects and exploratory acquisition and divestiture costs and expenses related to financing activities. 
+ (c) Includes consulting and advisory fees related to business transformation and optimization activities, payroll costs for employees that dedicate significant time to these projects, as well as associated severance, facility closure costs, and lease termination expenses. This amount also includes total charges of 3.2 million for the three months ended March 31, 2022 related to the July 2021 Restructuring Plan which are not accounted for as exit and disposal costs under ASC 420, consisting primarily of one-time offshore build out costs. 
+ (d) Includes gains and losses on investment and from dispositions. 
+ (e) Includes expenses related the February 2021 Refinancing Transaction. 
+ (f) Primarily consists of foreign currency gains and losses. 
+ (g) All of our intangible assets are attributable to acquisitions, including the Rackspace Acquisition in 2016. 
+ (h) We utilize an estimated structural long-term non-GAAP tax rate in order to provide consistency across reporting periods, removing the effect of non-recurring tax adjustments, which include but are not limited to tax rate changes, U.S. tax reform, share-based compensation, audit conclusions and changes to valuation allowances. When computing this long-term rate for the 2021 and 2022 interim periods, we based it on an average of the 2020 and estimated 2021 tax rates and 2021 and estimated 2022 tax rates, respectively, recomputed to remove the tax effect of non-GAAP pre-tax adjustments and non-recurring tax adjustments, resulting in a structural non-GAAP tax rate of 26 for both periods. The non-GAAP tax rate could be subject to change for a variety of reasons, including the rapidly evolving global tax environment, significant changes in our geographic earnings mix including due to acquisition activity, or other changes to our strategy or business operations. We will re-evaluate our long-term non-GAAP tax rate as appropriate. We believe that making these adjustments facilitates a better evaluation of our current operating performance and comparisons to prior periods. 
+ (i) Excludes accelerated depreciation expense related to facility closures. 
+ - 37 - 
+
+Table of Contents 
+
+ Non-GAAP Earnings Per Share (EPS) 
+ 
+ We define Non-GAAP EPS as Non-GAAP Net Income divided by our GAAP weighted average number of shares outstanding for the period on a diluted basis and further adjusted for the weighted average number of shares associated with securities which are anti-dilutive to GAAP earnings per share but dilutive to Non-GAAP EPS. Management uses Non-GAAP EPS to evaluate the performance of our business on a comparable basis from period to period, including by adjusting for the impact of the issuance of shares that would be dilutive to Non-GAAP EPS. The following table reconciles Non-GAAP EPS to our GAAP net loss per share on a diluted basis: 
+ 
+ Three Months Ended March 31, (In millions, except per share amounts) 2021 2022 Net loss attributable to common stockholders (64.0) (38.5) Non-GAAP Net Income 49.1 45.9 Weighted average number of shares - Diluted 204.6 211.4 Effect of dilutive securities (a) 
+ 6.5 1.0 Non-GAAP weighted average number of shares - Diluted 211.1 212.4 Net loss per share - Diluted (0.31) (0.18) Per share impacts of adjustments to net loss (b) 
+ 0.55 0.40 Per share impacts of shares dilutive after adjustments to net loss (a) 
+ (0.01) 0.00 Non-GAAP EPS 0.23 0.22 
+ (a) Reflects impact of awards that would have been anti-dilutive to net loss per share, and therefore not included in the calculation, but would be dilutive to Non-GAAP EPS and are therefore included in the share count for purposes of this non-GAAP measure. Potential common share equivalents consist of shares issuable upon the exercise of stock options, vesting of restricted stock units (including performance-based restricted stock units) or purchases under the Employee Stock Purchase Plan (the "ESPP"), as well as contingent shares associated with our acquisition of Datapipe Parent, Inc. Certain of our potential common share equivalents are contingent on Apollo achieving pre-established performance targets based on a multiple of their invested capital ("MOI C") , which are included in the denominator for the entire period if such shares would be issuable as of the end of the reporting period assuming the end of the reporting period was the end of the contingency period. 
+ (b) Reflects the aggregate adjustments made to reconcile Non-GAAP Net Income to our net loss, as noted in the above table, divided by the GAAP diluted number of shares outstanding for the relevant period. 
+ 
+ - 38 - 
+
+Table of Contents 
+
+ Liquidity and Capital Resources 
+ 
+ Overview 
+ 
+ We primarily finance our operations and capital expenditures with internally-generated cash from operations and hardware leases, and if necessary, borrowings under the Revolving Credit Facility. As of March 31, 2022, the Revolving Credit Facility provided for up to 375 million of borrowings, none of which was drawn as of March 31, 2022. Our primary uses of cash are working capital requirements, debt service requirements and capital expenditures. Based on our current level of operations and available cash, we believe our sources will provide sufficient liquidity over at least the next twelve months. We cannot provide assurance, however, that our business will generate sufficient cash flows from operations or that future borrowings will be available to us under the Revolving Credit Facility or from other sources in an amount sufficient to enable us to pay our indebtedness or to fund our other liquidity needs. Our ability to do so depends on prevailing economic conditions and other factors, many of which are beyond our control. In addition, upon the occurrence of certain events, such as a change of control, we could be required to repay or refinance our indebtedness. We cannot assure that we will be able to refinance any of our indebtedness, including the Senior Facilities, the 5.375 Senior Notes and the 3.50 Senior Secured Notes, on commercially reasonable terms or at all. Any future acquisitions, joint ventures or other similar transactions will likely require additional capital, and there can be no assurance that any such capital will be available to us on acceptable terms or at all. 
+ 
+ From time to time, depending upon market and other conditions, as well as upon our cash balances and liquidity, we, our subsidiaries or our affiliates may acquire (and have acquired) our outstanding debt securities or our other indebtedness through open market purchases, privately negotiated transactions, tender offers, redemption or otherwise, upon such terms and at such prices as we, our subsidiaries or our affiliates may determine (or as may be provided for in the indenture governing the 5.375 Senior Notes (the "5.375 Notes Indenture") or the indenture governing the 3.50 Senior Secured Notes (the "3.50 Notes Indenture" and, together with the 5.375 Notes Indenture, the "Indentures"), if applicable), for cash or other consideration. 
+ 
+ On February 2, 2021, we issued 2,665,935 shares of common stock to DPH 123, LLC, an ABRY affiliate, for no additional consideration pursuant to the Agreement and Plan of Merger, dated as of September 6, 2017, (the "Datapipe Merger Agreement"), in connection with our November 15, 2017 acquisition of Datapipe Parent, Inc. We will be required to issue additional shares of our common stock to DPH 123, LLC based on the MOIC exceeding certain thresholds as defined in the Datapipe Merger Agreement. If the MOIC exceeds 3.0x, which is indicated by a volume weighted average trading price ("VWAP") of our common stock over 30 consecutive trading days of more than 25.00, we will be required to issue an additional 2,665,935 shares. 
+ 
+ On March 3, 2022, our board of directors authorized a program to repurchase up to 75 million of shares of our common stock from time to time through open-market transactions, privately negotiated transactions, accelerated share repurchases, and other transactions in accordance with applicable security laws. During the three months ended March 31, 2022, we repurchased 4 million, or 0.4 million shares, of our common stock on the open market under this program. As of March 31, 2022, approximately 71 million of the amount authorized by the board under the current program remained available for additional purchases. 
+ 
+ At March 31, 2022, we held 269 million in cash and cash equivalents (not including 3 million in restricted cash, which is included in "Other non-current assets"), of which 115 million was held by foreign entities. 
+ 
+ We have entered into installment payment arrangements with certain equipment and software vendors, along with sale-leaseback arrangements for equipment and certain property leases that are considered financing obligations. We had 103 million outstanding with respect to these arrangements as of March 31, 2022. We may choose to utilize these various sources of funding in future periods. 
+ 
+ We also lease certain equipment and real estate under operating and finance lease agreements. We had 562 million outstanding with respect to operating and finance lease agreements as of March 31, 2022. We may choose to utilize such leasing arrangements in future periods. 
+ 
+ As of March 31, 2022, we had 3,377 million aggregate principal amount outstanding under our Term Loan Facility, 5.375 Senior Notes, and 3.50 Senior Secured Notes, with 375 million of borrowing capacity available under the Revolving Credit Facility. Our liquidity requirements are significant, primarily due to debt service requirements. 
+ 
+ - 39 - 
+
+Table of Contents 
+
+ Debt 
+ 
+ Senior Facilitie s 
+ 
+ On February 9, 2021, we amended and restated the credit agreement governing our senior secured credit facilities (the "First Lien Credit Agreement"), which included a new seven-year 2,300 million senior secured first lien term loan facility (the "Term Loan Facility") and the Revolving Credit Facility (together, the "Senior Facilities"). We used the borrowings under the Term Loan Facility, together with the proceeds from the issuance of the 3.50 Senior Secured Notes described below (together, the "February 2021 Refinancing Transaction"), to repay all borrowings under the prior term loan facility (the "Prior Term Loan Facility"), to pay related fees and expenses and for general corporate purposes. The Term Loan Facility will mature on February 15, 2028 and the Revolving Credit Facility will mature on August 7, 2025. We may request one or more incremental term loan facilities, one or more incremental revolving credit facilities and/or increase the commitments under the Revolving Credit Facility in an amount equal to the greater of 860 million and 1.0x Pro Forma Adjusted EBITDA (as defined in the amended First Lien Credit Agreement), plus additional amounts, subject to compliance with applicable leverage ratios and certain terms and conditions. 
+ 
+ Interest on the Term Loan Facility is due at the end of each interest period elected, not exceeding 90 days, for LIBOR loans and at the end of every calendar quarter for base rate loans. As of March 31, 2022, the interest rate on the Term Loan Facility was 3.50 . We are required to make quarterly amortization payments of 5.8 million, which began on June 30, 2021. The Revolving Credit Facility includes a commitment fee equal to 0.50 per annum in respect of the unused commitments that is due quarterly. This fee is subject to one step-down based on the net first lien leverage ratio. The Senior Facilities require us to make certain mandatory prepayments under certain conditions defined in the credit agreement. 
+ 
+ Rackspace Technology Global, our wholly-owned subsidiary, is the borrower under the Senior Facilities, and all obligations under the Senior Facilities are (i) guaranteed by Inception Parent, Rackspace Technology Global s immediate parent company, on a limited recourse basis and secured by the equity interests of Rackspace Technology Global held by Inception Parent and (ii) guaranteed by Rackspace Technology Global s wholly-owned domestic restricted subsidiaries and secured by substantially all material owned assets of Rackspace Technology Global and the subsidiary guarantors, including the equity interests held by each, in each case subject to certain exceptions. 
+ 
+ As of March 31, 2022, 2,277 million aggregate principal amount of the Term Loan Facility remained outstanding. See Item 1 of Part I, Financial Statements - Note 6, "Debt," for more information regarding our Senior Facilities and the February 2021 Refinancing Transaction. 
+ 
+ We have entered into interest rate swap agreements to manage the interest rate risk associated with interest payments on the Term Loan Facility that result from fluctuations in the LIBOR rate. See Item 1 of Part I, Financial Statements - Note 12, "Derivatives," for more information on the interest rate swap agreements. 
+ 
+ 3.50 Senior Secured Notes due 2028 
+ 
+ On February 9, 2021, Rackspace Technology Global issued 550 million aggregate principal amount of 3.50 Senior Secured Notes. The 3.50 Senior Secured Notes will mature on February 15, 2028 and bear interest at an annual fixed rate of 3.50 . Interest is payable semiannually on each February 15 and August 15, commencing on August 15, 2021. We may redeem some or all of the 3.50 Senior Secured Notes at our option prior to February 15, 2024 subject to certain limitations and conditions outlined in the 3.50 Notes Indenture. 
+ 
+ The 3.50 Senior Secured Notes are secured by first-priority security interests in substantially all material owned assets of Rackspace Technology Global and the subsidiary guarantors, including the equity interest held by each, subject to certain exceptions, which assets also secure the Senior Facilities. 
+ 
+ As of March 31, 2022, 550 million aggregate principal amount of the 3.50 Senior Secured Notes remained outstanding. 
+ 
+ - 40 - 
+
+Table of Contents 
+
+ 5.375 Senior Notes due 2028 
+ 
+ Rackspace Technology Global issued 550 million aggregate principal amount of the 5.375 Senior Notes on December 1, 2020. The 5.375 Senior Notes will mature on December 1, 2028 and bear interest at a fixed rate of 5.375 per year, payable semi-annually on each June 1 and December 1, commencing on June 1, 2021. The 5.375 Senior Notes are guaranteed on a senior unsecured basis by all of Rackspace Technology Global s wholly-owned domestic restricted subsidiaries that guarantee the Senior Facilities. 
+ 
+ As of March 31, 2022, 550 million aggregate principal amount of the 5.375 Senior Notes remained outstanding. 
+ 
+ Debt covenants 
+ 
+ Our Term Loan Facility is not subject to a financial maintenance covenant. The Revolving Credit Facility includes a financial maintenance covenant that limits the borrower's net first lien leverage ratio to a maximum of 5.00 to 1.00. The net first lien leverage ratio is calculated as the ratio of (x) the total amount of the borrower s first lien debt for borrowed money (which is currently identical to the total amount outstanding under the Senior Facilities), less the borrower s unrestricted cash and cash equivalents, to (y) consolidated EBITDA (as defined under the First Lien Credit Agreement governing the Senior Facilities). However, this financial maintenance covenant will only be applicable and tested if the aggregate amount of outstanding borrowings under the Revolving Credit Facility and letters of credit issued thereunder (excluding 25 million of undrawn letters of credit and cash collateralized letters of credit) as of the last day of a fiscal quarter is equal to or greater than 35 of the Revolving Credit Facility commitments as of the last day of such fiscal quarter. Additional covenants in the Senior Facilities limit our subsidiaries' ability to, among other things, incur certain additional debt and liens, pay certain dividends or make other restricted payments, make certain investments, make certain asset sales and enter into certain transactions with affiliates. 
+ 
+ The Indentures contain covenants that, among other things, limit our subsidiaries' ability to incur certain additional debt, incur certain liens securing debt, pay certain dividends or make other restricted payments, make certain investments, make certain asset sales and enter into certain transactions with affiliates. These covenants are subject to a number of exceptions, limitations, and qualifications as set forth in the Indentures. Additionally, upon the occurrence of a change of control (as defined in the Indentures), we will be required to make an offer to repurchase all of the outstanding 5.375 Senior Notes and 3.50 Senior Secured Notes, respectively, at a price in cash equal to 101.000 of the aggregate principal amount, plus accrued and unpaid interest, if any, to, but not including the purchase date. 
+ 
+ Our consolidated EBITDA, as defined under our debt instruments, is calculated in the same manner as our Adjusted EBITDA, presented elsewhere in this report, except that our debt instruments allow us to adjust for additional items, including certain start-up costs, and to give pro forma effect to acquisitions, including resulting synergies, and internal cost savings initiatives. In addition, under the Indentures, the calculation of consolidated EBITDA does not take into account substantially any changes in GAAP subsequent to the date of issuance, whereas under the Senior Facilities the calculation of consolidated EBITDA takes into account the impact of certain changes in GAAP subsequent to the original closing date other than with respect to capital leases. 
+ 
+ As of March 31, 2022, we were in compliance with all covenants under the Senior Facilities and the Indentures. 
+ 
+ Capital Expenditures 
+ 
+ The following table sets forth a summary of our capital expenditures for the periods indicated: 
+ Three Months Ended March 31, (In millions) 2021 2022 Customer gear 35.3 16.7 Data center build outs 2.0 1.0 Office build outs 0.4 Capitalized software and other projects 21.2 13.2 Total capital expenditures 58.9 30.9 
+ 
+ - 41 - 
+
+Table of Contents 
+
+ Capital expenditures were 31 million in the three months ended March 31, 2022, compared to 59 million in the three months ended March 31, 2021, a decrease of 28 million. The decrease in capitalized customer gear is due to the continued mix shift of our revenues from high capital intensity service offerings to low capital intensity service offerings. The decrease in capitalized software and other projects is driven by the shift of internal software development work to lower cost geographies. 
+ 
+ Cash Flows 
+ 
+ The following table sets forth a summary of certain cash flow information for the periods indicated: 
+ Three Months Ended March 31, (In millions) 2021 2022 Cash provided by operating activities 103.2 64.5 Cash used in investing activities (4.3) (25.9) Cash used in financing activities (4.5) (40.8) 
+ 
+ Cash Provided by Operating Activities 
+ 
+ Net cash provided by operating activities results primarily from cash received from customers, offset by cash payments made for employee and consultant compensation (less amounts capitalized related to internal-use software that are reflected as cash used in investing activities), data center costs, license costs, third-party infrastructure costs, marketing programs, interest, taxes, and other general corporate expenditures. 
+ 
+ Net cash provided by operating activities decreased 39 million, or 38 , in the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This decrease was primarily driven by a 128 million increase in operating expense payments, largely for third-party infrastructure costs. These operating cash flow decreases were partially offset by a 48 million increase in cash collections, primarily reflecting higher revenue levels and an increased focus on collection efforts with customers, and to a lesser extent, timing of collections, and a 33 million decrease in employee-related payments mainly due to a shift in headcount to our offshore service centers. 
+ 
+ Cash Used in Investing Activities 
+ 
+ Net cash used in investing activities primarily consists of capital expenditures to meet the demands of our customer base and our strategic initiatives. The largest outlays of cash are for purchases of customer gear, data center and office build outs, and capitalized payroll costs related to internal-use software development. 
+ 
+ Net cash used in investing activities increased 22 million, or 502 , in the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This increase was mainly due to net proceeds of 31 million from the January 2021 sale of a parcel of undeveloped land in the United Kingdom adjacent to one of our existing data centers. There was also an 8 million cash payment in connection with the acquisition of Just Analytics during the three months ended March 31, 2022 . These drivers were partially offset by an 18 million reduction in cash purchases of property, equipment, and software year-over-year. 
+ 
+ Cash Used in Financing Activities 
+ 
+ Financing activities generally include cash activity related to debt and other long-term financing arrangements (for example, finance lease obligations and financing obligations), including proceeds from and repayments of borrowings, and cash activity related to the issuance and repurchase of equity. 
+ 
+ Net cash used in financing activities increased 36 million, or 807 , in the three months ended March 31, 2022 compared to the three months ended March 31, 2021. The change was primarily driven by a 21 million reduction in proceeds from employee stock plans year-over-year. The remaining variance includes a 5 million increase in finance lease principal payments, 4 million in common stock share repurchases as part of the program authorized in March 2022, and 4 million in payments on the financing component of our interest rate swap during the three months ended March 31, 2022 . 
+ 
+ - 42 - 
+
+Table of Contents 
+
+ Critical Accounting Policies and Estimates 
+ 
+ Our critical accounting policies and estimates have not changed from those described in our Annual Report under "Management's Discussion and Analysis of Financial Condition and Results of Operations - Critical Accounting Policies and Estimates." For a description of accounting pronouncements recently adopted and issued, see Item 1 of Part I, Financial Statements - Note 1, "Company Overview, Basis of Presentation, and Summary of Significant Accounting Policies." 
+ 
+ - 43 - 
+
+Table of Contents 
+
+ ITEM 3 QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK 
+ 
+ Interest Rates 
+ 
+ We are exposed to interest rate risk associated with fluctuations in interest rates on our floating-rate debt under our Senior Facilities, which includes our 375 million Revolving Credit Facility and 2,277 million outstanding under the Term Loan Facility. As of March 31, 2022, there were no out standing borrowings under the Revolving Credit Facility and therefore our only variable-rate debt outstanding was the 2,277 million outstanding under the Term Loan Facility. As of March 31, 2022, assuming the Revolving Credit Facility was fully drawn, each 0.125 change in assumed blended interest rates would res ult in a 3 million cha nge in annual interest expense on indebtedness under the Senior Facilities. 
+ 
+ Our Term Loan Facility bears interest at an annual rate equal to an applicable margin plus three-month LIBOR, subject to a 0.75 floor. We have entered into interest rate swap agreements indexed to three-month LIBOR in order to manage our risk from fluctuations in three-month LIBOR above the 0.75 floor. During the three months ended March 31, 2022, three of these swap agreements matured. The fixed rate for the remaining swap agreement is presented in the table below. As of March 31, 2022, the interest rate on the Term Loan Facility was 3.50 , equal to an applicable margin of 2.75 plus the 0.75 three-month LIBOR floor. 
+ 
+ The key terms of the swap outstanding as of March 31, 2022 are presented below: 
+ 
+ Transaction Date Effective Date Notional Amount (in millions) Fixed Rate Paid Maturity Date February 2021 February 9, 2021 1,350.0 2.3820 February 9, 2026 
+ 
+ See Item 1 of Part I, Financial Statements - Note 12, "Derivatives," for more information on interest rate swaps. 
+ 
+ Foreign Currencies 
+ 
+ We are subject to foreign currency translation risk due to the translation of the results of our subsidiaries from their respective functional currencies to the U.S. dollar, our functional currency. As a result, we discuss our revenue on a constant currency as well as actual basis, highlighting our sensitivity to changes in foreign exchange rates. See Constant Currency Revenue . While the majority of our customers are invoiced, and the majority of our expenses are paid, by us or our subsidiaries in their respective functional currencies, we also have exposure to foreign currency transaction gains and losses as the result of certain receivables due from our foreign subsidiaries. As such, the results of operations and cash flows of our foreign subsidiaries are subject to fluctuations in foreign currency exchange rates. In the three months ended March 31, 2022, we recognized foreign currency transaction losses of 4 million wit hin Other expense, net in our Consolidated Statements of Comprehensive Income (Loss). As we grow our international operations, our exposure to foreign currency translation and transaction risk could become more significant. 
+ 
+ We have in the past and may in the future enter into foreign currency hedging instruments to limit our exposure to foreign currency risk. 
+ 
+ Power Prices 
+ 
+ We are a large consumer of power. In the three months ended March 31, 2022, we expensed a pproximately 12 million for utility companies to power our data centers, representing approximately 2 of our revenue. Power costs vary by geography, the source of power generation and seasonal fluctuations and are subject to certain proposed legislation that may increase our exposure to increased power costs. We have fixed price power contracts for data centers in the Dallas-Fort Worth, San Jose, Somerset, New Jersey and London areas that allow us to procure power either on a fixed price or on a variable price basis. 
+ 
+ - 44 - 
+
+Table of Contents 
+
+ ITEM 4 CONTROLS AND PROCEDURES 
+ 
+ Evaluation of Disclosure Controls and Procedures 
+ 
+ Under the supervision and with the participation of our senior management, including our Chief Executive Officer and Chief Financial Officer, we conducted an evaluation of the effectiveness of the design and operation of our disclosure controls and procedures, as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934 (the Exchange Act ), as amended, as of the end of the period covered by this Quarterly Report (the Evaluation Date ). Based on this evaluation, our Chief Executive Officer and Chief Financial Officer concluded as of the Evaluation Date that our disclosure controls and procedures were effective such that the information relating to the company, including our consolidated subsidiaries, required to be disclosed in our SEC reports (i) is recorded, processed, summarized and reported within the time periods specified in SEC rules and forms, and (ii) is accumulated and communicated to our management, including our Chief Executive Officer and Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosure. 
+ 
+ Changes in Internal Control 
+ 
+ There were no changes in our internal controls over financial reporting during our most recent fiscal quarter reporting period identified in connection with management s evaluation that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 
+ 
+ Inherent Limitations of Internal Controls 
+ 
+ Our management, including our Chief Executive Officer and Chief Financial Officer, does not expect that our disclosure controls and procedures or our internal controls will prevent all error and fraud. A control system, no matter how well conceived and operated, can provide only reasonable, not absolute, assurance that the objectives of the control system are met. Because of the inherent limitations in all control systems, no evaluation of controls can provide absolute assurance that all control issues and instances of fraud, if any, within the company have been detected. These inherent limitations include the realities that judgments in decision-making can be faulty and that breakdowns can occur because of a simple error or mistake. Additionally, controls can be circumvented by the individual acts of some persons, by collusion of two or more people, or by management override of the control. The design of any system of controls is also based in part upon certain assumptions about the likelihood of future events, and there can be no assurance that any design will succeed in achieving its stated goals under all potential future conditions. Over time, controls may become inadequate because of changes in conditions, or the degree of compliance with the policies or procedures may deteriorate. Because of the inherent limitations in a cost-effective control system, misstatements due to error or fraud may occur and not be detected. 
+ - 45 - 
+
+Table of Contents 
+
+ PART II OTHER INFORMATION 
+
+ITEM 1 LEGAL PROCEEDINGS 
+ 
+ We have contingencies resulting from various litigation, claims and commitments. We record accruals for loss contingencies when losses are considered probable and can be reasonably estimated. The amount that will ultimately be paid related to these matters may differ from the recorded accruals, and the timing of such payments is uncertain. 
+ 
+ From time to time we may be subject to various legal proceedings arising in the ordinary course of business. In addition, from time to time, third parties may bring intellectual property claims against us asserting that certain of our offerings, services and technologies infringe, misappropriate or otherwise violate the intellectual property or proprietary rights of others. 
+ 
+ We are not party to any litigation, the outcome of which, if determined adversely to us, would individually or in the aggregate be reasonably expected to have a material and adverse effect on our business, financial position or results of operations. 
+
+ITEM 1A RISK FACTORS 
+ 
+ We have disclosed under the heading Risk Factors in our Annual Report the risk factors which materially affect our business, financial condition or results of operations. There have been no material changes from the risk factors previously disclosed. You should carefully consider the risk factors set forth in our Annual Report and the other information set forth elsewhere in this Quarterly Report on Form 10-Q. You should be aware that these risk factors and other information may not describe every risk facing our company. Additional risks and uncertainties not currently known to us or that we currently deem to be immaterial also may materially adversely affect our business, financial condition and/or operating results. 
+
+ITEM 2 UNREGISTERED SALES OF EQUITY SECURITIES AND USE OF PROCEEDS 
+ 
+ Purchases of Equity Securities by the Issuer and Affiliated Purchasers 
+ 
+ The table below presents information regarding purchases of our common stock during the three months ended March 31, 2022: 
+
+Period Total Number of Shares Purchased Average Price Paid Per Share Total Number of Shares Purchased as Part of Publicly Announced Program Approximate Dollar Value of Shares that May Yet Be Purchased Under the Program (1) 
+ March 1, 2022 - March 31, 2022 373,036 10.91 373,036 70,932,006 Total 373,036 10.91 373,036 
+ 
+ (1) On March 3, 2022, our board of directors authorized a program to repurchase up to 75.0 million of shares of our common stock. The authorization was effective immediately, expires on September 30, 2023 and can be discontinued at any time. Under the program, shares may be repurchased from time to time through open-market transactions (including pre-set trading plans), privately negotiated transactions, accelerated share repurchases, and other transactions in accordance with applicable security laws. 
+
+ITEM 3 DEFAULTS UPON SENIOR SECURITIES 
+ 
+ None. 
+
+ITEM 4 MINE SAFETY DISCLOSURES 
+ 
+ Not Applicable. 
+
+ITEM 5 OTHER INFORMATION 
+ 
+ None. 
+ 
+ - 46 - 
+
+Table of Contents 
+
+ ITEM 6 EXHIBITS 
+ 
+ Exhibit Number Exhibit Description 10.1 
+ Fourth Amendment to Employment Agreement, between Rackspace US, Inc. and Subroto Mukerji, effective as of April 1 5 , 2022 
+ 10.2 
+ Form of Performance Stock Unit Agreement between Rackspace Technology, Inc. and certain of its executive officers under the 2020 Equity Incentive Plan 
+ 31.1 Certification of the Chief Executive Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 31.2 Certification of the Chief Financial Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 32.1 Certification of the Chief Executive Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 32.2 Certification of the Chief Financial Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 101.INS Inline XBRL Instance Document (the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document) 101.SCH Inline XBRL Taxonomy Extension Schema Document 101.CAL Inline XBRL Taxonomy Extension Calculation Linkbase Document 101.DEF Inline XBRL Taxonomy Extension Definition Linkbase Document 101.LAB Inline XBRL Taxonomy Extension Label Linkbase Document 101.PRE Inline XBRL Taxonomy Extension Presentation Linkbase Document 104 Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101) 
+ Filed herewith. 
+ Furnished herewith. 
+ Indicates management contract or compensatory plan. 
+ - 47 - 
+
+Table of Contents 
+
+ SIGNATURES 
+ 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized. 
+ 
+ RACKSPACE TECHNOLOGY, INC. Date: May 10, 2022 By: /s/ Amar Maletira Amar Maletira President and Chief Financial Officer (Principal Financial Officer) 
+ - 48 -
