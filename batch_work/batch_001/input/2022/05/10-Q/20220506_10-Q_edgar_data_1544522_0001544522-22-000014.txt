@@ -1,0 +1,555 @@
+0001544522-22-000014.txt : 20220506
+
+10-Q
+ 1
+ frsh-20220331.htm
+ 10-Q
+
+frsh-20220331 
+
+UNITED STATES 
+ SECURITIES AND EXCHANGE COMMISSION 
+ Washington, D.C. 20549 
+ 
+ FORM 
+ 
+ (Mark One) 
+ 
+ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ 
+ For the quarterly period ended 
+ OR 
+ 
+ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+ 
+ For the transition period from ________ to ________ 
+ Commission file number 
+ 
+ (Exact name of registrant as specified in its charter) 
+ 
+ , 
+ 
+ (State or other jurisdiction of incorporation or organization) 
+ , 
+ (I.R.S. Employer Identification No.) 
+ 
+ (Address of Principal executive offices) 
+ ) 
+ Registrant's telephone number, including area code 
+ Not Applicable 
+ (Former name, former address and former fiscal year, if changed since last report) 
+ 
+ Securities registered pursuant to Section 12(b) of the Act: 
+ Title of each class Trading Symbol(s) Name of each exchange on which registered 
+ 
+ Indicate by check mark whether the registrant: (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports); and (2) has been subject to such filing requirements for the past 90 days. No 
+ Indicate by check mark whether the registrant has submitted electronically and posted on its corporate web site, if any, every Interactive Data File required to be submitted and posted pursuant to Rule 405 of Regulation S-T 232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit and post such files). No 
+ Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, or a smaller reporting company. See the definitions of large accelerated filer, accelerated filer and smaller reporting company in Rule 12b-2 of the Exchange Act. (Check one): 
+
+Large accelerated filer 
+ Accelerated filer 
+
+Smaller reporting company 
+ 
+ Emerging growth company 
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. 
+ Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act). Yes No 
+ As of April 30, 2022, the number of shares of registrant s Class A common stock outstanding was and the number of shares of the registrant s Class B common stock outstanding was . 
+
+FRESHWORKS INC. 
+ TABLE OF CONTENTS 
+ Page SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS 
+ 2 
+ PART I. FINANCIAL INFORMATION 
+ ITEM 1. Financial Statements (unaudited) 
+ 4 
+ Condensed Consolidated Balance Sheets as of March 31, 2022 and December 31 , 2021 
+ 4 
+ Condensed Consolidated Statements of Operations for the Three Months Ended March 31, 2022 and 2021 
+ 6 
+ Condensed Consolidated Statements of Comprehensive Loss for the Three Months Ended March 31, 2022 and 2021 
+ 7 
+ Condensed Consolidated Statements of Redeemable Convertible Preferred Stock and Stockholders Equity (Deficit) for the Three Months Ended March 31, 2022 and 2021 
+ 8 
+ Condensed Consolidated Statements of Cash Flows for the Three Months Ended March 31, 2022 and 2021 
+ 9 
+ Notes to Condensed Consolidated Financial Statements 
+ 10 
+ ITEM 2. Management s Discussion and Analysis of Financial Condition and Results of Operations 
+ 25 
+ ITEM 3. Quantitative and Qualitative Disclosures about Market Risk 
+ 35 
+ ITEM 4. Controls and Procedures 
+ 36 
+ PART II. OTHER INFORMATION 
+ ITEM 1. Legal Proceedings 
+ 37 
+ ITEM 1A. Risk Factors 
+ 37 
+ ITEM 2. Unregistered Sales of Equity Securities and Use of Proceeds 
+ 37 
+ ITEM 3. Defaults Upon Senior Securities 
+ 37 
+ ITEM 4. Mine Safety Disclosures 
+ 37 
+ ITEM 5. Other Information 
+ 37 
+ ITEM 6. Exhibits 
+ 38 
+ SIGNATURES 
+ 39 
+ 
+ 1 
+
+SPECIAL NOTE ABOUT FORWARD-LOOKING STATEMENTS 
+ This Quarterly Report on Form 10-Q contains forward-looking statements within the meaning of Section 21E of the Securities Exchange Act of 1934, as amended (Exchange Act), about us and our industry that involve substantial risks and uncertainties. All statements other than statements of historical facts contained in this Quarterly Report on Form 10-Q, including statements regarding our future results of operations and financial condition, business strategy, and plans and objectives of management for future operations are forward-looking statements. In some cases, forward-looking statements may be identified by words such as anticipate, believe, contemplate, continue, could, estimate, expect, intend, may, plan, potential, predict, project, should, target, will or would, or the negative of these words or other similar terms or expressions. These forward-looking statements include, but are not limited to, statements concerning the following: 
+ our expectations regarding our annual recurring revenue (ARR), revenue, expenses, and other operating results; 
+ our ability to acquire new customers and successfully retain existing customers; 
+ our ability to increase the number of users who access our platform; 
+ our ability to increase usage of existing products; 
+ our ability to effectively manage our growth; 
+ our ability to achieve or sustain profitability; 
+ future investments in our business, our anticipated capital expenditures, and our estimates regarding our capital requirements; 
+ the costs and success of our sales and marketing efforts, and our ability to maintain and enhance our brand; 
+ the estimated addressable market opportunity for existing products and new products; 
+ our reliance on key personnel and our ability to identify, recruit, and retain skilled personnel; 
+ our ability to effectively manage our growth, including any international expansion; 
+ our ability to protect our intellectual property rights and any costs associated therewith; 
+ the effects of the coronavirus, or COVID-19, pandemic or other public health crises; 
+ our ability to compete effectively with existing competitors and new market entrants; and 
+ the size and growth rates of the markets in which we compete. 
+ You should not rely on forward-looking statements as predictions of future events. We have based the forward-looking statements contained in this Quarterly Report on Form 10-Q primarily on our current expectations and projections about future events and trends that we believe may affect our business, financial condition and operating results. The outcome of the events described in these forward-looking statements is subject to risks, uncertainties and other factors described in the section titled Risk Factors and elsewhere in this Quarterly Report on Form 10-Q. Moreover, we operate in a very competitive and rapidly changing environment. New risks and uncertainties emerge from time to time, and it is not possible for us to predict all risks and uncertainties that could have an impact on the forward-looking statements contained in this Quarterly Report on Form 10-Q. The results, events, and circumstances reflected in the forward-looking statements may not be achieved or occur, and actual results, events, or circumstances could differ materially from those described in the forward-looking statements. 
+ In addition, statements that we believe and similar statements reflect our beliefs and opinions on the relevant subject. These statements are based on information available to us as of the date of this Quarterly Report on Form 10-Q. While we believe that such information provides a reasonable basis for these statements, that information may 
+ 2 
+
+be limited or incomplete. Our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all relevant information. These statements are inherently uncertain, and investors are cautioned not to unduly rely on these statements. 
+ The forward-looking statements made in this Quarterly Report on Form 10-Q relate only to events as of the date on which the statements are made. We undertake no obligation to update any forward-looking statements made in this Quarterly Report on Form 10-Q to reflect events or circumstances after the date of this Quarterly Report on Form 10-Q or to reflect new information or the occurrence of unanticipated events, except as required by law. We may not actually achieve the plans, intentions or expectations disclosed in our forward-looking statements, and you should not place undue reliance on our forward-looking statements. Our forward-looking statements do not reflect the potential impact of any future acquisitions, mergers, dispositions, joint ventures or investments. 
+ Where You Can Find More Information 
+ We announce material information to the public through a variety of means, including filings with the U.S. Securities and Exchange Commission, press releases, public conference calls, our website (freshworks.com) and the investor relations section of our website (ir.freshworks.com). We use these channels to communicate with investors and the public about our company, our products and services and other matters. Therefore, we encourage investors, the media and others interested in our company to review the information we make public in these locations, as such information could be deemed to be material information. 
+ 3 
+
+PART I. FINANCIAL INFORMATION 
+ 
+ ITEM 1. FINANCIAL STATEMENTS (UNAUDITED) 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED BALANCE SHEETS 
+ (in thousands, except share and per share amounts) 
+ (unaudited) 
+ March 31, 2022 December 31, 2021 Assets Current assets: Cash and cash equivalents Marketable securities Accounts receivable, net of allowance of and 
+ Deferred contract acquisition costs Prepaid expenses and other current assets Total current assets Property and equipment, net Operating lease right-of-use assets Deferred contract acquisition costs, noncurrent Intangible assets, net Goodwill Deferred tax assets Other assets Total assets Liabilities and Stockholders' Equity Current liabilities: Accounts payable Accrued liabilities Deferred revenue Income tax payable Total current liabilities Operating lease liabilities, non-current Other liabilities Total liabilities Commitments and contingencies (Note 8) Stockholders' equity: Preferred stock, par value per share; shares authorized as of March 31, 2022 and December 31, 2021; shares issued and outstanding as of March 31, 2022 and December 31, 2021 
+ Class A common stock, par value per share; shares authorized as of March 31, 2022 and December 31, 2021; and shares issued and outstanding as of March 31, 2022 and December 31, 2021, respectively 
+ Class B common stock, par value per share; shares authorized as of March 31, 2022 and December 31, 2021; and shares issued and outstanding as of March 31, 2022 and December 31, 2021, respectively 
+ 
+ 4 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED BALANCE SHEETS 
+ (in thousands, except share and per share amounts) 
+ (unaudited) 
+
+ March 31, 2022 December 31, 2021 Additional paid-in capital Accumulated other comprehensive loss ) ) Accumulated deficit ) ) Total stockholders' equity Total liabilities and stockholders' equity 
+ The accompanying notes are an integral part of these condensed consolidated financial statements. 
+ 5 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS 
+ (in thousands, except per share amounts) 
+ (unaudited) 
+
+Three Months Ended March 31, 2022 2021 Revenue Cost of revenue Gross profit Operating expense: Research and development Sales and marketing General and administrative Total operating expenses Loss from operations ) ) Interest and other income, net Loss before income taxes ) ) Provision for income taxes Net loss ) ) Decretion of redeemable convertible preferred stock Undistributed earnings allocated to preferred stockholders ) Net (loss) income attributable to common stockholders - basic ) Undistributed earnings allocated to preferred stockholders Decretion of redeemable convertible preferred stock ) Net loss attributable to common stockholders - diluted ) ) Net (loss) income per share attributable to common stockholders - basic ) Net loss per share attributable to common stockholders - diluted ) ) Weighted average shares used in computing net (loss) income per share attributable to common stockholders - basic Weighted average shares used in computing net loss per share attributable to common stockholders - diluted 
+ The accompanying notes are an integral part of these condensed consolidated financial statements. 
+ 6 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE LOSS 
+ (in thousands) 
+ (unaudited) 
+
+ Three Months Ended March 31, 2022 2021 Net loss ) ) Other comprehensive loss: Unrealized loss on marketable securities ) ) Comprehensive loss ) ) 
+ The accompanying notes are an integral part of these condensed consolidated financial statements. 
+ 7 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF REDEEMABLE CONVERTIBLE PREFERRED STOCK AND STOCKHOLDERS' EQUITY (DEFICIT) 
+ (in thousands) 
+ (Unaudited) 
+
+Three Months Ended March 31, 2022 Redeemable Convertible Preferred Stock Common Stock Additional Paid-in Capital Accumulated Other Comprehensive Loss Accumulated Deficit Total Stockholders' (Deficit) Equity Shares Amount Shares Amount Balances as of December 31, 2021 ) ) Issuance of common stock upon exercise of stock options Issuance of common stock upon vesting and settlement of restricted stock units, net of shares withheld for taxes ) ) Stock-based compensation Unrealized loss on marketable securities ) ) Net loss ) ) Balances as of March 31, 2022 ) ) 
+ Three Months Ended March 31, 2021 Redeemable Convertible Preferred Stock Common Stock Additional Paid-in Capital Accumulated Other Comprehensive Income Accumulated Deficit Total Stockholders' Deficit Shares Amount Shares Amount Balances as of December 31, 2020 ) ) Decretion of redeemable convertible preferred stock ) Issuance of common stock upon exercise of stock options Unrealized loss on marketable securities ) ) Net loss ) ) Balances as of March 31, 2021 ) ) 
+
+The accompanying notes are an integral part of these condensed consolidated financial statements. 
+ 8 
+
+FRESHWORKS INC. 
+ CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS 
+ (in thousands) 
+ (unaudited) 
+
+ Three Months Ended March 31, 2022 2021 Cash Flows Operating Activities: Net loss ) ) Adjustments to reconcile net loss to net cash provided by operating activities: Depreciation and amortization Amortization of deferred contract acquisition costs Non-cash lease expense Stock-based compensation Premium amortization on marketable securities Change in fair value of equity securities ) ) Deferred income taxes Other ) Changes in operating assets and liabilities: Accounts receivable ) Deferred contract acquisition costs ) ) Prepaid expenses and other assets ) Accounts payable ) Accrued and other liabilities ) ) Deferred revenue Operating lease liabilities ) Net cash provided by operating activities Cash Flows from Investing Activities: Purchases of property and equipment ) ) Proceeds from sale of property and equipment Capitalized internal-use software ) ) Purchases of marketable securities ) ) Sales of marketable securities Maturities and redemptions of marketable securities Net cash (used in) provided by investing activities ) Cash Flows from Financing Activities: Proceeds from exercise of stock options Payment of withholding taxes on net share settlement of equity awards ) Payment of deferred offering costs ) ) Net cash (used in) financing activities ) ) Net (decrease) increase in cash, cash equivalents and restricted cash ) Cash, cash equivalents and restricted cash, beginning of period Cash, cash equivalents and restricted cash, end of period Reconciliation of cash, cash equivalents and restricted cash to consolidated balance sheets: Cash and cash equivalents Restricted cash included in prepaid expenses and other current assets Restricted cash included in other assets Total cash, cash equivalents and restricted cash 
+ Three Months Ended March 31, 2022 2021 Supplemental cash flow information: Cash paid for taxes Non-cash investing and financing activities: Operating lease right-of-use assets obtained in exchange for operating lease obligations Decretion of redeemable convertible preferred stock ) 
+ The accompanying notes are an integral part of these condensed consolidated financial statements. 
+ 9 
+
+FRESHWORKS INC. 
+ NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 
+ (UNAUDITED) 
+ 
+ 1. 
+ shares of its newly authorized Class A common stock at per share. The Company received net proceeds of approximately billion from the IPO, net of underwriters discounts. 
+ Upon completion of the IPO, the majority of shares of Class B common stock then outstanding were automatically converted to Class A common stock on a one-to-one basis, unless an option to remain as Class B common stock was elected by the holder. In addition, all shares of redeemable convertible preferred stock then outstanding were converted into shares of common stock on a -to-one basis and then reclassified into Class B common stock. 
+ Upon the Company's IPO, the liquidity event condition was met for all restricted stock units (RSUs). RSUs that had already met the service condition at that date were entitled to one share of Class B common stock for each vested RSU. 
+ In September 2021, the Company also completed a -for-one forward stock split of the Company's authorized, issued and outstanding stock. All share and per share information included in the accompanying condensed consolidated financial statements and notes thereto have been adjusted on a retrospective basis to reflect the stock split. 
+ 10 
+
+Risk and Uncertainties 
+ Due to the COVID-19 pandemic, the Company temporarily closed its headquarters in San Mateo, California, and other offices around the world. At the same time, the operations of its partners and customers have also been disrupted. While most of the Company's offices have reopened, many of its employees continue to work remotely, and the Company continues to operate in a combination of in-office and work-from-home environment. While the duration and extent of the COVID-19 pandemic depends largely on future developments that cannot be accurately predicted at this time, it has already had an adverse effect on the global economy and the ultimate societal and economic impact of the COVID-19 pandemic remains unknown. Additionally, inflationary pressures and a global labor shortage are currently impacting the pace of global recovery. In particular, the conditions caused by this pandemic, inflation and geopolitical conflicts could adversely affect demand for the Company s products and services, lead to longer sales cycles, reduce the value or duration of subscriptions, negatively impact collections of accounts receivable, reduce expected spending from new customers, cause some of the existing customers to go out of business, limit the potential to generate additional business with new customers due to travel restrictions imposed, and affect contraction or attrition rates of the Company s customers, all of which could adversely affect the Company s business, results of operations, and financial condition. The Company is not aware of any specific event or circumstances related to the pandemic, geopolitical conflicts or other events that would require it to update estimates or judgments or adjust the carrying value of its assets or liabilities. Actual results could differ from those estimates and any such differences may be material to the consolidated financial statements. 
+ 11 
+
+Significant Accounting Policies 
+ The Company's significant accounting policies are described in the Annual Report on Form 10-K for the year ended December 31, 2021. There have been no significant changes to these policies that have had a material impact on the condensed consolidated financial statements and the related notes for the three months ended March 31, 2022, with the exception of the adoption of Accounting Standards Update (ASU) No. 2016-02, Leases (Topic 842) as described below. See also Recently Adopted Accounting Pronouncements for more detail on the adoption. 
+ million and operating lease liabilities of million in its condensed consolidated balance sheets on the adoption date. The Company has elected certain available practical expedients, which allow it to forego the reassessments of (i) whether any expired or existing contracts are or contain leases, (ii) the lease classification of any expired or existing leases, and (iii) initial direct costs for any existing leases. The Company has 
+ 12 
+
+. 
+ 
+ 2. 
+ Disaggregation of Revenue 
+ Professional services Total revenue 
+ See Note 12 for revenue by geographic location. 
+ Deferred Revenue and Remaining Performance Obligations 
+ 13 
+
+million and million, respectively. 
+ The aggregate balance of remaining performance obligations as of March 31, 2022 was million. The Company expects to recognize million of the balance as revenue in the next months and the remainder thereafter. The aggregate balance of remaining performance obligations represents contracted revenue that has not yet been recognized, which includes unearned revenue and unbilled amounts that will be recognized as revenue in future periods. 
+ Deferred Contract Acquisition Costs 
+ Add: Contract costs capitalized during the period Less: Amortization of contract costs during the period ) ) Balance at end of the period 
+
+3. 
+ U.S. treasury securities ) U.S. government agency securities ) Corporate debt securities Total cash equivalents ) Debt securities: U.S. treasury securities ) U.S. government agency securities ) Corporate debt securities ) Total debt securities ) Total cash equivalents and debt securities ) 
+ 14 
+
+U.S. treasury securities U.S. government agency securities ) Corporate debt securities Total cash equivalents ) Debt securities: U.S. treasury securities ) U.S. government agency securities ) Corporate debt securities ) Total debt securities ) Total cash equivalents and debt securities ) 
+ As of March 31, 2022 and December 31, 2021, the securities in a continuous unrealized loss position for 12 months or longer were not material. 
+ Due after one year but within five years Total 
+ Accrued interest receivable of million was classified in prepaid expenses and other current assets in the condensed consolidated balance sheet of as March 31, 2022. 
+ In addition to available-for-sale debt securities, marketable securities also include term bond mutual funds, which are measured at fair value. As of March 31, 2022, there were investments in term bond mutual funds. As of December 31, 2021, the fair value of the term bond mutual funds was million. 
+ The change in fair value of the term bond mutual funds is recorded in interest and other income, net in the condensed consolidated statements of operations. The realized and unrealized gains recognized in the condensed consolidated statements of operations for the term bond mutual funds were not material during the three months ended March 31, 2022 and 2021. 
+
+4. 
+ 15 
+
+The Company did not have any assets or liabilities subject to fair value remeasurement on a nonrecurring basis as of March 31, 2022 and December 31, 2021. 
+ Assets and Liabilities Measured at Fair Value on a Recurring Basis 
+ U.S. treasury securities U.S. government agency securities Corporate debt securities Marketable securities: U.S. treasury securities U.S. government agency securities Corporate debt securities Term bond mutual funds Total financial assets December 31, 2021 Fair Value Measured Using Level 1 Level 2 Total Financial assets: Cash equivalents: Money market funds U.S. treasury securities U.S. government agency securities Corporate debt securities Marketable securities: U.S. treasury securities U.S. government agency securities Corporate debt securities Term bond mutual funds Total financial assets 
+ 16 
+
+5. 
+ Capitalized internal-use software Office equipment Furniture and fixtures Motor vehicles Leasehold improvements Construction in progress Total property and equipment Less: accumulated depreciation and amortization ) ) Property and equipment, net 
+ Capitalization of costs associated with internal-use software were million and million for the three months ended March 31, 2022 and 2021, respectively. As of March 31, 2022 and December 31, 2021, the net carrying value of capitalized internal-use software was million and million, respectively. 
+ Depreciation and amortization expense was million and million for the three months ended March 31, 2022 and 2021, respectively. 
+ Accrued third-party cloud infrastructure expenses Accrued reseller commissions Accrued advertising and marketing expenses Advanced payments from customers Accrued taxes Operating lease liabilities, current Contributions withheld for employee stock purchase plan Other accrued expenses Total accrued liabilities 
+ 
+ 6. 
+ million as of March 31, 2022 and December 31, 2021. 
+
+17 
+
+) Customer relationships ) Total ) 
+ December 31, 2021 Gross Amount Accumulated Amortization Net Carrying Value Weighted Average Remaining Useful Life (amounts in thousands) (in years) Developed technology ) Customer relationships ) Total ) 
+ Customer relationships: Sales and marketing Total amortization expense 
+ 2023 Total future amortization 
+ 
+ 7. 
+ , some of which include options to extend the leases for up to . 
+ Short-term lease cost Variable lease cost 
+ Rent expense for operating leases recognized prior to our adoption of Topic 842 for the period ended March 31, 2021 was million. 
+ 18 
+
+Weighted-average discount rate 
+ The following table presents supplemental information arising from lease transactions. Cash payments related to short-term leases are not included in the measurement of the operating lease liabilities, and as such, are excluded from the amounts below (in thousands): 
+ Supplemental Cash Flow Information: Three Months Ended March 31, 2022 Cash payments included in the measurement of operating lease liabilities Operating ROU assets obtained in exchange for lease obligations 
+ 2023 2024 2025 2026 Thereafter Total lease payments Less: imputed interest ) Present value of operating lease liabilities 
+ As of March 31, 2022, future payments related to signed leases that have not yet commenced, excluded from the table above, are not material. 
+ 2023 2024 2025 2026 Thereafter Total minimum future payments 
+
+8. 
+ 19 
+
+million remain outstanding under these agreements though 2025. 
+ Litigation and Loss Contingencies 
+ From time to time, the Company may be subject to other legal proceedings, claims, investigations, and government inquiries (collectively, Legal Proceedings) in the ordinary course of business. It may receive claims from third parties asserting, among other things, infringement of their intellectual property rights, defamation, labor and employment rights, privacy, and contractual rights. There are no currently pending legal proceedings that the Company believes will have a material adverse impact on the business or condensed consolidated financial statements. 
+ Indemnifications 
+ In the ordinary course of business, the Company enters into contractual arrangements under which the Company agrees to provide indemnification of varying scope and terms to customers, business partners, and other parties with respect to certain matters, including losses arising out of intellectual property infringement claims made by third parties, if the Company has violated applicable laws, if the Company is negligent or commits acts of willful misconduct, and other liabilities with respect to its products and services and its business. In these circumstances, payment is typically conditional on the other party making a claim pursuant to the procedures specified in the particular contract. The Company also indemnifies certain of its officers, directors and certain key employees while they are serving in good faith in their respective capacities. To date, the Company has not incurred any material costs as a result of such indemnifications and has not accrued any liabilities related to such obligations in its condensed consolidated financial statements. 
+ 
+ 9. 
+ 2021 Equity Incentive Plan: RSUs outstanding Shares reserved for future award issuances 2021 Employee Stock Purchase Plan Total shares of common stock reserved for issuance 
+ 2021 Employee Stock Purchase Plan 
+ Under the ESPP, the price at which Class A common stock is purchased is equal to of the fair market value of a share of the Company s Class A common stock on the first day of the offering period or the applicable purchase date, whichever is lower. The ESPP provides an offering period of months, with purchase periods that are generally long and begin on May 15 and November 15 of each year, except for the first purchase period, which began upon the completion of the IPO in September 2021 and will end on May 13, 2022, with contributions 
+ 20 
+
+million of contributions from its employees, and shares have been purchased under the ESPP. 
+ The Company estimates the fair value of the ESPP using the Black-Scholes option-pricing model, which requires certain complex valuation assumption inputs such as expected term, expected stock price volatility, risk-free interest rate and dividend yield. The fair value of each of the purchase periods is estimated separately. During the three months ended March 31, 2022, the Company recognized million of stock-based compensation expense related to the ESPP. 
+ Stock Options 
+ Stock options are granted with an exercise price equal to the stock s fair market value at the date of grant, have -year contractual terms, and vest over a period. As of March 31, 2022, stock options were outstanding and exercisable with an aggregate intrinsic value of million. All stock options are fully vested and exercisable and have a weighted-average exercise price of per share. Aggregate intrinsic value represents the difference between the exercise price and the per share fair value of the Company's common stock as of the end of the period, multiplied by the number of stock options outstanding and exercisable. 
+ Restricted Stock Units 
+ RSUs are granted at fair market value at the date of the grant and vest over a period. 
+ Granted Vested ) Forfeited ) Unvested, as of March 31, 2022 
+ 
+ During the three months ended March 31, 2022, total shares that vested were million, of which million shares were withheld for tax withholding requirements. On February 14, 2022, the final lock-up period following the IPO expired, and the Company issued an aggregate of million shares of its common stock, net of shares withheld for taxes, as settlement of all RSUs that had met time-based service condition. Total cash paid related to the withholding taxes on net share settlement of equity awards amounted to million during the three months ended March 31, 2022. 
+ Performance-Based Awards 
+ In May 2019, the Board approved a grant of shares of PRSUs to the Company s CEO. The vesting of these PRSUs is contingent upon the satisfaction of certain milestones. The revenue-related milestone and the liquidity event condition were met prior to December 31, 2021. As of March 31, 2022, the time-based vesting was the only condition yet to be satisfied over the remaining requisite service period, and the number of shares to vest subject to this condition is insignificant. 
+ In September 2021, the Board approved a grant of PRSUs to the Company's CEO with a time-based service condition beginning January 1, 2022, and a market condition involving separate stock price targets ranging from to per share for each of the vesting tranches (CEO Performance Award). These stock price targets will be measured based on the average closing price over a consecutive -trading day period, 
+ 21 
+
+million. The fair value of the CEO Performance Award was determined at grant date by using the Monte Carlo simulation model, which requires certain complex valuation assumption inputs such as measurement period, expected stock price volatility, risk-free interest rate and dividend yield. 
+ For the three months ended March 31, 2022, the Company recognized million of stock-based compensation expense associated with the CEO Performance Award described above. 
+ Stock-Based Compensation 
+ Research and development Sales and marketing General and administrative Total stock-based compensation expense 
+ ESPP Total unrecognized stock-based compensation expense 
+
+10. 
+ 22 
+
+shares of redeemable convertible preferred stock issued and outstanding. 
+ For the three months ended March 31, 2021, common equivalents such as stock options and redeemable convertible preferred stock were considered potentially dilutive and included in the computation of diluted net loss per share attributable to common stockholders. RSUs and PRSUs were not considered as potential common stock equivalents in this computation as their issuances were still contingent upon the satisfaction of the liquidity event performance condition such as the IPO, which did not occur as of March 31, 2021. The Company determined the dilutive effect of its employee stock options and redeemable convertible preferred stock using the treasury stock method and if-converted method, respectively, since they resulted in a more dilutive effect than the two-class method.) ) Decretion of redeemable convertible preferred stock Undistributed (losses) earnings ) Undistributed earnings allocated to preferred stockholders ) Net loss attributable to Class A and Class B common stockholders - basic ) Undistributed earnings allocated to preferred stockholders Decretion of redeemable convertible preferred stock ) Net loss attributable to Class A and Class B common stockholders - diluted ) ) Denominator: Weighted-average shares used in computing net loss per share attributable to Class A and Class B common stockholders - basic Effect of potentially dilutive securities: Stock options Redeemable convertible preferred stock Weighted-average shares used in computing net loss per share attributable to Class A and Class B common stockholders - diluted Net loss per share attributable to Class A and Class B common stockholders - basic ) Net loss per share attributable to Class A and Class B common stockholders - diluted ) ) 
+ 
+ 23 
+
+Stock options ESPP Total 
+
+11. 
+ million and million for the three months ended March 31, 2022 and 2021, respectively. The increase in tax expense resulted primarily from an increase in tax expense of million from profitable foreign jurisdictions. 
+ 
+ 12. 
+ Europe, Middle East and Africa Asia Pacific Other Total revenue 
+ The following table summarizes long-lived assets by geographic information (in thousands): 
+ March 31, 2022 December 31, 2021 North America Europe, Middle East and Africa Asia Pacific Total long-lived assets 
+ 
+ 24 
+
+ITEM 2. MANAGEMENT S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+ The following discussion and analysis of our financial condition and results of operations should be read in conjunction with our unaudited condensed consolidated financial statements and related notes that appear elsewhere in this Quarterly Report on Form 10-Q and our audited consolidated financial statements and the related notes and the discussion under the heading "Management's Discussion and Analysis of Financial Condition and Results of Operations" for the year ended December 31, 2021 included in the Annual Report on Form 10-K. As described in the section titled "Special Note About Forward-Looking Statements," the following discussion contains forward-looking statements that reflect our plans, estimates and beliefs. Our actual results could differ materially from those discussed in the forward-looking statements. Factors that could cause or contribute to these differences include those discussed below and elsewhere in this Quarterly Report on Form 10-Q, particularly in the section titled Risk Factors. 
+ Overview 
+ Our mission is to make it fast and easy for businesses to delight their customers and employees. 
+ We provide businesses of all sizes with modern SaaS products that are designed with the user in mind. Our primary product offerings include Freshdesk, our customer experience (CX) product; Freshservice, our IT service management (ITSM) product; and our customer relationship management (CRM) solution, which includes sales force and marketing automation. 
+ We generate revenue primarily from the sale of subscriptions for accessing our cloud-based software products over the contract term. Our subscription arrangements are available in monthly, quarterly, semi-annual, and annual plans, and we typically invoice for the full term in advance. We also sell professional services that include product configuration, data migration, systems integration, and training. Professional services revenue is recognized as services are performed. 
+ Our customer base and operations have scaled over time. Our total revenue was 114.6 million and 80.6 million in the three months ended March 31, 2022 and 2021, respectively, representing a year-over-year growth rate of 42 . We incurred operating losses of 47.1 million and 1.7 million in the three months ended March 31, 2022 and 2021, respectively, and our net losses were 49.1 million and 2.4 million in the three months ended March 31, 2022 and 2021, respectively. 
+ In September 2021, we completed our initial public offering (IPO), in which we issued and sold 31,350,000 shares of its newly authorized Class A common stock at 36.00 per share. We received net proceeds of approximately 1.1 billion from the IPO, net of underwriters discounts. 
+ Upon completion of the IPO, the majority of shares of Class B common stock then outstanding were automatically converted to Class A common stock on a one-to-one basis, unless an option to remain as Class B common stock was elected by the holder. In addition, all shares of redeemable convertible preferred stock then outstanding were converted into 153,937,730 shares of common stock on a one-to-one basis and then reclassified into Class B common stock. 
+ Impact of COVID-19 
+ In response to the COVID-19 pandemic that started in 2020, we undertook decisive and comprehensive actions to lessen the impact of the pandemic on our business, including implementing a fully remote, work from home policy across all our global offices, enacting new policies and operating procedures, including restrictions on Freshworks-related business travel and reductions of in-person events. Our partners, vendors and customers were also impacted by the pandemic. While most of our offices have reopened, many of our employees continue to work remotely, and we continue to operate in a combination of in-office and work-from-home environment. We believe that the pandemic has caused many of our customers and potential customers to accelerate their IT and digital investments benefiting businesses, like ours, that enable and enhance digital transformations. In addition, while we have seen a temporary reduction in certain operating expenses related to reduced business travel, deferred hiring in 
+ 25 
+
+certain areas, and the virtualization or postponement of in-person customer and employee events, in prior periods, we expect to continue to make significant investments as we expand our customer acquisition and retention efforts and return to in-person marketing events and normal business travel. 
+ Given our subscription-based business model, the effects of the COVID-19 pandemic may not be fully reflected in our revenue until future periods. The extent of the impact of COVID-19 on our future operational and financial performance will depend on certain developments, including the duration and spread of the outbreak, related public health measures, and their impact on the macroeconomy, our current and prospective customers, employees, and vendors. The ultimate impact of the COVID-19 pandemic on our business and operations remains highly uncertain, and it is not possible for us to predict the duration and extent to which this will affect our business, including productivity of our employees in the United States and in India, where we have significant operations, future results of operations, and financial condition at this time. See the section titled Risk Factors for further discussion of the challenges and risks we have encountered and could encounter related to the COVID-19 pandemic. 
+ Key Business Metrics 
+ We monitor and review a number of metrics, including the following key metrics, to evaluate our business, measure our performance, identify trends affecting our business, formulate financial projections, and make strategic decisions. We believe these key business metrics provide meaningful supplemental information for management and investors in assessing our operating performance. 
+ March 31, 2022 2021 Growth Number of customers contributing more than 5,000 in annual recurring revenue 15,639 12,332 27 Net dollar retention rate 115 112 
+ Number of Customers Contributing More Than 5,000 in ARR 
+ We define our total customers contributing more than 5,000 in ARR as of a particular date as the number of business entities or individuals, represented by a unique domain or a unique email address, with one or more paid subscriptions to one or more of our products that contributed more than 5,000 in ARR. We believe that the number of customers that contribute more than 5,000 in ARR is an indicator of our success in attracting, retaining, and expanding with larger businesses. 
+ Net Dollar Retention Rate 
+ Our net dollar retention rate measures our ability to increase revenue across our existing customer base through expansion of users and products associated with a customer as offset by our churn and contraction in the number of users and products associated with a customer. To calculate net dollar retention rate as of a particular date, we first determine "Entering ARR," which is ARR from the population of our customers as of 12 months prior to the end of the reporting period. We then calculate the "Ending ARR" from the same set of customers as of the end of the reporting period. We then divide the Ending ARR by the Entering ARR to arrive at our net dollar retention rate. Ending ARR includes upsells, cross-sells, and renewals during the measurement period and is net of any contraction or attrition over this period. 
+ We expect our net dollar retention rate could fluctuate in future periods due to a number of factors, including our expected growth, the level of penetration within our customer base, our ability to upsell and cross-sell products to existing customers, and our ability to retain our customers. 
+ Non-GAAP Financial Measures 
+ In addition to our results determined in accordance with U.S. generally accepted accounting principles (GAAP), we believe the following non-GAAP financial measures are useful in evaluating our operating performance: non-GAAP loss from operations, non-GAAP net loss, and free cash flow. We use these non-GAAP financial measures to evaluate our ongoing operations and for internal planning and forecasting purposes. We believe these non-GAAP 
+ 26 
+
+financial measures may be helpful to investors because they provide consistency and comparability with past financial performance. 
+ Non-GAAP financial measures have limitations in their usefulness to investors and should not be considered in isolation or as substitutes for financial information presented under GAAP. Non-GAAP financial measures have no standardized meaning prescribed by GAAP and are not prepared under any comprehensive set of accounting rules or principles. In addition, other companies, including companies in our industry, may calculate similarly titled non-GAAP financial measures differently or may use other measures to evaluate their performance, all of which could reduce the usefulness of our non-GAAP financial measures as tools for comparison. As a result, our non-GAAP financial measures are presented for supplemental informational purposes only. 
+ We exclude the following items from one or more of our non-GAAP financial measures, including the related income tax effect of these adjustments: 
+ Stock-based compensation expense. We exclude stock-based compensation, which is a non cash expense, from certain of our non-GAAP financial measures because we believe that excluding this expense provides meaningful supplemental information regarding operational performance. In particular, stock-based compensation expense is not comparable across companies given the variety of valuation methodologies and assumptions. 
+ Employer payroll taxes on employee stock transactions. We exclude the amount of employer payroll taxes on equity awards from certain of our non-GAAP financial measures because they are dependent on our stock price at the time of vesting or exercise and other factors that are beyond our control and do not believe these expenses have a direct correlation to the operation of the business. 
+ Amortization of acquired intangibles. We exclude amortization of acquired intangibles, which is a non-cash expense, from certain of our non-GAAP financial measures. Our expenses for amortization of acquired intangibles are inconsistent in amount and frequency because they are significantly affected by the timing, size of acquisitions, and the allocation of purchase price. We exclude these amortization expenses because we do not believe these expenses have a direct correlation to the operation of our business. 
+ Non-GAAP Loss From Operations and Non-GAAP Net Loss 
+ We define non-GAAP loss from operations as GAAP loss from operations, excluding stock-based compensation expense, employer payroll taxes on employee stock transactions, and amortization of acquired intangibles. 
+ We define non-GAAP net loss as GAAP net loss, excluding stock-based compensation expense, employer payroll taxes on employee stock transactions, and amortization of acquired intangibles, net of their related tax effects. 
+ The following tables present a reconciliation of our GAAP loss from operations to our non-GAAP loss from operations and our GAAP net loss to our non-GAAP net loss for each of the periods presented (in thousands): 
+ Non-GAAP Loss from Operations 
+ Three Months Ended March 31, 2022 2021 Loss from operations (47,124) (1,715) Non-GAAP adjustments: Stock-based compensation expense 46,625 Employer payroll taxes on employee stock transactions (692) Amortization of acquired intangibles 624 1,068 Non-GAAP loss from operations (567) (647) 
+ 
+ 27 
+
+Non-GAAP Net Loss 
+ Three Months Ended March 31, 2022 2021 Net loss (49,059) (2,415) Non-GAAP adjustments: Stock-based compensation expense 46,625 Employer payroll taxes on employee stock transactions (692) Amortization of acquired intangibles 624 1,068 Income tax adjustments 381 Non-GAAP net loss (2,121) (1,347) 
+ Free Cash Flow 
+ We define free cash flow as net cash provided by operating activities, less purchases of property and equipment and capitalized internal-use software costs. We believe that free cash flow is a useful indicator of liquidity as it measures our ability to generate cash from our core operations after purchases of property and equipment. Free cash flow is a measure to determine, among other things, cash available for strategic initiatives, including further investments in our business and potential acquisitions of businesses. 
+ The following table presents a reconciliation of free cash flow to net cash provided by operating activities, the most directly comparable measure calculated in accordance with GAAP for each of the periods presented (in thousands): 
+ Three Months Ended March 31, 2022 2021 Net cash provided by operating activities 1,355 7,777 Less: Purchases of property and equipment (1,397) (1,987) Capitalized internal-use software (1,344) (956) Free cash flow (1,386) 4,834 Net cash (used in) provided by investing activities (25,646) 15,750 Net cash (used in) financing activities (120,029) (7) 
+ Components of Our Results of Operations 
+ Revenue 
+ Substantially all of our revenue is derived from subscriptions, which is comprised of fees paid by customers for accessing our cloud-based software products during the term of the subscription. Subscription revenue is recognized ratably over the contract term beginning on the commencement date of each subscription, which is the date that the cloud-based software is made available to customers. 
+ Professional services revenue comprises less than 5 of total revenue and includes fees charged for product configuration, data migration, systems integration, and training. Professional services revenue is recognized as services are performed. 
+ Our subscription arrangements are available in monthly, quarterly, semi-annual, and annual plans, and we typically invoice for the full term in advance. Our payment terms generally require the customers to pay the invoiced amount in advance or within 30 days from the invoice date. Our professional services are generally billed in advance along with the related subscription arrangements. 
+ 28 
+
+Cost of Revenue 
+ Cost of revenue consists primarily of personnel-related expenses (including salaries, related benefits, and stock-based compensation expense) for employees associated with our cloud-based infrastructure, payment gateway fees, voice, product support, and professional services organizations, as well as costs for hosting capabilities. Cost of revenue also includes third-party license fees, amortization of acquired technology intangibles, amortization of capitalized internal-use software, and allocation of general overhead costs such as facilities and information technology. 
+ We expect our cost of revenue to continue to increase in dollar amount as we invest additional resources in our cloud-based infrastructure and customer support and professional services organizations. However, our gross profit and gross margin may fluctuate from period to period due to the timing and extent of our investments in third-party hosting capacity, expansion of our cloud-based infrastructure, and customer support, and professional services organizations, as well as the amortization of costs associated with capitalized internal-use software. 
+ Overhead Allocation 
+ We allocate shared costs, such as facilities costs (including rent, utilities, and depreciation on capital expenditures related to facilities shared by multiple departments), information technology costs, and certain administrative personnel costs to all departments based on headcount and location. Allocated shared costs are reflected in each of the expense categories described below, in addition to cost of revenue as described above. 
+ Operating Expenses 
+ Research and Development. Research and development expense consists primarily of personnel-related costs, including salaries, related benefits, and stock-based compensation expense for engineering and product development employees, software license fees, rental of office premises, third-party product development services and consulting expenses, and depreciation expense for equipment used in research and development activities. We capitalize a portion of our research and development expenses that meet the criteria for capitalization of internal-use software. All other research and development costs are expensed as incurred. 
+ We believe that continued investment in our products is important for our growth, and as such, we expect that our research and development expenses will continue to increase in dollar amount while varying as a percentage of revenue in the future. 
+ Sales and Marketing. Sales and marketing expense consists primarily of personnel-related costs, including salaries, related benefits, and stock-based compensation expense for our sales personnel, sales commissions for our sales force and reseller commissions for our channel sales partners, as well as costs associated with marketing activities, travel and entertainment costs, software license fees, and rental of office premises. Sales commissions that are considered incremental costs incurred to obtain contracts with customers are deferred and amortized over the expected benefit period of three years. Marketing activities include online lead generation, advertising, and promotional events. 
+ We expect to continue to make significant investments as we expand our customer acquisition and retention efforts and return to in-person marketing events and normal business travel as the impact of COVID-19 subsides. As a result, we expect that our sales and marketing expenses will continue to increase in dollar amount while varying as a percentage of revenue in the future. 
+ General and Administrative. General and administrative expense consists primarily of personnel-related costs, including salaries, related benefits, and stock-based compensation expense for general and administrative personnel, third-party professional services fees; including consulting, legal, audit, and accounting services, travel and entertainment costs, accounting, legal, human resources, and recruiting personnel, costs of director and officer insurance, costs associated with acquisitions of businesses, software license fees, and rental of office premises. 
+ As a publicly traded company, we expect increases in expenses associated with ongoing compliance and reporting obligations pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (SEC), 
+ 29 
+
+professional services fees and consulting expenses, costs to broaden our IT related infrastructure, as well as additional costs for accounting, insurance, and investor relations. Our general and administrative expenses are expected to continue to increase in dollar amount for the foreseeable future, however, we expect it to decline as a percentage of revenue over the longer term. This percentage may fluctuate from period to period depending upon the timing and amount of our general and administrative expenses. 
+ Interest and Other Income, Net 
+ Interest and other income, net primarily consists of interest income from our investment portfolios, amortization of premium or discount on marketable securities, and foreign currency gains and losses. 
+ Provision for Income Taxes 
+ Provision for income taxes consists primarily of income taxes related to U.S. states and foreign jurisdictions in which we conduct business. We maintain a full valuation allowance on our U.S. federal and state net deferred tax assets as we have concluded that it is not more likely than not that the deferred tax assets will be realized. Our effective tax rate is affected by tax rates in foreign jurisdictions and the relative amounts of income we earn in those jurisdictions, as well as non-deductible expenses, such as stock-based compensation, and changes in our valuation allowance. 
+ 
+ Results of Operations 
+ The following table sets forth our consolidated statements of operations data for the periods presented (in thousands): 
+ Three Months Ended March 31, 2022 2021 Revenue 114,637 80,587 Cost of revenue (1) 
+ 22,395 16,693 Gross profit 92,242 63,894 Operating expenses: Research and development (1) 
+ 30,717 15,395 Sales and marketing (1) 
+ 71,466 42,508 General and administrative (1) 
+ 37,183 7,706 Total operating expenses 139,366 65,609 Loss from operations (47,124) (1,715) Interest and other income, net 602 373 Loss before income taxes (46,522) (1,342) Provision for income taxes 2,537 1,073 Net loss (49,059) (2,415) 
+ __________________ 
+ (1) Includes stock-based compensation expense as follows: 
+ Three Months Ended March 31, 2022 2021 Cost of revenue 1,526 Research and development 8,309 Sales and marketing 12,536 General and administration 24,254 Total stock-based compensation expense 46,625 
+
+30 
+
+The following table sets forth our condensed consolidated statements of operations data for the periods presented, as a percentage of revenue: 
+ Three Months Ended March 31, 2022 2021 Revenue 100 100 Cost of revenue 20 21 Gross profit 80 79 Operating expense: Research and development 27 19 Sales and marketing 62 53 General administrative 32 9 Total operating expenses 121 81 Loss from operations (41) (2) Interest and other income, net Loss before income taxes (41) (2) Provision for income taxes 2 1 Net loss (43) (3) 
+
+Comparison of the Three Months Ended March 31, 2022 and 2021 
+ Revenue 
+ Three Months Ended March 31, Change 2022 2021 Subscription services 111,397 77,822 33,575 43 Professional services 3,240 2,765 475 17 Total revenue 114,637 80,587 34,050 42 
+ Revenue increased by 34.1 million, or 42 , for the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This was primarily driven by increases in additional agents enabled by our customers under their account and sales of products to existing customers, as well as the addition of new customers. Our net dollar retention rate of 115 as of March 31, 2022 reflects the expansion within existing customers and the sale of additional products to these customers. The majority of our revenue continues to be generated from subscription services. 
+ Cost of Revenue and Gross Margin 
+ Three Months Ended March 31, Change 2022 2021 (dollars in thousands) Cost of revenue 22,395 16,693 5,702 34 Gross Margin 80 79 
+ Cost of revenue increased by 5.7 million, or 34 , for the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This was primarily due to increases of 2.5 million in third-party hosting costs, 1.6 million in personnel-related costs due to annual compensation adjustments and higher headcount, 1.5 million in stock-based compensation expense, and 0.9 million in software license fees, partially offset by a 1.2 million decrease in cloud voice service costs. Our gross margin increased to 80 for the three months ended March 31, 
+ 31 
+
+2022 from 79 in the same period of the prior year, as we increased our revenue and realized benefits from economies of scale primarily related to our third-party hosting costs. 
+ Operating Expenses 
+ Three Months Ended March 31, Change 2022 2021 (dollars in thousands) Research and development 30,717 15,395 15,322 100 Sales and marketing 71,466 42,508 28,958 68 General and administrative 37,183 7,706 29,477 383 Total operating expenses 139,366 65,609 73,757 112 
+ The increases in our operating expenses in the three months ended March 31, 2022 compared to the three months ended March 31, 2021, were primarily headcount driven in order to support the growth of our business, as well as stock-based compensation expense we recognized subsequent to the IPO. 
+ Research and Development 
+ Research and development expense increased by 15.3 million, or 100 , for the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This was primarily driven by increases of 8.3 million in stock-based compensation expense, 6.1 million in personnel-related costs due to annual compensation adjustments and higher headcount, and 0.7 million in professional services fees. 
+ Sales and Marketing 
+ Sales and marketing expense increased by 29.0 million, or 68 , for the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This was primarily driven by increases of 12.5 million in stock-based compensation expense, 12.0 million in personnel-related costs due to annual compensation adjustments and higher headcount, 1.4 million in advertising, branding, and event costs, 1.3 million in software license fees, and 0.7 million in reseller commissions. 
+ General and Administrative 
+ General and administrative expense increased by 29.5 million, or 383 , for the three months ended March 31, 2022 compared to the three months ended March 31, 2021. This was primarily driven by increases of 24.3 million in stock-based compensation expense, 3.4 million in personnel-related costs due to annual compensation adjustments and higher headcount, and 1.9 million in directors and officers insurance. 
+ Interest and Other Income, Net 
+ Three Months Ended March 31, Change 2022 2021 (dollars in thousands) Interest income 806 703 103 15 Other income, net (204) (330) 126 (38) Interest and other income, net 602 373 229 61 
+ Interest and other income, net increased for the three months ended March 31, 2022 compared to the three months ended March 31, 2021, primarily due to interest income earned on higher balances maintained in our marketable securities portfolios. 
+ 32 
+
+Provision for Income Taxes 
+ Three Months Ended March 31, Change 2022 2021 (dollars in thousands) Provision for income taxes 2,537 1,073 1,464 137 
+ We are subject to federal and state income taxes in the United States and taxes in foreign jurisdictions. For the three months ended March 31, 2022 and 2021, we recorded provision for income taxes of 2.5 million and 1.1 million on loss before taxes of 46.5 million and 1.3 million, respectively. The increase in tax expense was primarily due to a higher tax expense of 0.8 million from our profitable foreign jurisdictions. 
+ Liquidity and Capital Resources 
+ As of March 31, 2022, we had cash and cash equivalents of 603.5 million and marketable securities of 594.3 million. Our marketable securities consist primarily of U.S. treasury securities, U.S. government agency securities, and corporate debt securities. 
+ Since inception, we have funded our operations primarily with financing through the issuance of redeemable convertible preferred and common stock to investors. In September 2021, we completed our IPO that generated net proceeds of approximately 1.1 billion. As of March 31, 2022, we had an accumulated deficit of 3.3 billion. Our operating activities provided cash inflows of 1.4 million for the three months ended March 31, 2022. 
+ Our material cash requirements from known contractual and other obligations consist of our operating leases and other service subscription agreements (as described in Contractual Obligations and Commitments below). 
+ We believe our existing cash, cash equivalents and marketable securities, will be sufficient to meet our working capital and capital expenditure needs for at least the next 12 months. Our future capital requirements will depend on many factors, including the rate of our revenue growth, the timing and extent of spending on research and development efforts, the expansion of sales and marketing activities, the introduction of new and enhanced product offerings, and other business initiatives and the continuing market adoption of our products. We may in the future enter into arrangements to acquire or invest in complementary businesses, services, and technologies, including intellectual property rights. We may be required to seek additional equity or debt financing in connection with such activities. If we raise additional funds through the incurrence of indebtedness, such indebtedness may have rights that are senior to holders of our equity securities and could contain covenants that restrict our operational flexibility. Any additional equity or convertible debt financing may be dilutive to stockholders. In the event that additional financing is required from outside sources, we may not be able to raise such financing on terms acceptable to us or at all. 
+ The following table summarizes our cash flows for the periods presented (in thousands): 
+ Three Months Ended March 31, 2022 2021 Net cash provided by operating activities 1,355 7,777 Net cash (used in) provided by investing activities (25,646) 15,750 Net cash (used in) financing activities (120,029) (7) 
+ Cash Flows from Operating Activities 
+ Net cash provided by operating activities of 1.4 million for the three months ended March 31, 2022 reflects our net loss of 49.1 million, adjusted for non-cash items such as stock-based compensation of 46.6 million, amortization of deferred contract acquisition costs of 4.3 million, depreciation and amortization of 3.0 million, non-cash lease expense of 1.4 million, and net cash outflows of 6.6 million from changes in operating assets and liabilities. The net cash outflows from changes in operating assets and liabilities were due to increases in operating assets of 8.7 million in prepaid expenses and other assets and 5.6 million in deferred contract acquisition costs; 
+ 33 
+
+and decreases in operating liabilities of 5.0 million in accrued and other liabilities, 2.7 million in operating lease liabilities, and 2.1 million in accounts payable; offset by an increase of 14.2 million in deferred revenue, and a decrease of 3.2 million in accounts receivable. 
+ Net cash provided by operating activities of 7.8 million for the three months ended March 31, 2021 reflects our net loss of 2.4 million, adjusted for non-cash items such as depreciation and amortization of 3.2 million, amortization of deferred contract acquisition costs of 2.7 million, and net cash inflows of 4.1 million from changes in operating assets and liabilities. The net cash inflows from changes in operating liabilities were due to an increase of 17.0 million in deferred revenue and a decrease of 3.3 million in prepaid expenses and other assets, offset by increases in operating assets of 4.8 million in deferred contract acquisition costs and 2.8 million in accounts receivable, and a decrease of 9.3 million in accrued and other liabilities. 
+ Cash Flows from Investing Activities 
+ Net cash used in investing activities of 25.6 million for the three months ended March 31, 2022 consisted of 22.9 million in purchases of marketable securities, net of proceeds from maturities and sales, 1.4 million in purchases of property and equipment and 1.3 million in capitalized internal-use software. 
+ Net cash provided by investing activities of 15.8 million for the three months ended March 31, 2021 consisted of 18.6 million in proceeds from the maturities and sales of marketable securities, net of purchases, partially offset by 2.0 million in purchases of property and equipment, and 1.0 million in capitalized internal-use software. 
+ Cash Flows from Financing Activities 
+ Net cash used in financing activities of 120.0 million for the three months ended March 31, 2022 primarily consisted of 119.9 million in payment of withholding taxes on net share settlement of equity awards. The withholding taxes paid includes the taxes related to the settlement and release of all remaining RSUs subject to the terms of certain lock-up agreements with the underwriters of the IPO that expired in February 2022. 
+ Net cash used in financing activities was not material for the three months ended March 31, 2021. 
+ Remaining Performance Obligations on Customer Contracts 
+ We generally enter into subscription agreements with our customers on monthly, annual, or multi-year terms and invoice customers in advance in either monthly or annual installments. A small portion of our annual contracts may have billing terms that are different from their subscription terms, and our multi-year contracts are invoiced annually. As of March 31, 2022, remaining performance obligations totaled 251.6 million, which comprised 174.4 million of deferred revenue and 77.2 million of unbilled amounts. 
+ We expect that the value of the remaining performance obligations will change from one period to another for several reasons, including new contracts, timing of renewals, cancellations, contract modifications and foreign currency fluctuations. We believe that fluctuations in remaining performance obligations are not necessarily a reliable indicator of future revenue and we do not utilize it as a key management metric internally. 
+ Contractual Obligations and Commitments 
+ Our principal commitments consist of operating lease obligations for office space and contractual obligations under third-party cloud infrastructure agreements and service subscription agreements. 
+ As of March 31, 2022, our estimated future contractual obligations totaled 165.1 million, of which 31.5 million and 133.6 million were operating lease commitments and other contractual obligations, respectively. See Note 7 Leases and Note 8 Commitments and Contingencies in the condensed consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q for more information. 
+ 34 
+
+Indemnification Agreements 
+ In the ordinary course of business, we enter into agreements of varying scope and terms pursuant to which we agree to indemnify customers, vendors, lessors, business partners, and other parties with respect to certain matters, including, but not limited to, losses arising out of the breach of such agreements, services to be provided by us, or from data breaches or intellectual property infringement claims made by third parties. In addition, we have entered into indemnification agreements with our directors and certain officers and employees that will require us, among other things, to indemnify them against certain liabilities that may arise by reason of their status or service as directors, officers, or employees. No demands have been made upon us to provide indemnification under such agreements and there are no claims that we are aware of that could have a material effect on our condensed consolidated balance sheets, condensed consolidated statements of operations and comprehensive loss, or condensed consolidated statements of cash flows. 
+ Critical Accounting Policies and Estimates 
+ Our condensed consolidated financial statements are prepared in accordance with GAAP. The preparation of these condensed consolidated financial statements requires our management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, costs and expenses, and related disclosures. We base our estimates, assumptions and judgments on historical experience and on various other factors that we believe to be reasonable under the circumstances. Different assumptions and judgments would change the estimates used in the preparation of our condensed consolidated financial statements, which, in turn, could change the results from those reported. We evaluate our estimates, assumptions, and judgments on an ongoing basis. 
+ There have been no changes to our critical accounting policies and estimates during the three months ended March 31, 2022 as compared to those disclosed in our "Management's Discussion and Analysis of Financial Condition and Results of Operations" set forth in our Annual Report on Form 10-K filed with the SEC on February 23, 2022, except as below: 
+ Leases 
+ The Company determines whether an arrangement constitutes a lease and records lease liabilities and right-of-use (ROU) assets on its condensed consolidated balance sheets at the lease commencement date. Lease liabilities are measured based on the present value of the total lease payments not yet paid, discounted based on either the rate implicit in the lease or the Company's incremental borrowing rate. The incremental borrowing rate is based on an estimate of the Company's expected unsecured borrowing rate for its notes, adjusted for tenor and collateralized security features. We estimate the incremental borrowing rate using yields for maturities that are in line with the duration of the lease payments. 
+ Recent Accounting Pronouncements 
+ See Note 1 Business and Summary of Significant Accounting Policies to our condensed consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q for more information. 
+
+ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK 
+ We are exposed to certain market risks in the ordinary course of our business. Market risk represents the risk of loss that may impact our financial position due to adverse changes in financial market prices and rates. Our market risk exposure is primarily a result of fluctuations in foreign currency exchange rates and interest rates. 
+ Foreign Currency Exchange Risk 
+ The functional currency of our foreign subsidiaries is the U.S. dollar. The majority of our sales is derived in U.S. dollars. Our operating expenses incurred by our foreign subsidiaries are denominated in their respective local currencies, and remeasured at the exchange rates in effect on the transaction date. Additionally, fluctuations in foreign exchange rates may result in the recognition of transaction gains and losses in our condensed consolidated 
+ 35 
+
+statements of operations. Our condensed consolidated results of operations and cash flows are, therefore, subject to foreign exchange rate fluctuations, particularly changes in the Indian Rupee, British Pound and Euro, and may be adversely affected in the future due to changes in foreign exchange rates. Because the impact of foreign exchange rates has not been material to our operating results in the past, we have not entered into any derivative or hedging transactions to date. However, we may do so in the future if our exposure to foreign currency becomes more significant. 
+ Interest Rate Risk 
+ Our cash, cash equivalents, and marketable securities primarily consist of deposits held at financial institutions, highly liquid money market funds, and investments in U.S. treasury securities, U.S. government agency securities, corporate bonds, and commercial paper. We had cash and cash equivalents of 603.5 million and marketable securities of 594.3 million as of March 31, 2022. We do not enter into investments for trading and speculative purposes. The carrying amount of our cash equivalents reasonably approximate fair value, due to the maturities of three months or less of these instruments. Our investments are subject to market risk due to changes in interest rates, which may affect our interest income and the fair value of our investments. Fixed rate securities may have their market value adversely affected due to a rise in interest rates. Due in part to these factors, our future investment income may fall short of our expectations due to changes in interest rates or we may suffer losses in principal if we are forced to sell securities that decline in market value due to changes in interest rates. However, because we classify our marketable securities as available for sale, no gains or losses are recognized due to changes in interest rates unless such securities are sold prior to maturity or declines in fair value are determined to be other-than-temporary. 
+ Based on an interest rate sensitivity analysis we have performed as of March 31, 2022, a hypothetical 10 favorable or adverse movement in interest rates would not have a material effect in the combined market value of our cash, cash equivalents and marketable securities. 
+ 
+ ITEM 4. CONTROLS AND PROCEDURES 
+ Evaluation of Disclosure Controls and Procedures 
+ Based on our management s evaluation (with the participation of our principal executive officer and principal financial officer), as of the end of the period covered by this report, our principal executive officer and principal financial officer have concluded that our disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Exchange Act) are effective to ensure that information required to be disclosed by us in reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in SEC rules and forms and is accumulated and communicated to our management, including our principal executive officer and principal financial officer, as appropriate to allow timely decisions regarding required disclosure. 
+ Changes in Internal Control over Financial Reporting 
+ There were no changes in our internal control over financial reporting identified in connection with the evaluation required by Rules 13a-15(d) and 15d-15(d) of the Exchange Act during our most recent fiscal quarter that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 
+ Inherent Limitations on Effectiveness of Controls 
+ It should be noted that any system of controls, however well designed and operated, can provide only reasonable, and not absolute, assurance that the objectives of the system will be met. In addition, the design of any control system is based in part upon certain assumptions about the likelihood of future events. 
+ 36 
+
+PART II OTHER INFORMATION 
+ 
+ ITEM 1. LEGAL PROCEEDINGS 
+ From time to time, we are involved in various legal proceedings arising from the normal course of business activities. There are no pending or threatened legal proceedings at this time to which we are a party that, in our opinion, is likely to have a material adverse effect on our future financial results of operations. However, the results of litigation and claims are inherently unpredictable and regardless of the outcome, litigation can have an adverse impact on us because of costly defense and settlement expenses, diversion of management and employee resources to defend such claims and other factors. 
+ 
+ ITEM 1A. RISK FACTORS 
+ You should carefully consider the risks and uncertainties described under the section "Risk Factors" in Part I, Item 1A of our Annual Report on Form 10-K for the fiscal year ended December 31, 2021 filed with the SEC on February 23, 2022. as well as the other information in this Quarterly Report on Form 10-Q, including our unaudited condensed consolidated financial statements and Management s Discussion and Analysis of Financial Condition and Results of Operations before making an investment decision. These identified risks and uncertainties may have a material adverse effect on our business, financial condition, results of operations, and growth prospects. Additional risks and uncertainties that we are unaware of, or that we currently believe are not material, may also become important factors that affect our business. Our stock price could decline due to any of these risks, and you may lose all or part of your investment. There have been no material changes from the risks and uncertainties previously disclosed under the "Risk Factors" section in our Annual Report on Form 10-K for the fiscal year ended December 31, 2021. 
+ 
+ ITEM 2. UNREGISTERED SALES OF EQUITY SECURITIES AND USE OF PROCEEDS 
+ Unregistered Sales of Equity Securities 
+ None. 
+ Use of Proceeds 
+ None. 
+ 
+ ITEM 3. DEFAULTS UPON SENIOR SECURITIES 
+ Not applicable. 
+ 
+ ITEM 4. MINE SAFETY DISCLOSURES 
+ Not applicable. 
+ 
+ ITEM 5. OTHER INFORMATION 
+ Not applicable. 
+ 37 
+
+ITEM 6. EXHIBITS 
+ The documents listed in the Exhibit Index of this Quarterly Report on Form 10-Q are incorporated by reference or are filed with this Quarterly Report on Form 10-Q, in each case as indicated therein (numbered in accordance with Item 601 of Regulation S-K). 
+ Exhibit 
+ Number 
+ Exhibit Description Form File No. Exhibit Filing Date Filed Herewith 3.1 Amended and Restated Certificate of Incorporation. 
+ 8-K 001-40806 3.1 September 24, 2021 3.2 Amended and Restated Bylaws. 
+ S-1/A 333-259118 3.4 September 13, 2021 10.1 Freshworks Inc. 2022 Cash Incentive Plan 
+ X 31.1 Certification of Chief Executive Officer pursuant to Exchange Act Rules 13a-14(a) and 15d-14(a), as adopted pursuant to Section 302 of the Sarbanes-Oxley Act of 2002. 
+ X 31.2 Certification of Chief Financial Officer pursuant to Exchange Act Rules 13a-14(a) and 15d-14(a), as adopted pursuant to Section 302 of the Sarbanes-Oxley Act of 2002. 
+ X 32.1# 
+ Certification of Chief Executive Officer pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002. 
+ X 32.2# Certification of Chief Financial Officer pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002. 
+ X 101.INS XBRL Instance Document X 101.SCH XBRL Taxonomy Extension Schema Document X 101.CAL XBRL Taxonomy Extension Calculation Linkbase Document X 101.DEF XBRL Taxonomy Extension Definition Linkbase Document X 101.LAB XBRL Taxonomy Extension Label Linkbase Document X 101.PRE XBRL Taxonomy Extension Presentation Linkbase Document X 104 Cover Page Interactive Data File (formatted as inline XBRL and contained in Exhibit 101) X 
+ __________________ 
+ Indicates management contract or compensatory plan 
+ # The certifications attached as Exhibits 32.1 and 32.2 that accompany this Quarterly Report on Form 10-Q are not deemed filed with the SEC and are not to be incorporated by reference into any filing of the Registrant under the Securities Act of 1933, as amended, or the Exchange Act, whether made before or after the date of this Quarterly Report on Form 10-Q, irrespective of any general incorporation language contained in such filing. 
+
+38 
+
+SIGNATURES 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized. 
+ Freshworks Inc. Date: May 6, 2022 By: /s/ Rathna Girish Mathrubootham Rathna Girish Mathrubootham Chief Executive Officer and Chairman (Principal Executive Officer) 
+ 
+ Date: May 6, 2022 By: /s/ Tyler Sloat Tyler Sloat Chief Financial Officer (Principal Financial Officer and Principal Accounting Officer) 
+ 39

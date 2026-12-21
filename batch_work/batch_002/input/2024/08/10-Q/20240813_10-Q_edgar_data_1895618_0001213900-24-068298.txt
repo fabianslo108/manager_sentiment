@@ -1,0 +1,1726 @@
+0001213900-24-068298.txt : 20240813
+
+10-Q
+ 1
+ ea0210730-10q_gaxosai.htm
+ QUARTERLY REPORT
+
+UNITED STATES 
+
+SECURITIES AND EXCHANGE COMMISSION 
+
+Washington, D.C. 20549 
+
+FORM 
+
+(Mark One) 
+
+QUARTERLY REPORT UNDER SECTION 13 OR
+15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+
+For the quarterly period ended 
+
+or 
+
+TRANSITION REPORT UNDER SECTION 13 OR
+15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 
+
+For the transition period from ___________ to ___________ 
+
+Commission File Number: 
+
+(Exact name of registrant as specified in its charter) 
+
+(State or other jurisdiction of 
+incorporation or organization) (IRS Employer 
+Identification No.) , (Address of principal executive offices) (Zip Code) 
+
+(Registrant s telephone number, including area code) 
+
+Not applicable 
+
+(Registrant s former name, former address
+and former fiscal year, if changed since last report) 
+
+Securities registered pursuant to Section 12(b)
+of the Exchange Act: 
+
+Title of each class Trading Symbol(s) Name of exchange on which registered The Stock Market LLC 
+
+Indicate by check mark whether the registrant
+(1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months
+(or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements
+for the past 90 days. No 
+
+Indicate by check mark whether the registrant
+has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T 232.405
+of this chapter) during the preceding 12 months (or for such shorter period that the registration was required to submit such files).
+ No 
+
+Indicate by check mark whether the registrant
+is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company or an emerging growth company.
+See the definitions of large accelerated filer, accelerated filer, smaller reporting company 
+and emerging growth company in Rule 12b-2 of the Exchange Act. 
+
+Large accelerated filer Accelerated filer Smaller reporting company Emerging growth company 
+
+If an emerging growth company, indicate by check
+mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting
+standards provided pursuant to Section 13(a) of the Exchange Act. 
+
+Indicate by check mark whether the registrant
+is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes No 
+
+As of August 13, 2024, there were 
+shares of common stock, par value 0.0001 per share, issued and outstanding. 
+
+GAXOS.AI INC. 
+FORM 10-Q 
+JUNE 30, 2024 
+
+TABLE OF CONTENTS 
+
+Page 
+ 
+ PART I - FINANCIAL INFORMATION 
+
+Item 1. 
+ Financial Statements 
+ 
+ 1 
+
+Balance Sheets as of June 30, 2024 (Unaudited) and December 31, 2023 
+ 
+ 1 
+
+Statements of Operations and Comprehensive Loss - For the Three and Six Months Ended June 30, 2024 and 2023 (Unaudited) 
+ 
+ 2 
+
+Statements of Changes in Stockholders Equity - For the Three and Six Months Ended June 30, 2024 and 2023 (Unaudited) 
+ 
+ 3 
+
+Statements of Cash Flows - For the Six Months Ended June 30, 2024 and 2023 (Unaudited) 
+ 
+ 4 
+
+Notes to Financial Statements (Unaudited) 
+ 
+ 5 
+ 
+ Item 2. 
+ Management s Discussion and Analysis of Financial Condition and Results of Operations 
+ 
+ 16 
+ 
+ Item 3. 
+ Quantitative and Qualitative Disclosures About Market Risk 
+ 
+ 21 
+ 
+ Item 4. 
+ Controls and Procedures 
+ 
+ 21 
+
+PART II - OTHER INFORMATION 
+
+Item 1. 
+ Legal Proceedings 
+ 
+ 22 
+ 
+ Item 1A. 
+ Risk Factors 
+ 
+ 22 
+ 
+ Item 2. 
+ Unregistered Sales of Equity Securities and Use of Proceeds 
+ 
+ 22 
+ 
+ Item 3. 
+ Defaults Upon Senior Securities 
+ 
+ 22 
+ 
+ Item 4. 
+ Mine Safety Disclosures 
+ 
+ 22 
+ 
+ Item 5. 
+ Other Information 
+ 
+ 22 
+ 
+ Item 6. 
+ Exhibits 
+ 
+ 23 
+
+SIGNATURE 
+
+24 
+
+- i - 
+
+CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS 
+
+This Quarterly Report on Form 10-Q contains certain
+forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the Securities Act ),
+and Section 21E of the Securities Exchange Act of 1934, as amended (the Exchange Act ). Any statements in this Quarterly
+Report on Form 10-Q about our expectations, beliefs, plans, objectives, assumptions or future events or performance are not historical
+facts and are forward-looking statements. These statements are often, but not always, made through the use of words or phrases such as
+ believe, will, expect, anticipate, estimate, intend, 
+ plan and would. For example, statements concerning financial condition, possible or assumed future results
+of operations, growth opportunities, industry ranking, plans and objectives of management, markets for our common stock and future management
+and organizational structure are all forward-looking statements. Forward-looking statements are not guarantees of performance. They involve
+known and unknown risks, uncertainties and assumptions that may cause actual results, levels of activity, performance or achievements
+to differ materially from any results, levels of activity, performance or achievements expressed or implied by any forward-looking statement. 
+
+Any forward-looking statements are qualified in
+their entirety by reference to the risk factors discussed throughout this Quarterly Report on Form 10-Q. Some of the risks, uncertainties
+and assumptions that could cause actual results to differ materially from estimates or projections contained in the forward-looking statements
+include, but are not limited to: 
+
+our ability to obtain additional funds for our operations; 
+
+our financial performance, including our revenues, cost of revenues, operating expenses, and our ability to attain and sustain profitability; 
+
+our ability to attract and retain users; 
+
+our ability to attract and retain advertisers; 
+
+our ability to compete effectively with existing competitors and new market entrants; 
+
+our ability to successfully expand in our existing markets and penetrate new markets; 
+
+our expectations regarding the time during which we will be an emerging growth company under the Jumpstart Our Business Startups Act, or JOBS Act; 
+
+our ability to effectively manage our growth, and future expenses; 
+
+our ability to maintain, protect, and enhance our intellectual property; 
+
+our ability to comply with modified or new laws and regulations applying to our business, competitors and industry; 
+
+our ability to attract and retain qualified key management and technical personnel; 
+
+other risks and uncertainties, including those listed under the caption Risk Factors. 
+
+The foregoing list sets forth some, but not all,
+of the factors that could affect our ability to achieve results described in any forward-looking statements. You should read this Quarterly
+Report on Form 10-Q and the documents that we reference herein and have filed as exhibits to the Quarterly Report on Form 10-Q, completely
+and with the understanding that our actual future results may be materially different from what we expect. You should assume that the
+information appearing in this Quarterly Report on Form 10-Q is accurate as of the date hereof. Because the risk factors referred to on
+page 4 of our Annual Report on Form 10-K for the year ended December 31, 2023 could cause actual results or outcomes to differ materially
+from those expressed in any forward-looking statements made by us or on our behalf, you should not place undue reliance on any forward-looking
+statements. Further, any forward-looking statement speaks only as of the date on which it is made, and except as required by law, we undertake
+no obligation to update any forward-looking statement to reflect events or circumstances after the date on which the statement is made
+or to reflect the occurrence of unanticipated events. New factors emerge from time to time, and it is not possible for us to predict which
+factors will arise. In addition, we cannot assess the impact of each factor on our business or the extent to which any factor, or combination
+of factors, may cause actual results to differ materially from those contained in any forward-looking statements. We qualify all of the
+information presented in this Quarterly Report on Form 10-Q, and particularly our forward-looking statements, by these cautionary statements. 
+
+- ii - 
+
+PART I - FINANCIAL INFORMATION 
+
+ITEM 1. FINANCIAL STATEMENTS 
+
+GAXOS.AI INC. 
+
+BALANCE SHEETS 
+
+June 30, 
+ December 31, 
+
+2024 
+ 2023 
+
+(Unaudited) 
+
+ASSETS 
+
+CURRENT ASSETS: 
+
+Cash 
+
+Short-term investments, at fair value 
+
+Investment in equity securities, at fair value 
+ 
+ -
+
+Accounts receivable 
+ -
+
+Prepaid expenses and other current assets 
+
+Total Current Assets 
+
+LONG-TERM ASSETS: 
+
+Property and equipment, net 
+
+Intangible assets, net 
+ 
+ -
+
+Digital currencies 
+
+Total Long-Term Assets 
+
+TOTAL ASSETS 
+
+LIABILITIES AND STOCKHOLDERS EQUITY 
+
+CURRENT LIABILITIES: 
+
+Accounts payable 
+
+Accrued expenses 
+
+Total Current Liabilities 
+
+Total Liabilities 
+
+Commitments and Contingencies (See Note 7) 
+
+STOCKHOLDERS EQUITY: 
+
+Preferred stock; par value ; shares authorized; No shares issued and outstanding on June 30, 2024 and December 31, 2023 
+ -
+ 
+ -
+
+Common stock; par value : shares authorized; and share issued and outstanding on June 30, 2024 and December 31, 2023, respectively 
+
+Additional paid-in capital 
+
+Accumulated other comprehensive (loss) income 
+
+Accumulated deficit 
+
+Total Stockholders Equity 
+
+Total Liabilities and Stockholders Equity 
+
+See accompanying notes to unaudited financial statements. 
+
+- 1 - 
+
+GAXOS.AI INC. 
+
+STATEMENTS OF OPERATIONS AND COMPREHENSIVE LOSS 
+
+(Unaudited) 
+
+For the Three Months Ended 
+ For the Six Months Ended 
+
+June 30, 
+ June 30, 
+
+2024 
+ 2023 
+ 2024 
+ 2023 
+
+REVENUES 
+ -
+ 
+ -
+
+-
+
+OPERATING EXPENSES: 
+
+Research and development 
+
+General and administrative 
+
+Impairment loss 
+ -
+
+-
+
+Total Operating Expenses 
+
+LOSS FROM OPERATIONS 
+
+OTHER INCOME: 
+
+Interest income 
+
+Realized gain on short-term investments 
+ -
+ 
+ -
+
+-
+
+Total other income 
+
+NET LOSS 
+
+COMPREHENSIVE LOSS: 
+
+Net loss 
+
+Other comprehensive income: 
+
+Unrealized (loss) income on short-term investments 
+
+Comprehensive loss 
+
+NET LOSS PER COMMON SHARE: 
+
+Basic and diluted
+
+WEIGHTED AVERAGE COMMON SHARE OUTSTANDING: 
+
+Basic and diluted
+
+See accompanying notes to unaudited financial statements. 
+
+- 2 - 
+
+GAXOS.AI INC. 
+
+STATEMENTS OF CHANGES IN STOCKHOLDERS 
+EQUITY 
+
+FOR THE THREE AND SIX MONTHS ENDED JUNE 30,
+2024 AND 2023 
+
+(Unaudited) 
+
+Additional 
+ Accumulated
+ Other 
+ 
+ Total 
+
+Preferred
+ Stock 
+ Common
+ Stock 
+ Paid-in 
+ Comprehensive 
+ Accumulated 
+ Stockholders 
+
+#
+ of Shares 
+ Amount 
+ # of Shares 
+ Amount 
+ Capital 
+ Income 
+ Deficit 
+ Equity 
+
+Balance,
+ December 31, 2023 
+ - 
+ - 
+
+Common
+ shares and warrants issued for cash, net 
+ - 
+ - 
+
+- 
+ - 
+
+Sale
+ of pre-funded warrants for cash 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+ - 
+
+Purchase
+ and cancellation of treasury stock 
+ - 
+ - 
+
+- 
+ - 
+
+Accretion
+ of stock option expense 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+ - 
+
+Rounding
+ shares from reverse split 
+ - 
+ - 
+ 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+Accumulated
+ other comprehensive gain - short-term investments 
+ - 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+
+Net
+ loss 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+Balance,
+ March 31, 2024 
+ - 
+ - 
+
+Common
+ shares issued for warrant exercise 
+ - 
+ - 
+
+- 
+ - 
+
+Accretion
+ of stock option expense 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+ - 
+
+Accumulated
+ other comprehensive gain - short-term investments 
+ - 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+
+Net
+ loss 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+Balance,
+ June 30, 2024 
+ - 
+ - 
+
+Additional 
+ Accumulated
+ Other 
+ 
+ Total 
+
+Preferred
+ Stock 
+ Common
+ Stock 
+ Paid-in 
+ Comprehensive 
+ Accumulated 
+ Stockholders 
+
+#
+ of Shares 
+ Amount 
+ # of Shares 
+ Amount 
+ Capital 
+ Income 
+ Deficit 
+ Equity 
+
+Balance, December
+ 31, 2022 
+ - 
+ - 
+
+- 
+
+Common shares
+ issued for cash 
+ - 
+ - 
+
+- 
+ - 
+
+Accretion
+ of stock option expense 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+ - 
+
+Accumulated
+ other comprehensive gain - short-term investments 
+ - 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+
+Net
+ loss 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+Balance, March 31, 2023 
+ - 
+ - 
+
+Purchase
+ and cancellation of treasury stock 
+ - 
+ - 
+
+- 
+ - 
+
+Accretion
+ of stock option expense 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+ - 
+
+Accumulated
+ other comprehensive gain - short-term investments 
+ - 
+ - 
+ - 
+ - 
+ - 
+ 
+ - 
+
+Net
+ loss 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+Balance,
+ June 30, 2023 
+ - 
+ - 
+
+See accompanying notes to unaudited financial statements. 
+
+- 3 - 
+
+GAXOS.AI INC. 
+
+STATEMENTS OF CASH FLOWS 
+
+(Unaudited) 
+
+For the Six Months Ended 
+
+June 30, 
+
+2024 
+ 2023 
+
+CASH FLOWS FROM OPERATING ACTIVITIES: 
+
+Net loss 
+
+Adjustments to reconcile net loss to net cash used in operating activities: 
+
+Amortization expense 
+
+Stock-based compensation 
+
+Impairment loss 
+ -
+
+Realized gain on short-term investments 
+ 
+ -
+
+Non-cash transaction fees 
+ 
+ -
+
+Change in operating assets and liabilities: 
+
+Accounts receivable 
+ 
+ -
+
+Prepaid expenses and other current assets 
+
+Accounts payable 
+
+Accrued expenses 
+
+NET CASH USED IN OPERATING ACTIVITIES 
+
+CASH FLOWS FROM INVESTING ACTIVITIES: 
+
+Purchase of short-term investments 
+
+Purchase of equity securities 
+ 
+ -
+
+Proceeds from sale of short-term investments 
+ 
+ -
+
+Increase in capitalized internal-use software development costs 
+ 
+ -
+
+Purchase of intangible asset 
+ 
+ -
+
+NET CASH PROVIDED BY (USED IN) INVESTING ACTIVITIES 
+
+CASH FLOWS FROM FINANCING ACTIVITIES: 
+
+Proceeds from the sale of common stock 
+
+Proceeds from exercise of pre-funded warrants 
+ 
+ -
+
+Proceeds from sale of pre-funded warrants 
+ 
+ -
+
+Purchase and cancellation of treasury shares 
+
+NET CASH PROVIDED BY FINANCING ACTIVITIES 
+
+NET INCREASE IN CASH 
+
+CASH, beginning of period 
+
+CASH, end of period 
+
+SUPPLEMENTAL DISCLOSURE OF CASH FLOW INFORMATION 
+
+Cash paid for: 
+
+Interest 
+ -
+ 
+ -
+
+Income taxes 
+ -
+ 
+ -
+
+SUPPLEMENTAL DISCLOSURE OF NON-CASH INVESTING AND FINANCING ACTIVITIES: 
+
+Reclassification of deferred offering costs to equity 
+ -
+
+Unrealized (loss) income on short-term investments 
+
+See accompanying notes to unaudited financial statements. 
+
+- 4 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+The Certificate of Amendment and the reverse stock split became effective on March 7, 2024. All share and per share data in the
+accompanying financial statements have been retroactively adjusted to reflect the effect of the Reverse Stock Split. 
+
+, had short-term investments of , and had working capital of . During
+the six months ended June 30, 2024, the Company used net cash in operations of . On March 13, 2024, the Company entered into
+a securities purchase agreement (the Purchase Agreement with an institutional investor the Purchaser for the issuance and sale in a private placement (the Private Placement ). In connection with this Private Placement, the
+Company raised aggregate gross proceeds of and received net proceeds of , net of offering costs of and legal
+fees of (See Note 6). 
+
+- 5 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+-
+ 
+ -
+
+-
+ 
+ -
+
+Equity securities 
+ -
+ 
+ -
+
+-
+ 
+ -
+ 
+ -
+
+-
+
+Balance, end of period 
+ 
+ -
+
+shares of common equity securities of one entity, Dragon Interactive Corporation, a security without a readily determinable
+fair value. On May 16, 2024, the Company purchased common shares of Dragon Interactive Corporation for . 
+
+- 6 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+of cash in excess of FDIC limits of . 
+
+, respectively, and for the six months ended June 30, 2024 and 2023, the Company did not recognize any bad debt expense. 
+
+and of
+unrealized (loss) income on short-term investments as a component of other comprehensive loss for the six months ended June 30, 2024 and
+2023, respectively. During the six months ended June 30, 2024 and 2023, the Company recognized a gain on sale of short-term investments
+of and , respectively. 
+
+units of Polygon (MATIC), an Ethereum token. As of December 31, 2023, the Company s digital
+currencies consisted of units of Polygon (MATIC), an Ethereum token. 
+
+- 7 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+years, less any impairment charges. 
+
+- 8 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+Stock options 
+
+Total 
+
+- 9 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+Total short-term investments 
+
+Total short-term investments 
+
+Investment in Equity Securities, at Fair Value 
+
+-
+
+Balance, end of period 
+ 
+ -
+
+On June 30, 2024, investment in equity securities,
+at fair value consisted of shares of common equity securities of one entity, Dragon Interactive Corporation. On May 16, 2024,
+the Company purchased common shares of Dragon Interactive Corporation for . 
+
+years Less: accumulated amortization 
+
+During the six months ended June 30, 2024 and
+2023, internal-use software development costs of and have been capitalized into property and equipment and are being amortized
+over months, respectively. For the six months ended June 30, 2024 and 2023, amortization of capitalized internal-use software development
+costs amounted to and , respectively. 
+
+years -
+ Less: accumulated amortization -
+ -
+
+- 10 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+, and during the
+year ended December 31, 2023, the Company recorded an impairment loss of , which was included in operating expenses. 
+
+On March 4, 2024, the Company entered into a Purchase
+Agreement with a third party to acquire certain technology and computer code. The Purchase Agreement grants the Company a perpetual, worldwide,
+non-exclusive, non-transferable, royalty free, fully paid license to (a) modify and create derivative works from certain technology and
+related codebase including, but not limited to, Habit-tracking Module, Administrative Panel, and related computer
+code. The aggregate purchase price was and is included in intangible assets on the accompanying balance sheet. The purchase price
+of was payable in 4 monthly installments of , beginning on March 15, 2024. 
+
+For the six months ended June 30, 2024 and 2023,
+amortization of intangible assets based on an estimated useful life of years, including amortization expense related to the License
+Agreement prior to the impairment loss as discussed above, amounted to and , respectively. 
+
+2026 
+
+2027 
+
+2028 
+
+2029 
+
+shares
+of its par value preferred stock. The Company s board of directors will have the authority to fix and determine the relative
+rights and preferences of preferred shares, as well as the authority to issue such shares, without further stockholder approval. As of
+June 30, 2024 and December 31, 2023, no preferred shares have been designated and no preferred shares were issued and outstanding. 
+
+Common Stock 
+
+2023 Stock Repurchase Plan 
+
+On March 20, 2023, the Board of Directors of the
+Company approved a stock repurchase program authorizing the purchase of up to of the Company s common stock until December
+31, 2023 (the 2023 Stock Repurchase Program ). On January 1, 2024, the Board of Directors of the Company approved an extension
+of the previously announced stock repurchase program authorizing the purchase of up to of the Company s common stock until
+March 31, 2024. In connection with the 2023 Stock Repurchase Program, from January 1, 2024 to March 31, 2024, the Company purchased and
+cancelled shares of its common stock for , or at an average price of per share, and during the six months ended June
+30, 2023, the Company purchased and cancelled shares of its common stock for , or at an average price of per share 
+
+Initial Public Offering 
+
+On February 17, 2023, the Company completed the
+IPO and sold shares of its common stock at a price to the public of per share for gross proceeds of . The Company
+received net proceeds of which is net of offering expenses of . Additionally, the Company reclassified deferred offering
+costs of which were paid and deferred as of December 31, 2022 as a charge to additional paid in capital as equity issuance costs.
+In connection with the IPO, the Company issued warrants to the placement agent. The warrants are exercisable at per share
+and expire on . The fair value of these warrant of was estimated on the date of grant using the Black-Scholes
+option-pricing model with the following weighted-average assumptions: dividend yield of ; expected volatility of ; risk-free interest
+rate of ; and an estimated holding period of years. These warrants had no financial statement impact as they were considered to
+be equity issuance costs. 
+
+- 11 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+shares
+of the Company s common stock, (ii) series A warrants to purchase up to shares of the Company s common stock (the
+ Series A Warrants ), and (iii) series B warrants to purchase up to shares of the Company s common stock (the
+ Series B Warrants and together with the Series A Warrants, the Common Warrants ). The purchase price of each
+Unit consisted of one share of the Company s common stock and associated Common Warrants, was per Unit for aggregate gross
+proceeds of . Additionally, the Company sold pre-funded warrants to purchase up to shares of the Company s common
+stock (the Pre-Funded Warrants ). Pre-funded Warrants are a type of warrant that allows the warrant holder to purchase a
+specified number of a company s securities at a nominal exercise price. The purchase price of each Pre-Funded Warrant was 
+for aggregate gross proceeds of . In connection with this Private Placement, the Company raised aggregate gross proceeds of
+ and received net proceeds of , net of offering costs paid to the placement agent (see below) of and legal
+fees of , which were charged to additional paid-in capital against the gross proceeds. The Company is using the net proceeds received
+from the Private Placement for general corporate purposes and working capital. 
+
+The Common Warrants are exercisable immediately
+upon issuance at an exercise price of per share. The Series A Warrants will expire from the date of issuance
+and the Series B Warrants will expire from the date of issuance. The Pre-Funded Warrants are exercisable immediately
+upon issuance at a nominal exercise price of and may be exercised at any time until the Pre-Funded Warrants are exercised in full.
+A holder of Pre-Funded Warrants or Common Warrants (together with its affiliates) may not exercise any portion of a warrant to the extent
+that the holder would own more than (or, at the election of the holder of the Company s outstanding Common Stock immediately
+after exercise. 
+
+In connection with the Private Placement, the
+Company entered into a registration rights agreement (the Registration Rights Agreement ), dated as of March 13, 2024, with
+the Purchaser, pursuant to which the Company agreed to prepare and file a registration statement with the Securities and Exchange Commission
+(the SEC registering the resale of the securities issued in the Private Placement no later than 30 days after the
+date of the Registration Rights Agreement, and to use its best efforts to have the registration statement declared effective as promptly
+as practical thereafter, and in any event no later than 60 days following the date of the Registration Rights Agreement (or 90 days following
+the date of the Registration Rights Agreement in the event of a full review by the SEC). 
+
+H.C. Wainwright Co., LLC Wainwright acted as the Company s exclusive placement agent in connection with the Private Placement, pursuant to that certain engagement letter,
+dated as of March 7, 2024 and as amended on March 13, 2024, between the Company and Wainwright (the Engagement Letter ).
+Pursuant to the Engagement Letter, the Company paid Wainwright (i) a total cash fee equal to of the aggregate gross proceeds of the
+Private Placement and (ii) a management fee of of the aggregate gross proceeds of the Private Placement. In addition, the Company
+agreed to pay Wainwright certain expenses and issued to Wainwright or its designees warrants (the Placement Agent Warrants to purchase up to an aggregate of shares of the Company s common stock at an exercise price equal to per share. The
+Placement Agent Warrants are exercisable immediately upon issuance and have a term of exercise equal to five and a half years from the
+date of issuance. The fair value of the Placement Agent Warrants of was calculated using the Binomial Lattice valuation model,
+which is considered an offering cost and is netted against the net proceeds received. In addition, pursuant to the Engagement Letter,
+the Company agreed that upon any exercise for cash of any privately placed warrants issued to investors in an offering covered by the
+Engagement Letter, the Company shall (i) pay Wainwright a cash fee of and a management fee of of the aggregate gross exercise
+paid in cash with respect thereto, and (ii) issue warrants to purchase that number of shares of common stock equal to of the aggregate
+number of shares of common stock underlying the warrants that were exercised. 
+
+years 
+ 
+ Volatility 
+
+Risk free interest rate 
+
+- 12 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+common shares in connection with the exercise of pre-funded warrants for net proceeds of . 
+
+2022 Equity Incentive Plan 
+
+On March 30, 2022, the Company s Board
+of Directors authorized and adopted the 2022 Equity Incentive Plan (the 2022 Plan and reserved shares of common
+stock for issuance thereunder. The 2022 Plan was approved by shareholders on March 30, 2022. The 2022 Plan s purpose is to encourage
+ownership in the Company by employees, officers, directors and consultants whose long-term service the Company considers essential to
+its continued progress and, thereby, encourage recipients to act in the stockholders interest and share in the Company s
+success. The 2022 Plan provides for the issuance of incentive stock options, non-statutory stock options, stock appreciation rights SARs ),
+restricted stock, restricted stock units RSUs ), and other stock-based awards. 
+
+Stock Options 
+
+On February 14, 2023, the Company granted aggregate
+stock options to purchase of the Company s common stock at an exercise price of per share to the Company s chief
+executive officer, an executive officer, and employee and consultants pursuant to the 2022 Equity Incentive Plan. The grant date of the
+stock options was February 14, 2023 and the options expire on . The stock options were valued at on the grant date using a Black-Scholes option pricing model which
+will be recognized as stock-based compensation expense over the vesting period. 
+
+On March 6, 2023, the Company granted stock options
+to purchase of the Company s common stock at an exercise price of per share to the Company s board of directors
+pursuant to the 2022 Equity Incentive Plan. The grant date of the stock options was March 6, 2023 and the options expire on March 6, 2028.
+The options vest on the one-year anniversary of the stock option grant on March 6, 2024. The stock options were valued at the grant
+date using a Black-Scholes option pricing model which will be recognized as stock-based compensation expense over the vesting period.
+The stock options were valued at on the grant date using a Black-Scholes option pricing model which will be recognized as stock-based
+compensation expense over the vesting period. 
+
+On March 5, 2024, the Company granted stock options
+to purchase an aggregate of stock options to each director) shares of the Company s common stock at an exercise price
+of per share to the Company s board of directors pursuant to the 2022 Equity Incentive Plan. The grant date of the stock options
+was March 5, 2024 and the options expire on March 5, 2029. The options vest on the one-year anniversary of the stock option grant on March
+5, 2025. The stock options were valued on the grant date at an aggregate fair value of using a Black-Scholes option pricing
+model which will be recognized as stock-based compensation expense over the vesting period. 
+
+On March 7, 2024, the Company entered into Advisory
+Board Agreements (the Advisory Agreements with three members of the Company s Medical Advisory Board. In connection with
+the Advisory Agreements, each medical Board member shall be paid an annual cash fee of paid quarterly, and Company shall grant
+each Medical Advisory Board member stock options to purchase shares of the Company s common stock. On May 28, 2024, the Company
+granted these options for an aggregate of stock options at an exercise price of per share to the Company s Advisory
+board pursuant to the 2022 Equity Incentive Plan. The grant date of the stock options was May 28, 2024 and the options expire on May 28,
+2029. The options vest immediately and the remainder vest quarterly. The stock options were valued on the grant date at an aggregate
+fair value of using a Black-Scholes option pricing model which will be recognized as stock-based professional fees over the vesting
+period. 
+
+to years 
+ to years 
+ 
+ Volatility 
+ to 
+ to 
+ 
+ Risk free interest
+ rate 
+ to 
+ to 
+
+- 13 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+and , respectively, which has been
+reflected in general and administrative expenses on the statements of operations and comprehensive loss. As of June 30, 2024, a balance
+of remains to be expensed over future vesting periods related to unvested stock options issued for services to be expensed over
+a weighted average period of years. 
+
+Granted -
+ Balance on June 30, 2024 Options exercisable on June 30, 2024 Weighted average fair value of options granted during the period - - 
+
+On June 30, 2024, the aggregate intrinsic value
+of options outstanding was . 
+
+Stock Warrants 
+
+In connection with the IPO, in February 2023,
+the Company issued fully vested warrants to the placement agent. The warrants are exercisable at per share and expire on
+February 14, 2028. The warrants were considered equity issuance costs; therefore, there was no financial statement impact for the grant
+during the year ended December 31, 2023. 
+
+On March 13, 2024, the Company entered into a
+Purchase Agreement with the Purchaser for the issuance and sale in the Private Placement of aggregate Units consisting of (i) 
+shares of the Company s common stock, (ii) the Series A Warrants to purchase up to shares of the Company s common
+stock, and (iii) the Series B Warrants to purchase up to shares of the Company s common stock, and together with the Series
+A Warrants, the Common Warrants. Additionally, the Company sold the Pre-Funded Warrants to purchase up to shares of the Company s
+common stock. Pre-funded Warrants are a type of warrant that allows the warrant holder to purchase a specified number of a company s
+securities at a nominal exercise price. The Common Warrants are exercisable immediately upon issuance at an exercise price of per
+share. The Series A Warrants will expire from the date of issuance and the Series B Warrants will expire from the date of issuance. The Pre-Funded Warrants are exercisable immediately upon issuance at a nominal exercise price of 
+and may be exercised at any time until the Pre-Funded Warrants are exercised in full. A holder of Pre-Funded Warrants or Common Warrants
+(together with its affiliates) may not exercise any portion of a warrant to the extent that the holder would own more than (or,
+at the election of the holder of the Company s outstanding Common Stock immediately after exercise. 
+
+Additionally, in connection with the Private Placement,
+the Company issued placement agent warrants, which are exercisable for a period of five and one-half years from the issuance date
+at an original exercise price of per share. The fair value of the Placement Agent Warrants of was calculated using the
+Binomial Lattice valuation model, which is considered an offering cost and is netted against the net proceeds received (See Private Placement
+above). 
+
+- 14 - 
+
+GAXOS.AI INC. 
+
+NOTES TO FINANCIAL STATEMENTS 
+
+June 30, 2024 
+
+(Unaudited) 
+
+-
+ Granted -
+ -
+ Exercised -
+ -
+ Balance Outstanding, June 30, 2024 Exercisable, June 30, 2024 
+
+payable in equal installments in accordance with the Company s standard
+payroll policies. Additionally, on February 14, 2023, the board of directors approved the issuance of stock options, with immediate vesting,
+to Mr. Mats to purchase up to shares of common stock under the Company s 2022 Equity Incentive Plan (see Note 6). Mr. Mats
+shall also be eligible to receive an annual cash bonus in an amount up to 2x his then-current base salary if the Company meets or
+exceeds criteria to be adopted by the compensation committee annually. 
+
+- 15 - 
+
+ITEM 2. MANAGEMENT S DISCUSSION AND ANALYSIS
+OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+
+You should read the following discussion and
+analysis of our financial condition and plan of operations together with Summary Financial Data and our financial statements
+and the related notes appearing elsewhere in this Quarterly Report on Form 10-Q and the audited financial statements and related notes
+for the year ended December 31, 2023 included in our Annual Report on Form 10-K filed with the Securities Exchange Commission, or SEC.
+In addition to historical information, this discussion and analysis contains forward-looking statements that involve risks,
+uncertainties and assumptions. Our actual results may differ materially from those discussed below. Factors that could cause or contribute
+to such differences include, but are not limited to, those identified below, and those discussed in the section titled Risk Factors 
+included in our Annual Report on Form 10-K as filed with the SEC. All amounts in this report are in U.S. dollars, unless otherwise
+noted. 
+
+We are a technology-based company that is developing
+applications aimed at redefining the way we utilize artificial intelligence AI to optimize the user experience. We are
+committed to addressing the need for AI solutions in both health and entertainment. 
+
+Gaxos Gaming 
+
+Our flagship product is our gaming platform called
+ Gaxos (the Platform or Gaxos Gaming ), created with a vision to develop, design, acquire, and
+manage conventional games and to combine these games with unconventional game mechanisms, such as the ability for gamers and developers
+to utilize artificial intelligence to create and design in-game features, as well as to mint unique in-game features, such as skins,
+characters, weapons, gear, levels, and virtual lands, in the form of non-fungible tokens, or NFTs, that will allow
+users to have unique experiences and more control over in-game assets. 
+
+In 2023, we launched our own proprietary games
+that are simple and fun to play, and that offer gamers the ability to utilize AI to personalize their gaming experience as well as to
+mint their own affordable NFTs, with unique and exclusive features, that can be utilized across the network of games and platform that
+we intend to build. As of December 31, 2023, we have launched four games, Space Striker AI, Brawl Bots, BattleFleet AI, and Jigsaw Puzzle
+AI. Space Striker AI allows players to engage in a captivating storyline and exciting retro shooting space action in the players AI-generated
+spaceship. Players can fuse crystals to upgrade their ship parts to craft, clash and conquer the galaxy all within a dynamic free-to-play
+economy. Brawl Bots immerses users in high-octane battles in real time against other players, in solo play or teams. Each player gets
+to control their own exclusive Bot character, ensuring a personalized gaming experience. BattleFleet AI is a take on the classic Battleship
+game with AI elements that allow gamers to design their ships. Jigsaw Puzzle AI lets gamers solve preloaded jigsaw puzzles as well as
+design and solve new jigsaw puzzles using AI. 
+
+We expect to launch more games in 2024. We have
+a pipeline of games in various stages of development. We plan to methodically launch games based on research and market data. 
+
+In addition to launching our own proprietary games,
+Gaxos Gaming is developing an artificial intelligence solution for game developers and studios. The solution is intended to offer a transformative
+generative AI service that empowers the gaming industry to create without limits through dynamic content generation, seamless integration,
+and personalized solutions. Key features of the product will be: 
+
+- AI-Powered
+Creativity: Reduces creative asset development time from hours to minutes, transforming artistic visions into reality with ease. 
+
+- Seamless
+Integration: With plug-and-play functionality for Unity and upcoming support for Unreal Engine, integration is effortless into existing
+workflows. 
+
+- Dynamic
+Content Generation: User-Generated-Ai-Content UGAiC feature offers new experiences with each playthrough by letting gamers
+use AI in real time, fostering a dynamic gaming environment. 
+
+- Customized
+Solutions: From personalized AI models and templates to expert consulting services, offering to include custom solutions to meet unique
+needs of each developer. 
+
+We expect to launch the artificial intelligence
+solution in Q3 of 2024. 
+
+Gaxos Health 
+
+Recently, we began to develop a new initiative,
+Gaxos Health, which is dedicated to revolutionizing personal health and wellness by developing a suite of innovative AI-powered health
+optimization solutions. Gaxos Health will integrate AI-driven insights with individual biometric data and health goals to create web and
+application based personalized wellness strategies for users. We believe that this cutting-edge approach will redefine preventative medicine,
+offering unparalleled personalization in health and wellness. Gaxos Health solutions will analyze a wide range of health data to provide
+tailored wellness plans and address the growing demand for personalized health solutions. We believe that this technology is not just
+a step but a leap forward in empowering individuals to take control of their health and longevity with AI s precision and intelligence. 
+
+We expect to launch the AI-powered health optimization
+product in the second half of 2024. 
+
+- 16 - 
+
+Basis of Presentation 
+
+The unaudited financial statements contained herein
+have been prepared in accordance with U.S. Generally Accepted Accounting Principles US GAAP and the requirements of the
+Securities and Exchange Commission SEC ). 
+
+Use of Estimates 
+
+The preparation of financial statements in conformity
+with US GAAP requires management to make estimates and assumptions that affect reported amounts of assets and liabilities, disclosure
+of contingent assets and liabilities at the date of the financial statements, and the reported amounts of revenues and expenses during
+the reporting period. Actual results could differ from those estimates. Significant estimates in the accompanying financial statements
+include valuation of intangible assets and other long-lived assets, estimates of deferred tax valuation allowances and the fair value
+of stock options issued for services. 
+
+Critical Accounting Estimates 
+
+Critical accounting estimates are those estimates
+made in accordance with generally accepted accounting principles that involve a significant level of estimation uncertainty and have had
+or are reasonably likely to have a material impact on our financial condition or results of operations. We consider the following to be
+critical accounting estimates. 
+
+Intangible assets 
+
+Intangible assets, consisting of software licenses
+and technology licenses, are carried at cost less accumulated amortization, computed using the straight-line method over the estimated
+useful life of 5 years, less any impairment charges. 
+
+Stock-based compensation 
+
+Stock-based compensation is accounted for based
+on the requirements of ASC 718 Compensation Stock Compensation , which requires recognition in the financial
+statements of the cost of employee, non-employee and director services received in exchange for an award of equity instruments over the
+period the employee or director is required to perform the services in exchange for the award (presumptively, the vesting period). The
+ASC also requires measurement of the cost of employee and director services received in exchange for an award based on the grant-date
+fair value of the award. The Company has elected to account for forfeitures as they occur. 
+
+Capital Expenditures 
+
+We do not have any contractual obligations for
+ongoing capital expenditures at this time. We do, however, purchase equipment and software necessary to conduct our operations on an as
+needed basis. 
+
+Results of Operations 
+
+Comparison of Our Results of Operations
+for the Three and Six Months Ended June 30, 2024 and 2023 . 
+
+Revenue 
+
+During the three months ended June 30, 2024 and
+2023, we did not generate any revenues from operations. Once we achieve a critical mass of users, we plan to offer new features and to
+charge fees in order to generate revenues from these added features. During the six months ended June 30, 2024 and 2023, we generated
+revenue of 19 and 0, respectively. Once we achieve a critical mass of users, we plan to offer new features and to charge fees in order
+to generate revenues from these added features. 
+
+Operating Expenses 
+
+During the three months ended June 30, 2024 and
+2023, we incurred operating expenses of 854,503 and 768,601, respectively, an increase of 85,902, or 11.2 . During the six months ended
+June 30, 2024 and 2023, we incurred operating expenses of 1,898,361 and 2,310,933, respectively, a decrease of 412,572. For the three
+and six months ended June 30, 2024 and 2023, operating expenses consisted of the following: 
+
+Research and development expenses 
+
+We enter into agreements with third-party developers
+that require us to make payments for game and software development services upon reaching the application development stage. In exchange
+for our payments, we receive the exclusive publishing and distribution rights to the finished game title and software. During the preliminary
+project stage and prior to the application development stage of the product, we record any costs incurred by third-party developers
+as research and development expenses. 
+
+- 17 - 
+
+We capitalize all development and production service
+payments to third-party developers as internal-use software development costs and licenses once we reach the application development
+stage. Prior to this stage, we expense all research and development fees. During the three months ended June 30, 2024 and 2023, we reported
+research and development expense of 249,341 and 267,618, respectively, a decrease of 18,277, or 6.8 . The decrease is primarily due
+to a decrease in outside development costs incurred in connection with the development of Gaxos Games offset by an increase in development
+of the Gaxos Health platforms. During the six months ended June 30, 2024 and 2023, we reported research and development expense of 431,670
+and 372,169, respectively, an increase of 59,501, or 16.0 . The increase is primarily due to an increase in outside development costs
+incurred in connection with the development of Gaxos Health platforms offset by a decrease in outside development costs incurred in connection
+with the development of Gaxos Games. We expect research and development expenses to increase in the future as development of Gaxos Games
+and Gaxos Health accelerates. 
+
+General and administrative expenses 
+
+For the Three Months ended June 30, 2024 
+ For the Three Months ended June 30, 2023 
+ For the Six Months ended June 30, 2024 
+ For the Six Months ended June 30, 2023 
+ 
+ Compensation and related benefit 
+ 153,578 
+ 207,597 
+ 517,062 
+ 993,833 
+ 
+ Professional fees 
+ 285,673 
+ 109,016 
+ 560,361 
+ 697,878 
+ 
+ Other general and administrative expenses 
+ 165,911 
+ 132,007 
+ 389,258 
+ 194,690 
+ 
+ Total general and administrative expenses 
+ 605,162 
+ 448,620 
+ 1,466,691 
+ 1,886,401 
+
+Compensation and related benefits 
+
+During the three months ended June 30, 2024 and
+2023, compensation and related benefits amounted to 153,578 and 207,597, respectively, a decrease of 54,019, or 2.6 . The decrease
+during the three months ended June 30, 2024 compared to the three months ended June 30, 2023 was primarily attributable to a decrease
+in executive officer and employee compensation. 
+
+During the six months ended June 30, 2024 and
+2023, compensation and related benefits amounted to 517,062 and 993,833, respectively, a decrease of 476,771, or 48.0 . The decrease
+during the six months ended June 30, 2024 compared to the six months ended June 30, 2023 was primarily attributable to a decrease in accretion
+of stock-based compensation related to issuance of stock options to executive officers, directors and employees of 640,514, offset by
+an increase in executive officer and employee compensation of 163,743. 
+
+Professional fees 
+
+During the three months ended June 30, 2024 and
+2023, we incurred professional fees of 285,673 and 109,016, respectively, an increase of 176,657, or 162.0 , attributable to an increase
+in advisory fees of 147,500, and an increase in other professional fees of 29,157. 
+
+During the six months ended June 30, 2024 and
+2023, we incurred professional fees of 560,361 and 697,878, respectively, a decrease of 137,517, or 19.7 , attributable to a decrease
+in stock-based consulting fees due to the accretion of stock options expense to consultants of 202,744, and a decrease in investor relations
+fees of 176,550, offset by an increase in advisory fees of 177,195, and an increase in other professional fees of 64,582. 
+
+Other general and administrative expenses 
+
+General and administrative expenses consist of
+advertising and marketing expenses, office expenses, insurance, listing fees, computer and interest expenses, travel expenses, amortization
+expense, and other general business expenses. During the three months ended June 30, 2024 and 2023, we incurred general and administrative
+expenses of 165,911 and 132,007, respectively, an increase of 33,904, or 25.7 . During the six months ended June 30, 2024 and 2023,
+we incurred general and administrative expenses of 389,258 and 194,690, respectively, an increase of 194,568, or 100.0 . Generally,
+the increase in other general and administrative expenses during the three and six months ended June 30, 2024 as compared to the three
+and six months ended June 30, 2023 was attributable to an increase in advertising and marketing expenses and a ramp up of operations which
+began in February 2023 following the Company s IPO. 
+
+Impairment loss 
+
+On August 9, 2023 and effective August 1, 2023,
+the Company and Columbia University agreed to the termination of the Software and Patent License Agreement between the Company and The
+Trustees of Columbia University in the City of New York, dated August 29, 2022. Accordingly, as of June 30, 2023, we wrote of the remaining
+unamortized book value of the intangible asset of 52,363, and during the six months ended June 30, 2023, recorded an impairment loss
+of 52,363, which is included in operating expenses on the accompany statement of operations and comprehensive loss. 
+
+Loss from operations 
+
+During the three months ended June 30, 2024 and
+2023, we reported a loss from operations of 854,503 and 768,601, respectively, an increase of 85,902, or 11.2 . During the six months
+ended June 30, 2024 and 2023, we reported a loss from operations of 1,898,342 and 2,310,933, respectively, a decrease of 412,591, or
+17.8 . The change in loss from operations was due to changes in general and administrative expenses, research and impairment loss as discussed
+above. 
+
+- 18 - 
+
+Other income 
+
+During the three months ended June 30, 2024 and
+2023, we reported other income of 45,265 and 14,557, respectively, an increase of 30,708, or 210.9 . This increase is attributable
+to an increase in interest income. During the six months ended June 30, 2024 and 2023, we reported other income of 176,959 and 20,858,
+respectively, an increase of 156,101, or 748.4 . This increase is attributable to an increase in interest income of 36,386. Additionally,
+we recorded a realized gain on short-term investments during the six months ended June 30, 2024 and 2023 of 119,715 and 0, respectively. 
+
+Net loss 
+
+During the three months ended June 30, 2024 and
+2023, our net loss amounted to 809,238, or a net loss per common share of 0.72 (basic and diluted) and 754,044, or a net loss per common
+share of 0.75 (basic and diluted), respectively, an increase of 55,194, or 7.3 . During the three months ended June 30, 2024 and 2023,
+our total comprehensive loss amounted to 802,193 and 734,395, respectively, an increase of 67,798, or 9.2 . 
+
+During the six months ended June 30, 2024 and
+2023, our net loss amounted to 1,721,383, or a net loss per common share of 1.60 (basic and diluted) and 2,290,075, or a net loss per
+common share of 2.35 (basic and diluted), respectively, a decrease of 568,692, or 24.8 . During the six months ended June 30, 2024 and
+2023, our total comprehensive loss amounted to 1,813,753 and 2,252,270, respectively, a decrease of 438,517, or 19.5 . 
+
+Liquidity, Capital Resources and Plan of Operations 
+
+Liquidity is the ability of a company to generate
+funds to support its current and future operations, satisfy its obligations, and otherwise operate on an ongoing basis. On June 30, 2024,
+we had a cash balance of 2,371,933, had short-term investments of 2,099,122, and had working capital of 4,495,777. 
+
+On March 13, 2024, we entered into a securities
+purchase agreement with an institutional investor for the issuance and sale in a private placement of (i) 108,000 shares of the Company s
+common stock (the Common Stock ), (ii) pre-funded warrants to purchase 520,367 shares of Common Stock, (iii) series A warrants
+to purchase up to 628,367 shares of Common Stock, and (iv) series B warrants to purchase up to 628,367 shares Common Stock. The purchase
+price of each share of Common Stock and associated warrants was 5.57 and the purchase price of each pre-funded warrant and associated
+warrants was 5.569. The private placement closed on March 15, 2024 and the aggregate net proceeds of 3,056,984, after deducting placement
+agent fees and expenses and estimated offering expenses payable by the Company. The Company intends to use the net proceeds received from
+the Private Placement for general corporate purposes and working capital. 
+
+Until such time that the Company implements its
+growth strategy, we expect to continue to generate operating losses in the foreseeable future, mostly due to corporate overhead, research
+and development, and costs of being a public company. We believe that our existing working capital and cash on hand will provide sufficient
+cash to enable the Company to meet its operating needs and debt requirements for the next twelve months from the issuance date of this
+report. 
+
+Cash Flows from Operating Activities 
+
+For the six months ended June 30, 2024, net cash
+used in operations was 1,837,867, which primarily resulted from our net loss of 1,721,383, adjusted for the add back of amortization
+expense of 22,846, stock-based compensation to employees of 49,241, and a realized gain on short-term investments of 119,715, and changes
+in operating asset and liabilities such as an increase in prepaid expenses and other current assets of 191,699, an increase in accounts
+payable of 81,779, and an increase in accrued expenses of 40,292. 
+
+For the six months ended June 30, 2023, net cash
+used in operations was 1,433,858, which primarily resulted from our net loss of 2,290,075, adjusted for the add back of amortization
+expense of 6,284, stock-based compensation to employees and consultants of 892,499, and impairment loss of 52,363, and changes in operating
+asset and liabilities such as an increase in prepaid expenses and other current assets of 116,212, a decrease in accounts payable of
+ 62,583, and an increase in accrued expenses of 83,866. 
+
+Cash Flows from Investing Activities 
+
+For the six months ended June 30, 2024, net cash
+provided by investing activities was 147,604, which resulted from proceeds received from the sale of short-term investments of 2,617,205,
+offset by cash used for the purchase of short-term investments of 2,096,293, the purchase of equity securities of 199,998, an increase
+in capitalized internal-use software development costs of 23,310, and the purchase of an intangible asset of 150,000. 
+
+For the six months ended June 30, 2023, net cash
+used in investing activities was 3,491,242, which resulted from the purchase of short-term investments of 3,491,242. 
+
+- 19 - 
+
+Cash Flows from Financing Activities 
+
+For the six months ended June 30, 2024, net cash
+provided by financing activities was 3,037,486. On March 13, 2024, we entered into a securities purchase agreement with an institutional
+investor for the issuance and sale in a private placement of (i) 108,000 shares of the Company s common stock (the Common
+Stock ), (ii) pre-funded warrants to purchase 520,367 shares of Common Stock, (iii) series A warrants to purchase up to 628,367
+shares of Common Stock, and (iv) series B warrants to purchase up to 628,367 shares Common Stock. The purchase price of each share of
+Common Stock and associated warrants was 5.57 and the purchase price of each pre-funded warrant and associated warrants was 5.569. The
+private placement closed on March 15, 2024 and the aggregate net proceeds of 3,056,984, after deducting placement agent fees and expenses
+and offering expenses payable by the Company. Additionally, during the six months ended June 30, 2024, we purchased and cancelled 6,846
+treasury shares for 19,602, or at an average price of 2.86 per share. 
+
+For the six months ended June 30, 2023, net cash
+provided by financing activities was 5,934,229. On February 17, 2023, we closed an IPO pursuant to which we issued 1,686,755 of our common
+stock for gross proceeds of approximately 7 million and net proceeds of 5,958,470, after deducting underwriting discounts and commissions,
+and offering expenses. Additionally, during the six months ended June 30, 2023, we purchased and cancelled treasury shares for 24,241
+and pre-funded warrants were exercised for proceeds of 104.. 
+
+Our ultimate success is dependent on our ability
+to obtain additional financing and generate sufficient cash flow to meet our obligations on a timely basis. We will require significant
+amounts of capital to sustain operations, and we will need to make the investments we need to execute our longer-term business plan to
+support new technologies and help advance innovation. Absent generation of sufficient revenue from the execution of our long-term business
+plan, we will need to obtain debt or equity financing, especially if we experience downturns in our business that are more severe or longer
+than anticipated, or if we experience significant increases in expense levels resulting from being a publicly-traded company or from operations.
+Such additional debt or equity financing may not be available to us on favorable terms, if at all. We plan to pursue our plans with respect
+to the research and development of our products which will require resources beyond those that we currently have, ultimately requiring
+additional capital from third party sources. However, we believe the net proceeds received in the IPO that closed in February 2023 will
+be sufficient to meet our financial obligations for at least the next 12 months. 
+
+Off-Balance Sheet Arrangements 
+
+We did not have any off-balance sheet arrangements
+as defined in Item 303(a)(4)(ii) of Regulation S-K and did not have any commitments or contractual obligations. 
+
+Recently Issued Accounting Standards Not Yet
+Effective or Adopted 
+
+Management does not believe that any recently
+issued, but not yet effective accounting pronouncements, if adopted, would have a material impact on the accompanying unaudited condensed
+consolidated financial statements. 
+
+JOBS Act 
+
+On April 5, 2012, the JOBS Act was enacted. Section
+107 of the JOBS Act provides that an emerging growth company can take advantage of the extended transition period provided
+in Section 7(a)(2)(B) of the Securities Act, for complying with new or revised accounting standards. In other words, an emerging
+growth company can delay the adoption of certain accounting standards until those standards would otherwise apply to private companies. 
+
+We have chosen to take advantage of the extended
+transition periods available to emerging growth companies under the JOBS Act for complying with new or revised accounting standards until
+those standards would otherwise apply to private companies provided under the JOBS Act. As a result, our financial statements may not
+be comparable to those of companies that comply with public company effective dates for complying with new or revised accounting standards. 
+
+Subject to certain conditions set forth in the
+JOBS Act, as an emerging growth company, we intend to rely on certain of these exemptions, including, without limitation,
+(i) providing an auditor s attestation report on our system of internal controls over financial reporting pursuant to Section 404(b)
+of Sarbanes-Oxley and (ii) complying with any requirement that may be adopted by the Public Company Accounting Oversight Board regarding
+mandatory audit firm rotation or a supplement to the auditor s report providing additional information about the audit and the financial
+statements, known as the auditor discussion and analysis. We will remain an emerging growth company until the earliest of
+(i) the last day of the fiscal year in which we have total annual gross revenues of 1.07 billion or more; (ii) the last day of our fiscal
+year following the fifth anniversary of the date of our initial public offering; (iii) the date on which we have issued more than 1 billion
+in nonconvertible debt during the previous three years; or (iv) the date on which we are deemed to be a large accelerated filer under
+the rules of the SEC. 
+
+- 20 - 
+
+ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES
+ABOUT MARKET RISK 
+
+We are not required to provide the information
+required by this Item as we are a smaller reporting company, as defined in Rule 12b-2 of the Exchange Act. 
+
+ITEM 4. CONTROLS AND PROCEDURES 
+
+Evaluation of Disclosure Controls and Procedures 
+
+Our principal executive officer and principal
+financial officer, after evaluating the effectiveness of the Company s disclosure controls and procedures (as defined
+in Exchange Act Rule 13a-15 and 15d-15(e)) as of June 30, 2024, the end of the period covered by this Quarterly Report on Form 10-Q, have
+concluded that our disclosure controls and procedures were effective such that the information required to be disclosed by us in reports
+filed under the Exchange Act is (i) recorded, processed, summarized and reported within the time periods specified in the SEC s
+rules and forms and (ii) accumulated and communicated to our management, including our principal executive officer and principal financial
+officer, as appropriate to allow timely decisions regarding disclosure. In designing and evaluating the disclosure controls and procedures,
+management recognizes that any controls and procedures, no matter how well designed and operated, cannot provide absolute assurance that
+the objectives of the controls system are met, and no evaluation of controls can provide absolute assurance that all control issues and
+instances of fraud, if any, within a company have been detected. 
+
+Changes in Internal Control Over Financial
+Reporting 
+
+There have been no changes in our internal control
+over financial reporting that occurred during the period covered by this Quarterly Report that have materially affected, or are reasonably
+likely to materially affect, our internal control over financial reporting. 
+
+Limitations on Effectiveness of Controls and
+Procedures 
+
+In designing and evaluating the disclosure controls
+and procedures, management recognizes that any controls and procedures, no matter how well designed and operated, cannot provide absolute
+assurance that the objectives of the controls system are met, and no evaluation of controls can provide absolute assurance that all control
+issues and instances of fraud, if any, within a company have been detected. In addition, the design of disclosure controls and procedures
+must reflect the fact that there are resource constraints and that management is required to apply judgment in evaluating the benefits
+of possible controls and procedures relative to their costs. 
+
+- 21 - 
+
+PART II - OTHER INFORMATION 
+
+ITEM 1. LEGAL PROCEEDINGS 
+
+From time to time, we may be subject to litigation
+and claims arising in the ordinary course of business. We are not currently a party to any material legal proceedings, and we are not
+aware of any pending or threatened legal proceeding against us that we believe could have a material adverse effect on our business, operating
+results, cash flows or financial condition. 
+
+ITEM 1A. RISK FACTORS 
+
+Risk factors that affect our business and financial
+results are discussed in Part I, Item 1A Risk Factors, in our Annual Report on Form 10-K for the year ended December 31,
+2023 as filed with the SEC on March 27, 2024 Annual Report ). There have been no material changes in our risk factors from
+those previously disclosed in our Annual Report, except discussed below. You should carefully consider the risks described in our Annual
+Report, which could materially affect our business, financial condition or future results. The risks described in our Annual Report are
+not the only risks we face. Additional risks and uncertainties not currently known to us or that we currently deem to be immaterial also
+may materially adversely affect our business, financial condition, and/or operating results. If any of the risks actually occur, our business,
+financial condition, and/or results of operations could be negatively affected. 
+
+ITEM 2. UNREGISTERED SALES OF EQUITY SECURITIES
+AND USE OF PROCEEDS 
+
+None. 
+
+ITEM 3. DEFAULTS UPON SENIOR SECURITIES 
+
+None. 
+
+ITEM 4. MINE SAFETY DISCLOSURES 
+
+Not applicable. 
+
+ITEM 5. OTHER INFORMATION 
+
+Rule
+10b5-1 Trading Plans 
+
+During the fiscal quarter ended June 30, 2024,
+none of the Company s directors or executive officers or any contract, instruction or written
+plan for the purchase or sale of Company securities that was intended to satisfy the affirmative defense conditions of Rule 10b5-1(c)
+or any non-Rule 10b5-1 trading arrangement. 
+
+- 22 - 
+
+ITEM 6. EXHIBITS 
+
+Exhibit No. 
+ 
+ Description of Exhibits 
+ 
+ 31.1 
+ 
+ Certification of Principal Executive Officer Pursuant to Rules 13a-14(a) and 15d-14(a) under the Securities Exchange Act of 1934, as Adopted Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 
+ 31.2 
+ 
+ Certification of Principal Financial Officer Pursuant to Rules 13a-14(a) and 15d-14(a) under the Securities Exchange Act of 1934, as Adopted Pursuant to Section 302 of the Sarbanes-Oxley Act of 2002 
+ 
+ 32.1 
+ 
+ Certification of Principal Executive Officer Pursuant to 18 U.S.C. Section 1350, as Adopted Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 
+ 32.2 
+ 
+ Certification of Principal Financial Officer Pursuant to 18 U.S.C. Section 1350, as Adopted Pursuant to Section 906 of the Sarbanes-Oxley Act of 2002 
+ 
+ 101.INS 
+ 
+ Inline XBRL Instance Document. 
+ 
+ 101.SCH 
+ 
+ Inline XBRL Taxonomy Extension Schema Document. 
+ 
+ 101.CAL 
+ 
+ Inline XBRL Taxonomy Extension Calculation Linkbase Document. 
+ 
+ 101.DEF 
+ 
+ Inline XBRL Taxonomy Extension Definition Linkbase Document. 
+ 
+ 101.LAB 
+ 
+ Inline XBRL Taxonomy Extension Label Linkbase Document. 
+ 
+ 101.PRE 
+ 
+ Inline XBRL Taxonomy Extension Presentation Linkbase Document. 
+ 
+ 104 
+ 
+ Cover Page Interactive Data File (formatted as Inline XBRL and contained in Exhibit 101). 
+
+Filed herewith. 
+
+Furnished herewith. 
+
+- 23 - 
+
+SIGNATURES 
+
+Pursuant to the requirements of the Securities
+Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized. 
+
+GAXOS.AI INC. 
+
+Dated: August 13, 2024 
+ By: 
+ /s/ Vadim Mats 
+
+Name: 
+ Vadim Mats 
+
+Title: 
+ Chief Executive Officer and Director 
+(Principal Executive Officer) 
+
+Dated: August 13, 2024 
+ By: 
+ /s/ Steven Shorr 
+
+Name: 
+ Steven Shorr 
+
+Title: 
+ Chief Financial Officer 
+(Principal Financial and Accounting Officer) 
+
+-24-
