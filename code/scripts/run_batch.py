@@ -1,18 +1,19 @@
 """Clean, score and check one filing batch on the server.
 
 Reads raw filings from ``/ssd/nvasilyeva/data/10x`` and the local Llama
-weights from ``/ssd/nvasilyeva/models/Llama-3.1-8B``. Only the current batch
-is cleaned into the working directory, so the run stays within one GPU and a
-modest share of RAM.
+weights from ``/ssd/nvasilyeva/models/Llama-3.1-8B``. Cleaned texts are written
+under ``/ssd/nvasilyeva/data/10x/cleaned_batches``, next to the year folders.
 
 From the repository root::
 
-    CUDA_VISIBLE_DEVICES=0 python code/scripts/run_batch.py --batch-id 0 --strategy growth
+    CUDA_VISIBLE_DEVICES=0 python code/scripts/run_batch.py --batch-id 0 --strategy growth \\
+        --work-dir /ssd/nvasilyeva/data/10x/cleaned_batches
 
 Several batches run one after another on the same GPU. Each batch is checked
 before the next one starts, and the run stops if a check fails::
 
-    CUDA_VISIBLE_DEVICES=0 python code/scripts/run_batch.py --batch-id 0 --n-batches 5 --strategy growth
+    CUDA_VISIBLE_DEVICES=0 python code/scripts/run_batch.py --batch-id 0 --n-batches 5 --strategy growth \\
+        --work-dir /ssd/nvasilyeva/data/10x/cleaned_batches
 """
 
 from __future__ import annotations
@@ -29,12 +30,33 @@ import pandas as pd
 from batch_checks import run_batch_check
 from document_cleaning import clean_filing_text, count_words, output_path
 from filing_batches import BATCH_DIR, build_and_save_from_directory
-from utils import REPO_ROOT, SENTIMENT_RESULTS_DIR, SERVER_DATA_DIR, SERVER_MODEL_DIR, get_logger
+from utils import (
+    REPO_ROOT,
+    SENTIMENT_RESULTS_DIR,
+    SERVER_DATA_DIR,
+    SERVER_MODEL_DIR,
+    SERVER_WORK_DIR,
+    get_logger,
+)
 
 logger = get_logger(__name__)
 
-WORK_DIR = REPO_ROOT / "batch_work"
+WORK_DIR = SERVER_WORK_DIR
 MIN_10K_WORDS = 2_000
+
+
+def _check_work_dir(work_dir: Path, data_root: Path) -> None:
+    """Keep cleaned texts out of the raw year folders."""
+    work = work_dir.resolve()
+    data = data_root.resolve()
+    if work == data:
+        raise ValueError(f"work dir must not be the raw data folder: {data}")
+    try:
+        relative = work.relative_to(data)
+    except ValueError:
+        return
+    if relative.parts and relative.parts[0].isdigit() and len(relative.parts[0]) == 4:
+        raise ValueError(f"work dir must not be inside a raw year folder: {work}")
 
 
 def _catalog_ready(batch_dir: Path, data_root: Path) -> bool:
@@ -162,6 +184,8 @@ def main(argv: list[str] | None = None) -> None:
         raise FileNotFoundError(f"data folder not found: {args.data_root}")
     if not (args.model_dir / "config.json").is_file():
         raise FileNotFoundError(f"model folder not found: {args.model_dir}")
+    _check_work_dir(args.work_dir, args.data_root)
+    args.work_dir.mkdir(parents=True, exist_ok=True)
 
     if args.n_batches < 1:
         raise ValueError("--n-batches must be at least 1")

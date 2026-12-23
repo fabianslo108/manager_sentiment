@@ -28,6 +28,9 @@ MANAGER_SENTIMENT_DIR = REPO_ROOT / "manager_sentiment_results"
 #: the repository folders and the Hugging Face model id.
 SERVER_DATA_DIR = Path("/ssd/nvasilyeva/data/10x")
 SERVER_MODEL_DIR = Path("/ssd/nvasilyeva/models/Llama-3.1-8B")
+#: Cleaned batch texts. Kept beside the year folders, not inside them: the
+#: cleaned file names match the raw filings.
+SERVER_WORK_DIR = SERVER_DATA_DIR / "cleaned_batches"
 
 #: Natural key of a filing. Used instead of a positional row index so that
 #: sentiment scores stay attached to the right report no matter how the input

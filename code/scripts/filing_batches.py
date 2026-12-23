@@ -263,6 +263,18 @@ def build_catalog_from_directory(
     """
     data_root = Path(data_root)
     filings = inventory_filings(data_root)
+    if not filings.empty:
+        root = data_root.resolve()
+        in_year_folder = []
+        for path in filings["path"]:
+            try:
+                relative = Path(path).resolve().relative_to(root)
+            except ValueError:
+                in_year_folder.append(False)
+                continue
+            year_name = relative.parts[0] if relative.parts else ""
+            in_year_folder.append(year_name.isdigit() and len(year_name) == 4)
+        filings = filings.loc[in_year_folder].copy()
     if filings.empty:
         raise RuntimeError(f"no 10-K or 10-Q filings under {data_root}")
     filings = filings[filings["year"].astype(int).between(start_year, end_year)].copy()
